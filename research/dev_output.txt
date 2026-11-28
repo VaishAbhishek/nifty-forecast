@@ -1,0 +1,114 @@
+
+== Base rates, development 2022-2024: 17230 stock-days, 724 days
+Follow the first 30 minutes, no filter: Y3 0.005 ATR | Yeod 0.003 | trade R after costs -0.048 (90% CI -0.060..-0.036) | win 45.5% | clean 1-ATR trend 2.4%
+   2022: Y3 0.002  R -0.037  win 46.5%  n 5549
+   2023: Y3 0.004  R -0.058  win 44.6%  n 5816
+   2024: Y3 0.008  R -0.047  win 45.4%  n 5865
+
+== When do 1-ATR, 3-hour moves start? (development years)
+Stock-days with such a move: 20.3%
+trend1_start
+09:15-09:29    67.4
+09:30-09:59     7.3
+10:00-10:29     3.9
+10:30-10:59     3.7
+11:00-11:59     8.2
+12:00-12:59     7.8
+13:00+          1.7
+Share where the move went the same way as the first 30 minutes: 73.7%
+
+-- 1 opening move size  (or_move)
+   bucket: 0: Y3 -0.003 R -0.058 win 45% clean 1% n 3446 | 1: Y3 +0.002 R -0.049 win 46% clean 1% n 3446 | 2: Y3 +0.001 R -0.045 win 45% clean 2% n 3446 | 3: Y3 +0.002 R -0.051 win 45% clean 2% n 3446 | 4: Y3 +0.023 R -0.036 win 45% clean 5% n 3446
+   cut-offs: 0.081, 0.165, 0.271, 0.436
+   top-bottom Y3 +0.027 (90% CI +0.001..+0.058), rank corr +0.70, by year [np.float64(1.0), np.float64(1.0), np.float64(1.0)], long/short [np.float64(1.0), np.float64(1.0)]
+
+-- 2 gap with D  (gap_D)
+   bucket: 0: Y3 +0.013 R -0.017 win 48% clean 3% n 3446 | 1: Y3 +0.007 R -0.048 win 46% clean 2% n 3446 | 2: Y3 +0.001 R -0.053 win 45% clean 2% n 3446 | 3: Y3 -0.008 R -0.071 win 44% clean 2% n 3446 | 4: Y3 +0.011 R -0.048 win 44% clean 3% n 3446
+   cut-offs: -0.249, -0.087, 0.023, 0.177
+   top-bottom Y3 -0.002 (90% CI -0.032..+0.027), rank corr -0.40, by year [np.float64(-1.0), np.float64(1.0), np.float64(1.0)], long/short [np.float64(1.0), np.float64(-1.0)]
+
+-- 3 relative volume  (rvol)
+   bucket: 0: Y3 +0.007 R -0.045 win 46% clean 1% n 3414 | 1: Y3 +0.001 R -0.052 win 45% clean 2% n 3413 | 2: Y3 +0.005 R -0.046 win 46% clean 2% n 3414 | 3: Y3 +0.006 R -0.046 win 46% clean 3% n 3413 | 4: Y3 +0.003 R -0.057 win 44% clean 4% n 3414
+   cut-offs: 0.640, 0.853, 1.123, 1.647
+   top-bottom Y3 -0.004 (90% CI -0.029..+0.026), rank corr -0.30, by year [np.float64(1.0), np.float64(-1.0), np.float64(-1.0)], long/short [np.float64(-1.0), np.float64(1.0)]
+
+-- 4 opening drive  (drive_D)
+   bucket: 0: Y3 +0.000 R -0.057 win 45% clean 2% n 3445 | 1: Y3 +0.004 R -0.044 win 46% clean 2% n 3447 | 2: Y3 +0.004 R -0.053 win 45% clean 3% n 3446 | 3: Y3 +0.011 R -0.036 win 46% clean 2% n 3446 | 4: Y3 +0.006 R -0.047 win 45% clean 3% n 3446
+   cut-offs: 0.533, 0.692, 0.808, 0.906
+   top-bottom Y3 +0.005 (90% CI -0.015..+0.025), rank corr +0.80, by year [np.float64(1.0), np.float64(-1.0), np.float64(-1.0)], long/short [np.float64(1.0), np.float64(1.0)]
+
+-- 5 VWAP with D  (vwap_D)
+   bucket: 0: Y3 -0.001 R -0.058 win 45% clean 2% n 3446 | 1: Y3 +0.001 R -0.047 win 46% clean 2% n 3446 | 2: Y3 -0.000 R -0.053 win 45% clean 2% n 3446 | 3: Y3 +0.013 R -0.030 win 47% clean 2% n 3446 | 4: Y3 +0.012 R -0.051 win 44% clean 4% n 3446
+   cut-offs: -0.015, 0.048, 0.104, 0.181
+   top-bottom Y3 +0.012 (90% CI -0.014..+0.039), rank corr +0.80, by year [np.float64(1.0), np.float64(-1.0), np.float64(1.0)], long/short [np.float64(1.0), np.float64(1.0)]
+
+-- 6 market agreement  (nifty_D)
+   bucket: 0: Y3 +0.003 R -0.050 win 44% clean 3% n 3437 | 1: Y3 +0.002 R -0.055 win 46% clean 2% n 3450 | 2: Y3 +0.012 R -0.028 win 47% clean 2% n 3440 | 3: Y3 +0.006 R -0.033 win 46% clean 2% n 3441 | 4: Y3 +0.001 R -0.073 win 44% clean 3% n 3462
+   cut-offs: -0.122, 0.012, 0.128, 0.264
+   top-bottom Y3 -0.002 (90% CI -0.044..+0.045), rank corr -0.20, by year [np.float64(1.0), np.float64(-1.0), np.float64(1.0)], long/short [np.float64(1.0), np.float64(-1.0)]
+
+-- 7 sector agreement  (sector_D)
+   bucket: 0: Y3 -0.002 R -0.056 win 45% clean 2% n 2875 | 1: Y3 +0.004 R -0.048 win 45% clean 2% n 2874 | 2: Y3 +0.004 R -0.047 win 46% clean 2% n 2875 | 3: Y3 -0.007 R -0.064 win 44% clean 2% n 2875 | 4: Y3 +0.026 R -0.030 win 46% clean 4% n 2877
+   cut-offs: -0.049, 0.090, 0.214, 0.374
+   top-bottom Y3 +0.028 (90% CI -0.006..+0.063), rank corr +0.30, by year [np.float64(1.0), np.float64(1.0), np.float64(1.0)], long/short [np.float64(1.0), np.float64(1.0)]
+
+-- 8 strength vs Nifty  (rs_D)
+   bucket: 0: Y3 +0.003 R -0.052 win 46% clean 2% n 3223 | 1: Y3 +0.000 R -0.049 win 47% clean 1% n 3222 | 2: Y3 +0.003 R -0.051 win 45% clean 1% n 3222 | 3: Y3 +0.001 R -0.056 win 45% clean 2% n 3222 | 4: Y3 +0.021 R -0.029 win 45% clean 5% n 3223
+   cut-offs: 0.047, 0.146, 0.247, 0.402
+   top-bottom Y3 +0.018 (90% CI -0.004..+0.039), rank corr +0.50, by year [np.float64(1.0), np.float64(1.0), np.float64(1.0)], long/short [np.float64(1.0), np.float64(1.0)]
+
+-- 9a yesterday high/low break  (brk1)
+   bucket: 0: Y3 +0.002 R -0.047 win 46% clean 2% n 11920 | 1: Y3 +0.011 R -0.049 win 44% clean 4% n 5310
+   top-bottom Y3 +0.009 (90% CI -0.011..+0.030), rank corr +1.00, by year [np.float64(-1.0), np.float64(1.0), np.float64(1.0)], long/short [np.float64(1.0), np.float64(-1.0)]
+
+-- 9b 20-day high/low break  (brk20)
+   bucket: 0: Y3 +0.006 R -0.045 win 46% clean 2% n 16034 | 1: Y3 -0.003 R -0.077 win 42% clean 5% n 1196
+   top-bottom Y3 -0.008 (90% CI -0.037..+0.021), rank corr -1.00, by year [np.float64(-1.0), np.float64(-1.0), np.float64(1.0)], long/short [np.float64(-1.0), np.float64(-1.0)]
+
+-- 10 yesterday's move with D  (ret1_D)
+   bucket: 0: Y3 +0.005 R -0.065 win 46% clean 2% n 3446 | 1: Y3 -0.001 R -0.049 win 46% clean 2% n 3446 | 2: Y3 +0.001 R -0.053 win 45% clean 2% n 3446 | 3: Y3 +0.011 R -0.029 win 46% clean 2% n 3446 | 4: Y3 +0.009 R -0.042 win 45% clean 3% n 3446
+   cut-offs: -0.513, -0.161, 0.119, 0.468
+   top-bottom Y3 +0.003 (90% CI -0.031..+0.035), rank corr +0.60, by year [np.float64(1.0), np.float64(-1.0), np.float64(-1.0)], long/short [np.float64(1.0), np.float64(-1.0)]
+
+-- 11 20-day trend with D  (ret20_D)
+   bucket: 0: Y3 +0.021 R -0.013 win 48% clean 2% n 3413 | 1: Y3 +0.016 R -0.029 win 47% clean 2% n 3413 | 2: Y3 +0.002 R -0.057 win 45% clean 2% n 3412 | 3: Y3 -0.004 R -0.066 win 45% clean 2% n 3413 | 4: Y3 -0.013 R -0.078 win 43% clean 3% n 3413
+   cut-offs: -2.688, -0.824, 0.826, 2.587
+   top-bottom Y3 -0.034 (90% CI -0.060..-0.008), rank corr -1.00, by year [np.float64(-1.0), np.float64(-1.0), np.float64(-1.0)], long/short [np.float64(-1.0), np.float64(-1.0)]
+
+-- 12a VIX level  (vix_prev)
+   bucket: 0: Y3 -0.005 R -0.078 win 44% clean 2% n 3444 | 1: Y3 +0.003 R -0.053 win 45% clean 3% n 3444 | 2: Y3 +0.008 R -0.037 win 46% clean 3% n 3438 | 3: Y3 +0.002 R -0.044 win 46% clean 2% n 3453 | 4: Y3 +0.017 R -0.027 win 47% clean 2% n 3451
+   cut-offs: 12.060, 13.650, 15.140, 18.910
+   top-bottom Y3 +0.022 (90% CI -0.005..+0.054), rank corr +0.70, by year [np.float64(nan), np.float64(nan), np.float64(1.0)], long/short [np.float64(1.0), np.float64(1.0)]
+
+-- 12b VIX change  (vix_chg)
+   bucket: 0: Y3 +0.012 R -0.022 win 47% clean 2% n 3428 | 1: Y3 -0.000 R -0.059 win 46% clean 2% n 3259 | 2: Y3 +0.009 R -0.040 win 46% clean 3% n 3568 | 3: Y3 -0.001 R -0.059 win 45% clean 2% n 3493 | 4: Y3 +0.005 R -0.060 win 44% clean 2% n 3482
+   cut-offs: -0.240, -0.010, 0.180, 0.440
+   top-bottom Y3 -0.007 (90% CI -0.036..+0.025), rank corr -0.50, by year [np.float64(-1.0), np.float64(-1.0), np.float64(1.0)], long/short [np.float64(-1.0), np.float64(-1.0)]
+
+-- 13 market opening range  (nifty_rng30)
+   bucket: 0: Y3 +0.014 R -0.030 win 47% clean 1% n 3428 | 1: Y3 +0.007 R -0.033 win 46% clean 2% n 3453 | 2: Y3 +0.005 R -0.038 win 46% clean 2% n 3436 | 3: Y3 -0.003 R -0.058 win 45% clean 3% n 3450 | 4: Y3 +0.002 R -0.078 win 43% clean 4% n 3463
+   cut-offs: 0.270, 0.336, 0.406, 0.516
+   top-bottom Y3 -0.011 (90% CI -0.041..+0.020), rank corr -0.90, by year [np.float64(-1.0), np.float64(-1.0), np.float64(1.0)], long/short [np.float64(-1.0), np.float64(-1.0)]
+
+-- 14 expiry day  (expiry_day)
+   bucket: 0: Y3 +0.010 R -0.038 win 46% clean 2% n 13732 | 1: Y3 -0.013 R -0.084 win 44% clean 2% n 3498
+   top-bottom Y3 -0.023 (90% CI -0.040..-0.006), rank corr -1.00, by year [np.float64(1.0), np.float64(-1.0), np.float64(-1.0)], long/short [np.float64(-1.0), np.float64(-1.0)]
+
+== Summary
+                    feature   diff     lo     hi  rho              years        sides  pass
+        1 opening move size  0.027  0.001  0.058  0.7    [1.0, 1.0, 1.0]   [1.0, 1.0] False
+               2 gap with D -0.002 -0.032  0.027 -0.4   [-1.0, 1.0, 1.0]  [1.0, -1.0] False
+          3 relative volume -0.004 -0.029  0.026 -0.3  [1.0, -1.0, -1.0]  [-1.0, 1.0] False
+            4 opening drive  0.005 -0.015  0.025  0.8  [1.0, -1.0, -1.0]   [1.0, 1.0] False
+              5 VWAP with D  0.012 -0.014  0.039  0.8   [1.0, -1.0, 1.0]   [1.0, 1.0] False
+         6 market agreement -0.002 -0.044  0.045 -0.2   [1.0, -1.0, 1.0]  [1.0, -1.0] False
+         7 sector agreement  0.028 -0.006  0.063  0.3    [1.0, 1.0, 1.0]   [1.0, 1.0] False
+        8 strength vs Nifty  0.018 -0.004  0.039  0.5    [1.0, 1.0, 1.0]   [1.0, 1.0] False
+9a yesterday high/low break  0.009 -0.011  0.030  1.0   [-1.0, 1.0, 1.0]  [1.0, -1.0] False
+   9b 20-day high/low break -0.008 -0.037  0.021 -1.0  [-1.0, -1.0, 1.0] [-1.0, -1.0] False
+ 10 yesterday's move with D  0.003 -0.031  0.035  0.6  [1.0, -1.0, -1.0]  [1.0, -1.0] False
+     11 20-day trend with D -0.034 -0.060 -0.008 -1.0 [-1.0, -1.0, -1.0] [-1.0, -1.0] False
+              12a VIX level  0.022 -0.005  0.054  0.7    [nan, nan, 1.0]   [1.0, 1.0] False
+             12b VIX change -0.007 -0.036  0.025 -0.5  [-1.0, -1.0, 1.0] [-1.0, -1.0] False
+    13 market opening range -0.011 -0.041  0.020 -0.9  [-1.0, -1.0, 1.0] [-1.0, -1.0] False
+              14 expiry day -0.023 -0.040 -0.006 -1.0  [1.0, -1.0, -1.0] [-1.0, -1.0] False
