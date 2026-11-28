@@ -13,6 +13,7 @@ import argparse
 import csv
 import gzip
 import json
+import os
 import sys
 import time
 from datetime import date, datetime, timedelta
@@ -97,7 +98,7 @@ def run(start, end, limit=None):
 
     log("combining")
     dest = OUT / "daily" / "all.csv.gz"
-    tmp = dest.with_suffix(".tmp")
+    tmp = dest.parent / ("all.%d.tmp" % os.getpid())     # own name per run, so two runs cannot collide
     rows = 0
     with gzip.open(tmp, "wt", compresslevel=6) as out:
         w = csv.writer(out)
