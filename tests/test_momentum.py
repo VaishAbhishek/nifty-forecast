@@ -573,6 +573,36 @@ class Pipeline(unittest.TestCase):
                 for t in e["trades"] + e["rejected"]:
                     self.assertEqual([x["gate"] for x in t["gates"][:5]], ["in play", "direction", "market", "room", "tradeable"])
 
+        # the 09:30 news report: two snapshots, then the picks file the Claude task would write
+        for clock, label in (("09:30:30", "0930"), ("09:45:00", "0945")):
+            at(day + "T%s+05:30" % clock)
+            self.assertEqual(run.main(["snap"]), 0)
+            sn = self.read("snap/%s_%s.json" % (day, label))
+            self.assertEqual(len(sn["stocks"]), N)
+            self.assertIn("Nifty 50", sn["indices"])
+            self.assertIn("Bank", sn["indices"])
+            self.assertTrue(sn["industries"])
+            r7 = sn["stocks"]["STOCK07"]
+            for k in ("gap", "chg", "from_open", "range_pos", "vs_vwap", "fut_oi_chg", "industry", "atr_pct"):
+                self.assertIsNotNone(r7.get(k), k)
+        ref = sn["stocks"]["STOCK07"]["last"]
+        news = {"date": day, "generated": "09:52", "picks": [
+            {"symbol": "STOCK07", "direction": "BUY", "news_type": "order", "surprise": "high", "expected_move": "medium",
+             "priced_in": "no", "agreement": "with", "horizon": "days", "conviction": "high", "headline": "Order win Rs 900 cr",
+             "ref_price": ref, "stop": round(ref * 0.98, 2), "target": round(ref * 1.04, 2)},
+            {"symbol": "STOCK08", "direction": "sideways"}],
+            "seen": [{"symbol": "STOCK09", "direction": "DOWN", "news_type": "analyst", "reason_skipped": "already priced in"},
+                     {"symbol": "STOCK10", "direction": "", "news_type": "other"},
+                     {"symbol": "STOCK07", "direction": "UP"}]}
+        (Path(self.tmp) / "momentum" / "newspicks").mkdir(parents=True, exist_ok=True)
+        (Path(self.tmp) / "momentum" / "newspicks" / ("%s.json" % day)).write_text(json.dumps(news))
+        at(day + "T10:30:00+05:30")
+        self.assertEqual(run.main(["newscheck"]), 0)
+        self.assertIn("News picks at 10:30", sent[-1])
+        nc = self.read("newschecks/%s_1030.json" % day)
+        self.assertEqual([r["symbol"] for r in nc["picks"]], ["STOCK07"])
+        self.assertIn(nc["picks"][0]["status"], ("open", "stopped", "target"))
+
         for clock in ("09:55:05", "15:06:05"):
             at(day + "T%s+05:30" % clock)
             self.assertEqual(run.main(["watch"]), 0)
@@ -582,7 +612,8 @@ class Pipeline(unittest.TestCase):
 
         at(day + "T16:05:00+05:30")
         self.assertEqual(run.main(["eod"]), 0)
-        self.assertIn("Momentum picks: results", sent[-1])
+        self.assertIn("Momentum picks: results", sent[-2])       # then the news picks' own message
+        self.assertIn("News picks, end of day", sent[-1])
         rows = [r for r in store.load("momentum/scores.jsonl") if r["date"] == day]
         self.assertEqual(sorted(r["symbol"] for r in rows), ["STOCK07", "STOCK11"])
         a = next(r for r in rows if r["symbol"] == "STOCK07")
@@ -595,6 +626,20 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(run.main(["eod"]), 0)  # a second run must not score twice
         self.assertEqual(len([r for r in store.load("momentum/scores.jsonl") if r["date"] == day]), 2)
         self.assertEqual(self.read("eod_latest.json")["date"], day)
+        nrows = [r for r in store.load("momentum/news_scores.jsonl") if r["date"] == day]
+        self.assertEqual(sorted((r["symbol"], r["picked"]) for r in nrows),
+                         [("STOCK07", True), ("STOCK09", False), ("STOCK10", False)])
+        n7 = next(r for r in nrows if r["symbol"] == "STOCK07")
+        bars = [b for b in fake_net.minute_bars(day) if b[0][11:16] >= "09:52"]
+        want = calc.pct(bars[-1][4], bars[0][1])
+        self.assertAlmostEqual(n7["ret_1d"], want, places=1)
+        self.assertAlmostEqual(n7["alpha_1d"], 0.0, places=1)   # fake stocks are scaled copies of the index
+        self.assertIn(n7["trade"]["status"], ("target", "stopped", "closed"))
+        self.assertIsNotNone(n7["size_hit"])
+        self.assertIsNone(next(r for r in nrows if r["symbol"] == "STOCK10").get("ret_1d"))
+        self.assertIsNotNone(next(r for r in nrows if r["symbol"] == "STOCK10").get("abs_move"))
+        self.assertTrue(any("News picks, end of day" in m for m in sent[-3:]))
+        self.assertIn("News picks scorecard", (Path(self.tmp) / "momentum" / "news_scorecard.md").read_text())
         ip = [r for r in store.load("momentum/inplay.jsonl") if r["date"] == day]
         self.assertEqual(len(ip), 1)
         self.assertIsNotNone(ip[0]["trade"])
@@ -614,6 +659,15 @@ class Pipeline(unittest.TestCase):
         self.assertIn("In-play", (Path(self.tmp) / "momentum" / "scorecard.md").read_text())
         self.assertIn("What the record says", (Path(self.tmp) / "momentum" / "scorecard.md").read_text())
         self.assertEqual(sc["learned"]["n"], 10)   # 7 intraday + the 3 swing picks whose 5-day window closed
+        nrows = store.load("momentum/news_scores.jsonl")
+        n7 = [r for r in nrows if r["symbol"] == "STOCK07"]
+        self.assertEqual([r.get("ret_3d") is not None for r in n7], [True] * 5 + [False] * 2)
+        self.assertEqual([r.get("ret_5d") is not None for r in n7], [True] * 3 + [False] * 4)
+        nsc = self.read("news_scorecard.json")
+        self.assertEqual(nsc["picks"]["n"], 7)
+        self.assertEqual(nsc["seen"]["n"], 7)              # STOCK09 has a direction; STOCK10 does not
+        self.assertEqual(nsc["by"]["news_type"]["order"]["n"], 7)
+        self.assertEqual(nsc["sessions"], 7)
 
     def test_2_skips_and_windows(self):
         n = len(fake_net.sent_messages)

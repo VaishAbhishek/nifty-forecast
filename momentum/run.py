@@ -7,6 +7,8 @@ check30  09:47  the same after 30 minutes
 watch    every minute 09:16-15:16: alerts on engine trades (entry 09:20-10:15, half at 2R,
          VWAP trail, out by 15:00, daily stop at -3R) and on swing picks
 eod      16:05  scores the day's picks, updates the scorecard, saves futures open interest
+snap     09:30, 09:45  live snapshot of every F&O stock for the 09:30 news report (momentum/newstrack.py)
+newscheck 10:30, 12:00  the news picks against their reference prices
 
 Advisory and read-only. It places no orders and does not touch the EMA bot or the forecast rules.
 """
@@ -22,13 +24,14 @@ from forecast import store, telegram
 from forecast import upstox as ux
 from forecast.config import CONFIG_DIR, git_sha, now_ist, redact
 
-from . import api, brief, calc
+from . import api, brief, calc, newstrack
 
 D = "momentum/"
 OPENVOL = "cache/momentum_openvol.json"
 WINDOWS = {"data": (dtime(7, 30), dtime(9, 0)), "preopen": (dtime(9, 0), dtime(9, 14)),
            "check5": (dtime(9, 18), dtime(9, 35)), "check30": (dtime(9, 40), dtime(10, 20)),
-           "eod": (dtime(15, 45), dtime(23, 30))}
+           "eod": (dtime(15, 45), dtime(23, 30)),
+           "snap": (dtime(9, 28), dtime(9, 52)), "newscheck": (dtime(10, 25), dtime(12, 15))}
 IN_PLAY_RELVOL = 3.0   # rules v2: at least 3x usual opening volume, and only the top IN_PLAY_TOP
 IN_PLAY_TOP = 10
 SWING_TOP = 12
@@ -1003,6 +1006,16 @@ def cmd_eod(args):
     except Exception as e:
         checks.append({"name": "engine_trades", "ok": False, "detail": redact(str(e))[:120]})
 
+    # 5. the 09:30 news report's picks (separate files; a failure here never stops the rest)
+    news_msg = None
+    try:
+        nchecks, ntoday, nsc = newstrack.score_news(today, universe)
+        checks += nchecks
+        news_msg = newstrack.eod_message(ntoday, nsc)
+    except Exception as e:
+        checks.append({"name": "news_picks", "ok": False, "detail": redact(str(e))[:120]})
+        store.log("momentum eod: news scoring failed: %s\n%s" % (e, traceback.format_exc()[-800:]))
+
     sc = calc.scorecard(rows)
     learned = calc.learn(rows)
     n_days = len({r["date"] for r in rows})
@@ -1014,6 +1027,8 @@ def cmd_eod(args):
     msg = {"date": now.strftime("%d %b"), "today": todays, "scorecard": sc, "inplay": ip_tally if ip_tally and ip_tally["n"] else None,
            "note": None if todays else ("Today's picks were already scored." if load_picks(today) else "No picks file was logged today.")}
     telegram.send(brief.eod_message(msg), args.dry_run)
+    if news_msg:
+        telegram.send(news_msg, args.dry_run)
     ok = all(c["ok"] for c in checks)
     store.set_status("momentum_eod", ok, checks)
     store.log("momentum eod: %d picks scored, %d total" % (len(todays), len(rows)))
@@ -1106,13 +1121,15 @@ def cmd_selftest(args):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="momentum.run", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["data", "preopen", "check5", "check30", "watch", "eod", "selftest"])
+    ap.add_argument("command", choices=["data", "preopen", "check5", "check30", "watch", "eod", "selftest",
+                                                "snap", "newscheck"])
     ap.add_argument("--dry-run", action="store_true", help="print Telegram messages instead of sending")
     ap.add_argument("--force", action="store_true", help="run outside the normal time window")
     ap.add_argument("--no-telegram", action="store_true", help="selftest: skip the Telegram test message")
     args = ap.parse_args(argv)
     fn = {"data": cmd_data, "preopen": cmd_preopen, "check5": lambda a: cmd_check(a, "5"),
-          "check30": lambda a: cmd_check(a, "30"), "watch": cmd_watch, "eod": cmd_eod, "selftest": cmd_selftest}[args.command]
+          "check30": lambda a: cmd_check(a, "30"), "watch": cmd_watch, "eod": cmd_eod, "selftest": cmd_selftest,
+          "snap": lambda a: newstrack.cmd_snap(a, stage), "newscheck": lambda a: newstrack.cmd_newscheck(a, stage)}[args.command]
     try:
         return fn(args)
     except Exception as e:

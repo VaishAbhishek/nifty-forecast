@@ -198,3 +198,21 @@ sudo systemctl disable --now nifty-forecast-morning.timer nifty-forecast-recheck
 sudo systemctl disable --now nifty-momentum-data.timer nifty-momentum-preopen.timer nifty-momentum-check5.timer nifty-momentum-check30.timer nifty-momentum-watch.timer nifty-momentum-eod.timer nifty-momentum-sync.timer
 sudo rm /etc/systemd/system/nifty-forecast* /etc/systemd/system/nifty-momentum*; sudo systemctl daemon-reload
 ```
+
+## News report track (from 30 Nov 2026)
+
+A scheduled Claude task at 09:30 IST researches news since the previous close (filings, results, orders,
+analyst actions, sector and policy news, global cues), checks each story against the live market, and
+writes `momentum/newspicks/<date>.json` to the `data` branch, with the stocks it picked and every item it
+looked at but did not pick (the control group). The VM supports it with:
+
+| Time (IST) | Job | What |
+|---|---|---|
+| 09:30:30, 09:45 | `snap` | every F&O stock, Nifty, VIX and sector indices -> `momentum/snap/<date>_<HHMM>.json`, pushed at 09:31 and 09:46 |
+| 10:02 | sync | pulls the news picks |
+| 10:30, 12:00 | `newscheck` | each news pick against its reference price -> Telegram |
+| 16:05 | `eod` | day-1 result from the minute the report was published, vs Nifty and the stock's industry; day 3 and day 5 later -> `momentum/news_scores.jsonl`, `momentum/news_scorecard.md` |
+
+`config/news_history.json` (built by `research/news_history.py` from daily data) gives each F&O stock's usual
+daily move and how it behaved on past news-like days. The code is in `momentum/newstrack.py`; it never
+reads or writes the older momentum picks.
