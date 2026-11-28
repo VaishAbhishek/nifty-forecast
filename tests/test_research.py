@@ -72,3 +72,36 @@ class Run(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Daily(unittest.TestCase):
+    def test_download_combine_resume(self):
+        from research import fetch_daily as fd
+        tmp = Path(tempfile.mkdtemp())
+        old = (fd.OUT, fd.equity_keys, fd.api.daily, fd.PACE_S)
+        calls = []
+
+        def daily(key, frm, to):
+            calls.append((key, frm, to))
+            if key == "NSE_EQ|BAD":
+                raise RuntimeError("HTTP 400")
+            d0 = date.fromisoformat(frm)
+            return [{"date": (d0 + timedelta(days=i)).isoformat(), "o": 1, "h": 2, "l": 0.5, "c": 1.5, "v": 9}
+                    for i in range(3)]
+        try:
+            fd.OUT, fd.PACE_S = tmp, 0
+            fd.equity_keys = lambda: {"AAA": "NSE_EQ|AAA", "BAD": "NSE_EQ|BAD", "M&M": "NSE_EQ|MM"}
+            fd.api.daily = daily
+            fd.run(date(2025, 1, 1), date(2025, 1, 10))
+            man = json.loads((tmp / "daily" / "manifest.json").read_text())
+            self.assertEqual(man["symbols_ok"], 3)          # AAA, M&M, Nifty
+            self.assertEqual(len(man["failed"]), 1)
+            with gzip.open(tmp / "daily" / "all.csv.gz", "rt") as f:
+                rows = list(csv.DictReader(f))
+            self.assertEqual({r["sym"] for r in rows}, {"AAA", "M&M", "NIFTY50"})
+            calls.clear()
+            fd.run(date(2025, 1, 1), date(2025, 1, 10))   # resume: only the failed one is asked again
+            self.assertTrue(all(c[0] == "NSE_EQ|BAD" for c in calls))
+        finally:
+            fd.OUT, fd.equity_keys, fd.api.daily, fd.PACE_S = old
+            shutil.rmtree(tmp)
