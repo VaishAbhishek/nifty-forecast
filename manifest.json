@@ -1,0 +1,79 @@
+{
+ "created": "2026-11-28T18:27:15+05:30",
+ "from": "2026-10-01",
+ "to": "2026-11-27",
+ "groups": {
+  "private_banks": [
+   "HDFCBANK",
+   "ICICIBANK",
+   "AXISBANK",
+   "KOTAKBANK"
+  ],
+  "psu_banks_lenders": [
+   "SBIN",
+   "BANKBARODA",
+   "BAJFINANCE",
+   "SHRIRAMFIN"
+  ],
+  "it": [
+   "TCS",
+   "INFY",
+   "HCLTECH",
+   "WIPRO"
+  ],
+  "auto": [
+   "MARUTI",
+   "M&M",
+   "BAJAJ-AUTO",
+   "EICHERMOT"
+  ],
+  "metals_energy": [
+   "TATASTEEL",
+   "HINDALCO",
+   "RELIANCE",
+   "ONGC"
+  ],
+  "defence_capgoods": [
+   "LT",
+   "BEL",
+   "HAL",
+   "BHARTIARTL"
+  ]
+ },
+ "instruments": {
+  "TCS": {
+   "key": "NSE_EQ|INE467B01029",
+   "kind": "stock",
+   "file": "minutes/TCS.csv.gz",
+   "rows": 14320,
+   "days": 39,
+   "first": "2026-10-01",
+   "last": "2026-11-27",
+   "empty_months": [],
+   "errors": []
+  },
+  "Nifty 50": {
+   "key": "NSE_INDEX|Nifty 50",
+   "kind": "index",
+   "file": "minutes/Nifty_50.csv.gz",
+   "rows": 14320,
+   "days": 39,
+   "first": "2026-10-01",
+   "last": "2026-11-27",
+   "empty_months": [],
+   "errors": []
+  },
+  "India VIX": {
+   "key": "NSE_INDEX|India VIX",
+   "kind": "index",
+   "file": "minutes/India_VIX.csv.gz",
+   "rows": 14320,
+   "days": 39,
+   "first": "2026-10-01",
+   "last": "2026-11-27",
+   "empty_months": [],
+   "errors": []
+  }
+ },
+ "missing_symbols": []
+}
