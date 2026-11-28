@@ -15,13 +15,22 @@ ENVF="$HOME/.nifty_forecast_env"
 KEY="$HOME/.ssh/nifty_forecast_deploy"
 
 [ -f "$ENVF" ] || { echo "missing $ENVF"; exit 1; }
-set -a; . "$ENVF"; set +a
+# Read only KEY=VALUE lines (a stray comment line in the file is then harmless)
+while IFS= read -r line || [ -n "$line" ]; do
+  case "$line" in [A-Za-z_]*=*) export "$line";; esac
+done < "$ENVF"
 export NR_DATA_DIR="$OUT"
 mkdir -p "$OUT"
 
 cd "$CODE" || exit 1
-nice -n 10 python3 -m research.fetch_minutes "$@"
+# Cap this process at about 400 MB so it can never push the EMA bot out of memory:
+# past the cap Python stops with a MemoryError instead of the kernel killing things.
+( ulimit -v 400000; exec nice -n 10 python3 -m research.fetch_minutes "$@" )
 rc=$?
+if [ $rc -ne 0 ]; then
+  echo "download stopped with code $rc: not pushed. Run this script again to resume."
+  exit $rc
+fi
 
 # A test run with --only is not pushed
 case " $* " in *" --only "*) echo "test run: not pushed (data is in $OUT)"; exit $rc;; esac

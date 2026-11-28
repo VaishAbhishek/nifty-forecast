@@ -132,9 +132,35 @@ def write_csv_gz(path, bars):
     tmp.replace(path)
 
 
-def read_csv_gz(path):
-    with gzip.open(path, "rt") as f:
-        return list(csv.DictReader(f))
+def merge_parts(parts, dest):
+    """Stream the monthly files, oldest first, into one file. Holds one row at a time,
+    so memory stays flat however long the history is (the VM is small and shared with the EMA bot).
+    Returns (rows written, sorted list of trading days)."""
+    nrows, days, last_ts = 0, [], ""
+    if not parts:
+        return 0, []
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    tmp = dest.with_suffix(dest.suffix + ".tmp")
+    with gzip.open(tmp, "wt", compresslevel=6) as out:
+        w = csv.writer(out)
+        w.writerow(["ts", "o", "h", "l", "c", "v"])
+        for part in parts:                      # file names are YYYY-MM, so sorted = oldest first
+            with gzip.open(part, "rt") as f:
+                rd = csv.reader(f)
+                next(rd, None)
+                for row in rd:
+                    if not row or row[0] <= last_ts:   # duplicates or out of order: skip
+                        continue
+                    last_ts = row[0]
+                    if not days or days[-1] != row[0][:10]:
+                        days.append(row[0][:10])
+                    w.writerow(row)
+                    nrows += 1
+    if nrows:
+        tmp.replace(dest)
+    else:
+        tmp.unlink()
+    return nrows, days
 
 
 def run(start, end, only=None):
@@ -171,29 +197,16 @@ def run(start, end, only=None):
             else:
                 empty.append(frm.strftime("%Y-%m"))
             time.sleep(PACE_S)
-        rows = []
-        for part in sorted(raw_dir.glob("*.csv.gz")):
-            rows.extend(read_csv_gz(part))
-        seen, merged = set(), []
-        for r in rows:
-            if r["ts"] not in seen:
-                seen.add(r["ts"])
-                merged.append(r)
-        merged.sort(key=lambda r: r["ts"])
         dest = OUT / "minutes" / ("%s.csv.gz" % safe_name(name))
-        if merged:
-            dest.parent.mkdir(parents=True, exist_ok=True)
-            with gzip.open(dest, "wt", compresslevel=6) as f:
-                w = csv.DictWriter(f, fieldnames=["ts", "o", "h", "l", "c", "v"])
-                w.writeheader()
-                w.writerows(merged)
-        days = sorted({r["ts"][:10] for r in merged})
+        nrows, days = merge_parts(sorted(raw_dir.glob("*.csv.gz")), dest)
         manifest["instruments"][name] = {
-            "key": key, "kind": kind, "file": "minutes/%s.csv.gz" % safe_name(name) if merged else None,
-            "rows": len(merged), "days": len(days), "first": days[0] if days else None,
+            "key": key, "kind": kind, "file": "minutes/%s.csv.gz" % safe_name(name) if nrows else None,
+            "rows": nrows, "days": len(days), "first": days[0] if days else None,
             "last": days[-1] if days else None, "empty_months": empty, "errors": errors}
+        merged = nrows
+        (OUT / "manifest.json").write_text(json.dumps(manifest, indent=1))   # progress survives a crash
         log("[%d/%d] %-20s %7d rows, %3d days, %s to %s%s" % (
-            n, len(targets), name, len(merged), len(days), days[0] if days else "-", days[-1] if days else "-",
+            n, len(targets), name, merged, len(days), days[0] if days else "-", days[-1] if days else "-",
             ("  ERRORS %d" % len(errors)) if errors else ""))
     manifest["missing_symbols"] = missing
     (OUT / "manifest.json").write_text(json.dumps(manifest, indent=1))
