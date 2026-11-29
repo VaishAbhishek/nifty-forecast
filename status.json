@@ -101,33 +101,39 @@
  "momentum_selftest": {
   "checks": [
    {
-    "detail": "218 F&O stocks, Nifty future NSE_FO|61471, e.g. ['360ONE', 'ABB', 'ABCAPITAL']",
+    "detail": "218 F&O stocks, Nifty future NSE_FO|58875, e.g. ['360ONE', 'ABB', 'ABCAPITAL']",
     "name": "fo_universe",
     "ok": true,
     "required": true
    },
    {
-    "detail": "RELIANCE last 1377.5 prev 1375.6 volume 13167730.0 iep 0.0 traded_on 2026-11-20 | future oi 52886500.0 prev_oi 47137500.0",
+    "detail": "RELIANCE last 1382.6 prev 1396.2 volume 12173225.0 iep 0.0 traded_on 2026-11-27 | future oi 150548000.0 prev_oi 147516000.0",
     "name": "quote_fields",
     "ok": true,
     "required": true
    },
    {
-    "detail": "RELIANCE: 28 daily (last volume 13167730), 375 five-minute bars",
+    "detail": "RELIANCE: 27 daily (last volume 12173225), 300 five-minute bars",
     "name": "candles_with_volume",
     "ok": true,
     "required": true
    },
    {
-    "detail": "RELIANCE {'expiry': '2026-11-23', 'sessions_left': 1, 'straddle_pct': 1.72, 'day_move_pct': 2.16, 'atm_iv': 22.3, 'pcr': 0.75}",
+    "detail": "RELIANCE {'expiry': '2026-12-29', 'sessions_left': 22, 'straddle_pct': 5.66, 'day_move_pct': 1.51, 'atm_iv': 24.0, 'pcr': 0.64}",
     "name": "stock_option_chain",
     "ok": true,
     "required": false
    },
    {
-    "detail": "{'fii_cash': {'date': '2026-11-20', 'net': 10308.4}, 'fii_index_fut': {'date': '2026-11-20', 'net': -369.8, 'long_share': 0.341}, 'fii_stock_fut': {'date': '2026-11-20', 'net': 770.4, 'long_share': 0.579}, 'dii_cash': {'date': '2026-11-20',",
+    "detail": "{'fii_cash': {'date': '2026-11-27', 'net': 1634.3}, 'fii_index_fut': {'date': '2026-11-27', 'net': -785.3, 'long_share': 0.221}, 'fii_stock_fut': {'date': '2026-11-27', 'net': -2159.2, 'long_share': 0.571}, 'dii_cash': {'date': '2026-11-27'",
     "name": "fii_dii",
     "ok": true,
+    "required": false
+   },
+   {
+    "detail": "NetError: HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't have permission to access \"http&#58;&#47;&#47;api&#46;bseind",
+    "name": "bse_filings",
+    "ok": false,
     "required": false
    },
    {
@@ -143,9 +149,9 @@
     "required": true
    }
   ],
-  "code": "07ec3b2e61",
+  "code": "1081c008ab",
   "ok": true,
-  "ts": "2026-11-22T20:36:29+05:30"
+  "ts": "2026-11-29T20:26:57+05:30"
  },
  "morning": {
   "checks": [
@@ -298,13 +304,13 @@
  "selftest": {
   "checks": [
    {
-    "detail": "15 candles, last 2026-11-20 close 25800.6",
+    "detail": "13 candles, last 2026-11-27 close 25607.2",
     "name": "upstox_nifty_daily",
     "ok": true,
     "required": true
    },
    {
-    "detail": "15 candles, last 2026-11-20 close 17.32",
+    "detail": "13 candles, last 2026-11-27 close 16.55",
     "name": "upstox_vix_daily",
     "ok": true,
     "required": true
@@ -316,7 +322,7 @@
     "required": true
    },
    {
-    "detail": "185 candles, first bar times ['09:15', '09:45']",
+    "detail": "169 candles, first bar times ['09:15', '09:45']",
     "name": "upstox_30min_history",
     "ok": true,
     "required": false
@@ -328,19 +334,19 @@
     "required": false
    },
    {
-    "detail": "{'o': 25368.0, 'h': 25808.8, 'l': 25345.2, 'c': 25800.6, 'last': 25800.6}",
+    "detail": "{'o': 25839.25, 'h': 25909.15, 'l': 25565.9, 'c': 25607.2, 'last': 25607.2}",
     "name": "upstox_quote_ohlc",
     "ok": true,
     "required": false
    },
    {
-    "detail": "gift 25838.00 (+1.40%); brent 91.88 (-0.87%); usdinr 92.66 (-0.66%); spx 7036.03 (-2.52%); nasdaq 23038.01 (-3.96%)",
+    "detail": "gift 25905.50 (-0.35%); brent 90.37 (-1.48%); usdinr 92.98 (+0.59%); spx 7325.10 (+1.68%); nasdaq 24150.50 (+2.30%)",
     "name": "brent_usdinr_gift_us",
     "ok": true,
     "required": false
    },
    {
-    "detail": "{'expiry': '2026-11-23', 'atm_strike': 25800.0, 'straddle': 225.2, 'pcr': 1.69, 'sessions_left': 1, 'implied_day_move': 282.0, 'call_wall': 26000.0, 'put_wall': 25000.0, 'max_pain': 25500.0}",
+    "detail": "{'expiry': '2026-12-01', 'atm_strike': 25600.0, 'straddle': 302.0, 'pcr': 0.59, 'sessions_left': 2, 'implied_day_move': 267.0, 'call_wall': 26000.0, 'put_wall': 25000.0, 'max_pain': 25700.0}",
     "name": "upstox_option_chain",
     "ok": true,
     "required": false
@@ -388,10 +394,10 @@
     "required": true
    }
   ],
-  "code": "07ec3b2e61",
+  "code": "1081c008ab",
   "ok": true,
   "python": "3.10.12",
-  "ts": "2026-11-22T20:36:25+05:30",
-  "tz_now": "2026-11-22T20:36:07+05:30"
+  "ts": "2026-11-29T20:26:53+05:30",
+  "tz_now": "2026-11-29T20:26:31+05:30"
  }
 }
