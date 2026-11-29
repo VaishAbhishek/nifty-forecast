@@ -128,13 +128,24 @@ def nse_rss():
     return out
 
 
-def nse_api():
+def nse_api(day=None):
+    """The whole day's filings when NSE accepts a date range (from_date/to_date, dd-mm-yyyy);
+    otherwise its default list, which holds only the latest ~20."""
     jar = http.cookiejar.CookieJar()
     opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
     _open(NSE_HOME, {"Accept": "text/html"}, opener)
-    body = _open(NSE_API, {"Accept": "application/json", "Referer": NSE_HOME}, opener)
-    js = json.loads(body)
-    rows = js if isinstance(js, list) else (js or {}).get("data") or []
+    rows = []
+    if day:
+        d = "%s-%s-%s" % (day[8:10], day[5:7], day[:4])
+        try:
+            js = json.loads(_open(NSE_API + "&from_date=%s&to_date=%s" % (d, d),
+                                  {"Accept": "application/json", "Referer": NSE_HOME}, opener, timeout=30))
+            rows = js if isinstance(js, list) else (js or {}).get("data") or []
+        except Exception:
+            rows = []
+    if not rows:
+        js = json.loads(_open(NSE_API, {"Accept": "application/json", "Referer": NSE_HOME}, opener))
+        rows = js if isinstance(js, list) else (js or {}).get("data") or []
     return [{"source": "nse_api", "company": r.get("sm_name") or "", "symbol_hint": str(r.get("symbol") or "").upper(),
              "headline": (r.get("attchmntText") or r.get("desc") or "")[:400], "category": r.get("desc") or "",
              "time": r.get("an_dt") or r.get("sort_date"), "url": r.get("attchmntFile")} for r in rows]
@@ -148,7 +159,7 @@ def fetch_all(now):
     """Every reachable source, merged. Returns (items, health {source: {"ok", "n", "error"}})."""
     day = now.date().isoformat()
     health, items = {}, []
-    for name, fn in (("nse_rss", nse_rss), ("nse_api", nse_api), ("bse_api", lambda: bse_api(day))):
+    for name, fn in (("nse_rss", nse_rss), ("nse_api", lambda: nse_api(day)), ("bse_api", lambda: bse_api(day))):
         try:
             got = fn()
             items += got
