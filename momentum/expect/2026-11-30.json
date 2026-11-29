@@ -1,0 +1,232 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-29T21:04:33+05:30",
+ "events": [
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "unknown (usually ~16:00 IST)",
+   "detail": "India Q2 FY27 GDP due from MoSPI. Polls: Reuters/Mint median 7.6%, Informist 7.7%, range 7.4-7.8%; RBI projection 7.2%; Q1 FY27 was 7.8%. Reported.",
+   "source": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf"
+  },
+  {
+   "symbol": null,
+   "type": "monthly_data",
+   "time": "after close (~16:00 IST, by convention)",
+   "detail": "CGA fiscal deficit Apr-Oct, by convention on the last working day; no source found for the exact date.",
+   "source": null
+  },
+  {
+   "symbol": "TECHM",
+   "type": "ex_date",
+   "time": "before open",
+   "detail": "1:1 bonus ex/record date 30 Nov. F&O adjusted by factor 2 (lot 600->1200, strikes halved). Bonus shares trade from 2 Dec. Confirmed.",
+   "source": "https://www.kotakneo.com/news/stocks/tech-mahindra-fixes-30-november-as-1-1-bonus-share-record-date-and-sets-2-december-trading-date/"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "unknown",
+   "detail": "Tata Sons board meeting (agenda: Chandrasekaran reappointment, listing roadmap, funding). On 27 Nov the Bombay HC refused Tata Trusts' plea to stop it; the outcome is subject to final orders (next hearing 18 Jan 2027). RBI listing reply due 12 Dec. Affects TCS, TATASTEEL, TMPV, TRENT, INDHOTEL, TATAPOWER, TATACONSUM, TATAELXSI, TITAN. Reported.",
+   "source": "https://www.businesstoday.in/latest/corporate/story/tata-sons-november-30-board-meet-ipo-roadmap-chandras-third-term-and-funding-top-agenda-570134-2026-11-29"
+  },
+  {
+   "symbol": null,
+   "type": "index_change",
+   "time": "after close",
+   "detail": "MSCI Nov review effective at the 30 Nov close. Adds: COFORGE (~$630m), LICI (~$468m), ADANIGREEN (~$348m), Meesho. Deletes: PIIND (~$119m out). Weight up: JSWSTEEL; down: NTPC, EICHERMOT. Nuvama estimates, reported.",
+   "source": "https://businessupturn.com/finance/stock-market/msci-november-review-coforge-lic-adani-green-and-meesho-added-to-india-index-pi-industries-out-nuvama-table-implies-1-7-billion-net-inflow/"
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "type": "index_change",
+   "time": "effective 21 Dec",
+   "detail": "SHRIRAMFIN replaces TRENT in the Sensex from 21 Dec 2026. Reported.",
+   "source": "https://www.zeebiz.com/markets/stocks/news-sensex-reshuffle-shriram-finance-to-replace-trent-from-dec-21-405825"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "unknown (Monday morning China time)",
+   "detail": "China NBS November PMI; consensus ~49.4. Reported.",
+   "source": "https://edgeconsultancykw.com/week-ahead-29-november-5-december-2026/"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "29 Nov (outcome unknown)",
+   "detail": "OPEC+ ministerial/JMMC met 29 Nov; agreement in principle reported to hold targets through Q1 2027. Final outcome not found.",
+   "source": "https://edgeconsultancykw.com/week-ahead-29-november-5-december-2026/"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "Tue 1 Dec 15:30",
+   "detail": "Nifty weekly expiry 1 Dec: max call OI 26,000, max put OI 25,000, PCR 0.69. Sensex weekly expiry Thu 3 Dec. December monthly expiry 29 Dec (NSE), Sensex monthly 31 Dec.",
+   "source": "https://www.marketcalls.in/futures-and-options/post-market-report-27-november-2026.html"
+  },
+  {
+   "symbol": null,
+   "type": "monthly_data",
+   "time": "1 Dec (PMI ~10:30 IST)",
+   "detail": "1 Dec: November auto sales, HSBC India Manufacturing PMI, GST collections. Services PMI on 3 Dec.",
+   "source": "https://www.businesstoday.in/markets/stocks/story/markets-next-week-sensex-nifty-snap-four-week-winning-run-crude-oil-rbi-policy-gdp-data-in-focus-570115-2026-11-29"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "decision Fri 4 Dec ~10:00 IST",
+   "detail": "RBI MPC 2-4 Dec. Repo 5.50% after the October +25bp; some expect another 25bp hike.",
+   "source": "https://www.potoosresearch.in/news/rbi-mpc-meeting-2-to-4-december-2026/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "1 Dec 20:30 IST; 4 Dec 19:00 IST; FOMC 10 Dec 00:30 IST",
+   "detail": "US: ISM manufacturing and JOLTS on 1 Dec; Bowman testimony on 1 Dec; NFP on 4 Dec (consensus ~+90k, 4.1% unemployment); FOMC 8-9 Dec, with futures reportedly pricing a 25bp hike.",
+   "source": "https://www.bls.gov/schedule/2026/12_sched_list.htm"
+  }
+ ],
+ "expectations": [],
+ "official": [
+  {
+   "symbol": "INDUSTOWER",
+   "kind": "rating",
+   "headline": "ICRA reaffirms AAA(Stable)/A1+; withdraws the rating on Rs 1,375 cr of redeemed NCDs",
+   "published": "2026-11-27 22:59",
+   "url": "https://www.marketsmojo.com/first-bell/2026-11-27",
+   "direction_hint": "NONE",
+   "size": "Rs 1,375 cr of NCDs redeemed"
+  },
+  {
+   "symbol": "YESBANK",
+   "kind": "rating",
+   "headline": "S&P assigns standalone bank ratings BB+rxg/Brxg (excluding government support); issuer ratings unchanged",
+   "published": "2026-11-28 20:39",
+   "url": "https://www.marketsmojo.com/first-bell/2026-11-28",
+   "direction_hint": "NONE",
+   "size": "n/a"
+  },
+  {
+   "symbol": "ONGC",
+   "kind": "sebi",
+   "headline": "NSE and BSE fine ONGC for board-composition non-compliance in Q2; ONGC to seek a waiver",
+   "published": "2026-11-28 21:16",
+   "url": "https://www.marketsmojo.com/first-bell/2026-11-28",
+   "direction_hint": "NONE",
+   "size": "Rs 12.44 lakh each exchange"
+  },
+  {
+   "symbol": "OIL",
+   "kind": "sebi",
+   "headline": "NSE and BSE fine OIL for board-composition non-compliance in the Sept quarter",
+   "published": "2026-11-28 18:46",
+   "url": "https://www.marketsmojo.com/first-bell/2026-11-28",
+   "direction_hint": "NONE",
+   "size": "Rs 9.77 lakh each exchange"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "CUB",
+   "category": "other",
+   "headline": "Change in Management - CCO",
+   "published": "2026-11-29T15:06:44+05:30",
+   "url": "https://nsearchives.nseindia.com/corporate/CUB_29112026150553_Exchange_Intimation_-CCO_29112026.pdf",
+   "substance": "Jayaraman K re-appointed Chief Compliance Officer for 1 year from 1 Dec 2026; in the post since 2023. Routine.",
+   "expected_vs_actual": "n/a, not results",
+   "context": "No dossier generated for 29 Nov",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Nothing; ignore",
+   "linked": []
+  },
+  {
+   "symbol": "DIXON",
+   "category": "noise",
+   "headline": "Schedule of investor meet",
+   "published": "2026-11-29T13:27:53+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/DIXON_29112026132725_InvestorMeetIntimation29112026.pdf",
+   "substance": "In-person meets: CHIPTRONICS 2026 (3 Dec), group meeting with Jennison, Pictet, Rothschild, Sands etc. (4 Dec). No UPSI.",
+   "expected_vs_actual": "n/a",
+   "context": "No dossier",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Nothing",
+   "linked": []
+  },
+  {
+   "symbol": "TMPV",
+   "category": "noise",
+   "headline": "Newspaper publication (postal ballot)",
+   "published": "2026-11-29T13:51:22+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_29112026135111_NSEBSENewspaper.pdf",
+   "substance": "Postal ballot ads: LTI scheme 2026 (up to 50 lakh units, ~0.13% dilution) plus Iveco-related resolutions; e-voting 29 Nov to 28 Dec.",
+   "expected_vs_actual": "n/a",
+   "context": "Tata group in focus around the Tata Sons board meet on 30 Nov",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Tata Sons meeting headlines, not this filing",
+   "linked": [
+    "TCS",
+    "TATASTEEL",
+    "TRENT"
+   ]
+  },
+  {
+   "symbol": "TATASTEEL",
+   "category": "other",
+   "headline": "Carry-over: APL Apollo deal; SEBI chairman says SEBI is examining minority-shareholder protection",
+   "published": "2026-11-27 (post-market report)",
+   "url": "https://www.marketcalls.in/futures-and-options/post-market-report-27-november-2026.html",
+   "substance": "Deal (23 Nov): sells tubes and Colors to APL Apollo for Rs 28,000 cr; buys the promoters' 26.6% at Rs 2,100 plus a 26% open offer at Rs 2,301.40; net outlay ~Rs 4,266 cr.",
+   "expected_vs_actual": "Broker targets Rs 179-241 after the deal (JPM 179, MS 185, MOSL 190, Jefferies 240); no rating changes",
+   "context": "-7.9% on the week, worst Nifty stock, 52-week low; metals +1.38% on Fri",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Any SEBI action or deal-structure change; whether it holds the 52-week low",
+   "linked": [
+    "APLAPOLLO",
+    "JSWSTEEL",
+    "JINDALSTEL"
+   ]
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "category": "other",
+   "headline": "Carry-over: Tata Steel deal; brokers downgrade (ICICI Sec Sell Rs 1,345, Axis Sell Rs 1,420, Nuvama Hold)",
+   "published": "2026-11-25",
+   "url": "https://www.tradingview.com/news/moneycontrol:c8dd50da7094b:0-apl-apollo-tubes-stock-brokerages-slash-price-targets-on-debt-earnings-concerns-following-tata-steel-deal/",
+   "substance": "Fell ~33% from 20 Nov to 25 Nov (~Rs 1,419.5) on debt worries; open offer at Rs 2,301.40 is far above the price; +4% on 27 Nov.",
+   "expected_vs_actual": "n/a",
+   "context": "Deep drawdown; SEBI scrutiny could change the offer terms either way",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "SEBI headlines; whether the 27 Nov bounce follows through",
+   "linked": [
+    "TATASTEEL"
+   ]
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "category": "other",
+   "headline": "FY27 AUM guidance cut to 15-17% from 18%; RBI-audit talk denied; Sensex inclusion from 21 Dec",
+   "published": "2026-11-27",
+   "url": "https://www.equitypandit.com/shriram-finance-share-fall-4-over-slow-growth-outlook/",
+   "substance": "AUM growth guidance cut 1-3 pts (weak monsoon, stress in drought areas). Closed Rs 923.80, -3.96% on 27 Nov, ~-5% on the week, 11-month low.",
+   "expected_vs_actual": "Guidance below the prior 18%",
+   "context": "Weak into Monday; passive Sensex buying ahead of 21 Dec is a counterweight",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Follow-through below Rs 920 vs a bounce on the index-inclusion bid",
+   "linked": [
+    "TRENT",
+    "CHOLAFIN",
+    "BAJFINANCE"
+   ]
+  }
+ ],
+ "regime": "Week of 23-27 Nov: Nifty -0.75% (25,607), Bank Nifty -2.5%; IT +4.6%, realty and pharma up; PSU banks -3.9%, metals -3.2%, media -4.6%; FII net +Rs 17,630 cr (5th buying week), DII +6,333 cr; VIX ~16.5.",
+ "global": "Fri: S&P +1.6%, Nasdaq +2.3%, SOX +4.7%; US 10-yr 4.94%; DXY 104; Brent ~$91-95 (sources disagree); INR ~93/$ (weak); Fed hike priced for 9 Dec; Gift Nifty not found.",
+ "notes": "No F&O results on 30 Nov and no material weekend filings. Check first: (1) Gift Nifty vs the US tech rally after IT's +4.6% week; (2) Tata Sons board outcome and Tata stocks; (3) GDP print after the close (consensus 7.6%); (4) MSCI close-of-day flows in COFORGE, LICI, ADANIGREEN (in) and PIIND (out); (5) TECHM trading ex-bonus at half price, so do not misread it as a gap. No dossier or prior expect file existed; feed URLs use nseindia.in for two filings. Market sources are mostly secondary and reported."
+}
