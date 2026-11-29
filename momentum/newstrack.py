@@ -100,7 +100,8 @@ def load_newspicks(today, run="0930"):
                "source": str(p.get("source") or "")[:200],
                "ref_price": _f(p.get("ref_price")), "stop": _f(p.get("stop")), "target": _f(p.get("target")),
                "reason_skipped": str(p.get("reason_skipped") or "")[:200],
-               "news_time": str(p.get("news_time") or "")[:25] or None, "run": run}
+               "news_time": str(p.get("news_time") or "")[:25] or None, "run": run,
+               "edge": str(p.get("edge") or "")[:240] or None, "context": str(p.get("context") or "")[:240] or None}
         for g in GROUPS:
             row[g] = str(p.get(g) or "unknown").lower().strip()[:20]
         return row
