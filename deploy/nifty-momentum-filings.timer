@@ -1,0 +1,14 @@
+[Unit]
+Description=Exchange filings for F&O stocks: every 2 min in market hours, every 10 min mornings and evenings, every 30 min at weekends
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 09..15:00/2:00 Asia/Kolkata
+OnCalendar=*-*-* 07..08:00/10:00 Asia/Kolkata
+OnCalendar=*-*-* 16..21:00/10:00 Asia/Kolkata
+OnCalendar=Sat,Sun *-*-* 09..15:00/30:00 Asia/Kolkata
+AccuracySec=5s
+Persistent=false
+Unit=nifty-momentum@filings.service
+
+[Install]
+WantedBy=timers.target

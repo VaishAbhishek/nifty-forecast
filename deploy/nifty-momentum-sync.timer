@@ -9,6 +9,13 @@ OnCalendar=Mon..Fri *-*-* 08:27:00 Asia/Kolkata
 OnCalendar=Mon..Fri *-*-* 09:31:20 Asia/Kolkata
 OnCalendar=Mon..Fri *-*-* 09:45:50 Asia/Kolkata
 OnCalendar=Mon..Fri *-*-* 10:02:00 Asia/Kolkata
+# Filings for the 09:27 report; midday snapshots and picks; evening filings for the 21:00 prep task (Sun-Thu)
+OnCalendar=Mon..Fri *-*-* 09:25:00 Asia/Kolkata
+OnCalendar=Mon..Fri *-*-* 11:31:20 Asia/Kolkata
+OnCalendar=Mon..Fri *-*-* 11:58:00 Asia/Kolkata
+OnCalendar=Mon..Fri *-*-* 13:31:20 Asia/Kolkata
+OnCalendar=Mon..Fri *-*-* 13:58:00 Asia/Kolkata
+OnCalendar=Sun,Mon,Tue,Wed,Thu *-*-* 20:50:00 Asia/Kolkata
 OnCalendar=Mon..Fri *-*-* 09:05:40 Asia/Kolkata
 OnCalendar=Mon..Fri *-*-* 09:10:30 Asia/Kolkata
 OnCalendar=Mon..Fri *-*-* 16:12:00 Asia/Kolkata

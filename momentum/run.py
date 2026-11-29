@@ -7,8 +7,10 @@ check30  09:47  the same after 30 minutes
 watch    every minute 09:16-15:16: alerts on engine trades (entry 09:20-10:15, half at 2R,
          VWAP trail, out by 15:00, daily stop at -3R) and on swing picks
 eod      16:05  scores the day's picks, updates the scorecard, saves futures open interest
-snap     09:30, 09:45  live snapshot of every F&O stock for the 09:30 news report (momentum/newstrack.py)
-newscheck 10:30, 12:00  the news picks against their reference prices
+snap     09:30, 09:45, 11:30, 13:30  live snapshot of every F&O stock for the news reports (momentum/newstrack.py)
+newscheck 10:30, 12:00, 15:00  the news picks against their reference prices
+filings  07:00-22:00 every day  new exchange filings for F&O stocks; Telegram alerts in market hours (momentum/filings.py)
+filingsprobe  by hand: which filings sources answer from this machine
 
 Advisory and read-only. It places no orders and does not touch the EMA bot or the forecast rules.
 """
@@ -24,14 +26,14 @@ from forecast import store, telegram
 from forecast import upstox as ux
 from forecast.config import CONFIG_DIR, git_sha, now_ist, redact
 
-from . import api, brief, calc, newstrack
+from . import api, brief, calc, filings, newstrack
 
 D = "momentum/"
 OPENVOL = "cache/momentum_openvol.json"
 WINDOWS = {"data": (dtime(7, 30), dtime(9, 0)), "preopen": (dtime(9, 0), dtime(9, 14)),
            "check5": (dtime(9, 18), dtime(9, 35)), "check30": (dtime(9, 40), dtime(10, 20)),
            "eod": (dtime(15, 45), dtime(23, 30)),
-           "snap": (dtime(9, 28), dtime(9, 52)), "newscheck": (dtime(10, 25), dtime(12, 15))}
+           "snap": (dtime(9, 28), dtime(13, 45)), "newscheck": (dtime(10, 25), dtime(15, 10))}
 IN_PLAY_RELVOL = 3.0   # rules v2: at least 3x usual opening volume, and only the top IN_PLAY_TOP
 IN_PLAY_TOP = 10
 SWING_TOP = 12
@@ -1006,8 +1008,14 @@ def cmd_eod(args):
     except Exception as e:
         checks.append({"name": "engine_trades", "ok": False, "detail": redact(str(e))[:120]})
 
-    # 5. the 09:30 news report's picks (separate files; a failure here never stops the rest)
+    # 5. the news reports' picks and the speed of material filings (separate files; a failure here never stops the rest)
     news_msg = None
+    try:
+        n = filings.speed(today, latest.get("session") or today, universe,
+                          (store.read_json(D + "eod_latest.json") or {}).get("stocks") or {}, sleep=api.PACE_S)
+        checks.append({"name": "filings_speed", "ok": True, "detail": "%d filings measured" % n})
+    except Exception as e:
+        checks.append({"name": "filings_speed", "ok": False, "detail": redact(str(e))[:120]})
     try:
         nchecks, ntoday, nsc = newstrack.score_news(today, universe)
         checks += nchecks
@@ -1122,14 +1130,15 @@ def cmd_selftest(args):
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="momentum.run", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("command", choices=["data", "preopen", "check5", "check30", "watch", "eod", "selftest",
-                                                "snap", "newscheck"])
+                                                "snap", "newscheck", "filings", "filingsprobe"])
     ap.add_argument("--dry-run", action="store_true", help="print Telegram messages instead of sending")
     ap.add_argument("--force", action="store_true", help="run outside the normal time window")
     ap.add_argument("--no-telegram", action="store_true", help="selftest: skip the Telegram test message")
     args = ap.parse_args(argv)
     fn = {"data": cmd_data, "preopen": cmd_preopen, "check5": lambda a: cmd_check(a, "5"),
           "check30": lambda a: cmd_check(a, "30"), "watch": cmd_watch, "eod": cmd_eod, "selftest": cmd_selftest,
-          "snap": lambda a: newstrack.cmd_snap(a, stage), "newscheck": lambda a: newstrack.cmd_newscheck(a, stage)}[args.command]
+          "snap": lambda a: newstrack.cmd_snap(a, stage), "newscheck": lambda a: newstrack.cmd_newscheck(a, stage),
+          "filings": lambda a: filings.cmd_filings(a, now_ist, telegram), "filingsprobe": lambda a: filings.cmd_probe(a, now_ist)}[args.command]
     try:
         return fn(args)
     except Exception as e:

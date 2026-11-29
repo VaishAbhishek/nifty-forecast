@@ -61,12 +61,29 @@ def _hm(x):
         return None
 
 
-def load_newspicks(today):
-    """momentum/newspicks/<date>.json -> (published time, picks, seen). Tolerant of loose input."""
-    raw = store.read_json(D + "newspicks/%s.json" % today) or {}
-    if not isinstance(raw, dict):
+def load_runs(today):
+    """Every news report of the day: <date>.json (the 09:30 run) and <date>_<HHMM>.json (midday runs).
+    -> [(run, published time, picks, seen)] in time order."""
+    out = []
+    folder = store._path(D + "newspicks")
+    for p in sorted(folder.glob("%s*.json" % today)) if folder.exists() else []:
+        stem = p.stem
+        run = stem[len(today) + 1:] if len(stem) > len(today) else "0930"
+        if not (stem == today or (stem.startswith(today + "_") and run.isdigit())):
+            continue
+        pub, picks, seen = load_newspicks(today, run)
+        if pub is not None:
+            out.append((run, pub, picks, seen))
+    return sorted(out, key=lambda x: x[1])
+
+
+def load_newspicks(today, run="0930"):
+    """One news report file -> (published time, picks, seen). Tolerant of loose input."""
+    name = "newspicks/%s.json" % today if run == "0930" else "newspicks/%s_%s.json" % (today, run)
+    raw = store.read_json(D + name) or {}
+    if not isinstance(raw, dict) or not raw:
         return None, [], []
-    pub = _hm(raw.get("generated")) or dtime(9, 50)
+    pub = _hm(raw.get("generated")) or (dtime(9, 50) if run == "0930" else dtime(int(run[:2]), int(run[2:])))
 
     def clean(p, picked):
         if not isinstance(p, dict):
@@ -82,7 +99,8 @@ def load_newspicks(today):
                "headline": str(p.get("headline") or p.get("news") or "")[:240],
                "source": str(p.get("source") or "")[:200],
                "ref_price": _f(p.get("ref_price")), "stop": _f(p.get("stop")), "target": _f(p.get("target")),
-               "reason_skipped": str(p.get("reason_skipped") or "")[:200]}
+               "reason_skipped": str(p.get("reason_skipped") or "")[:200],
+               "news_time": str(p.get("news_time") or "")[:25] or None, "run": run}
         for g in GROUPS:
             row[g] = str(p.get(g) or "unknown").lower().strip()[:20]
         return row
@@ -93,7 +111,16 @@ def load_newspicks(today):
     return pub, picks, seen
 
 
-# ------------------------------------------------------------------ 09:30 / 09:45 snapshot
+# ------------------------------------------------------------------ snapshots (09:30, 09:45, 11:30, 13:30)
+
+SNAP_TIMES = ("0930", "0945", "1130", "1330")
+
+
+def snap_label(t):
+    """The scheduled snapshot nearest to time t (the timers fire 30 seconds after each)."""
+    mins = t.hour * 60 + t.minute
+    return min(SNAP_TIMES, key=lambda s: abs(int(s[:2]) * 60 + int(s[2:]) - mins))
+
 
 def _index_keys():
     keys = {"Nifty 50": api.NIFTY, "India VIX": api.VIX}
@@ -112,7 +139,7 @@ def cmd_snap(args, stage):
     gate = stage("snap", args, now)
     if gate is not None:
         return gate
-    label = "0930" if now.time() < dtime(9, 40) else "0945"
+    label = snap_label(now.time())
     universe = api.load_universe()["stocks"]
     feats = (store.read_json(D + "latest.json") or {}).get("stocks") or {}
     idx_keys = _index_keys()
@@ -199,14 +226,14 @@ def cmd_newscheck(args, stage):
     gate = stage("newscheck", args, now)
     if gate is not None:
         return gate
-    pub, picks, _ = load_newspicks(today)
-    if not picks:
+    runs = [(run, pub, picks) for run, pub, picks, _ in load_runs(today) if picks and pub <= now.time()]
+    if not runs:
         store.set_status("momentum_newscheck", True, [], {"skipped": "no news picks today"})
         store.log("momentum newscheck: no news picks")
         return 0
     universe = api.load_universe()["stocks"]
     rows = []
-    for p in picks:
+    for run, pub, p in [(run, pub, p) for run, pub, picks in runs for p in picks]:
         s = universe.get(p["symbol"])
         if not s:
             rows.append(dict(p, status="not in F&O list"))
@@ -232,7 +259,7 @@ def check_message(out):
     for r in out["picks"]:
         st = {"stopped": "STOPPED", "target": "TARGET HIT"}.get(r.get("status"), "")
         mv = r.get("move")
-        lines.append("%s %s %s %s" % (telegram.esc(r["symbol"]), r["direction"],
+        lines.append("%s %s (%s) %s %s" % (telegram.esc(r["symbol"]), r["direction"], r.get("run", "0930"),
                                       ("%+.2f%% since the report" % mv) if mv is not None else "-", st))
     lines.append("<i>Paper only. Moves are in the pick's direction, from its reference price.</i>")
     return "\n".join(lines)
@@ -244,8 +271,7 @@ def score_news(today, universe):
     """Score today's news picks and seen items, then fill day-3 and day-5 results. Returns check dicts."""
     checks = []
     rows = store.load(D + "news_scores.jsonl")
-    have = {(r["date"], r["symbol"]) for r in rows}
-    pub, picks, seen = load_newspicks(today)
+    have = {(r["date"], r["symbol"], r.get("run", "0930")) for r in rows}
     eod = (store.read_json(D + "eod_latest.json") or {})
     eod_stocks = eod.get("stocks") or {} if eod.get("date") == today else {}
     feats = (store.read_json(D + "latest.json") or {}).get("stocks") or {}
@@ -255,12 +281,15 @@ def score_news(today, universe):
         if ind and r.get("chg") is not None:
             ind_chg.setdefault(ind, []).append(r["chg"])
     new, errors = [], 0
-    todo = [p for p in picks + seen if (today, p["symbol"]) not in have and p["symbol"] in universe]
+    todo = [(pub, p) for run, pub, picks, seen in load_runs(today) for p in picks + seen
+            if (today, p["symbol"], run) not in have and p["symbol"] in universe]
+    nifty_all = [b for b in api.intraday(api.NIFTY, 1) if b["date"] == today] if todo else []
     if todo:
-        nifty = _bars_after(api.NIFTY, today, pub)
-        for p in todo:
+        for pub, p in todo:
+            nifty = [b for b in nifty_all if b["ts"].time() >= pub]
             try:
-                bars = _bars_after(universe[p["symbol"]]["eq"], today, pub)
+                day_bars = [b for b in api.intraday(universe[p["symbol"]]["eq"], 1) if b["date"] == today]
+                bars = [b for b in day_bars if b["ts"].time() >= pub]
                 if len(bars) < 10:
                     raise RuntimeError("only %d bars after %s" % (len(bars), pub))
                 entry, close = bars[0]["o"], bars[-1]["c"]
@@ -284,6 +313,18 @@ def score_news(today, universe):
                 else:
                     row["abs_move"] = calc.r2(abs(calc.pct(close, entry)))
                 st = eod_stocks.get(p["symbol"]) or {}
+                prev = st["close"] / (1 + st["chg"] / 100) if st.get("close") and st.get("chg") is not None else None
+                nt = _news_dt(p.get("news_time"), today)
+                if s and prev and day_bars:
+                    if nt is None or nt.date().isoformat() < today or nt.time() < dtime(9, 15):
+                        p_news = prev
+                    else:
+                        p_news = next((b["o"] for b in day_bars if b["ts"].time() >= nt.time()), None)
+                    if p_news:
+                        row["move_before_report"] = calc.r2(calc.pct(entry, p_news) * s)
+                        if nt is not None:
+                            row["report_lag_min"] = round((datetime.combine(datetime.fromisoformat(today).date(), pub, tzinfo=nt.tzinfo)
+                                                                       - nt).total_seconds() / 60, 1)
                 ind = (feats.get(p["symbol"]) or {}).get("industry")
                 peers = [c for c in ind_chg.get(ind, [])]
                 if s and st.get("chg") is not None and len(peers) >= 3:
@@ -307,6 +348,20 @@ def score_news(today, universe):
     p = store._path(D + "news_scorecard.md")
     p.write_text(render_scorecard(sc))
     return checks, [r for r in new if r["picked"]], sc
+
+
+def _news_dt(s, today):
+    """The pick's news time: ISO, 'YYYY-MM-DD HH:MM', or 'HH:MM' (today) -> aware datetime, else None."""
+    s = str(s or "").strip().replace("T", " ")
+    if not s:
+        return None
+    try:
+        if len(s) <= 5:
+            return datetime.fromisoformat("%s %s" % (today, s)).replace(tzinfo=now_ist().tzinfo)
+        dt = datetime.fromisoformat(s[:19])
+        return dt if dt.tzinfo else dt.replace(tzinfo=now_ist().tzinfo)
+    except ValueError:
+        return None
 
 
 def fill_days(rows, universe, today):
@@ -363,6 +418,15 @@ def scorecard(rows):
     picks = [r for r in rows if r.get("picked")]
     seen = [r for r in rows if not r.get("picked") and _sign(r.get("direction"))]
     sc = {"sessions": len({r["date"] for r in rows}), "picks": _stats(picks), "seen": _stats(seen), "by": {}}
+    mb = [r["move_before_report"] for r in picks if r.get("move_before_report") is not None]
+    lag = [r["report_lag_min"] for r in picks if r.get("report_lag_min") is not None]
+    sc["speed_picks"] = {"n": len(mb), "move_before_report": calc.r2(calc.mean(mb)) if mb else None,
+                         "move_after_report": calc.r2(calc.mean([r["ret_1d"] for r in picks if r.get("move_before_report") is not None
+                                                                 and r.get("ret_1d") is not None])) if mb else None,
+                         "median_report_lag_min": calc.median(lag) if lag else None}
+    from . import filings
+    sc["speed_filings"] = filings.speed_summary(store.load(D + "latency.jsonl"))
+    sc["by"]["run"] = {v: _stats([r for r in picks if r.get("run", "0930") == v]) for v in sorted({r.get("run", "0930") for r in picks})}
     for g in GROUPS:
         vals = sorted({r.get(g, "unknown") for r in picks})
         sc["by"][g] = {v: _stats([r for r in picks if r.get(g, "unknown") == v]) for v in vals}
@@ -385,6 +449,17 @@ def render_scorecard(sc):
            "Seen-not-picked items with a direction are the control group: if they do as well as the picks, "
            "the judgement adds nothing. Do not judge a group before about 30 entries." % sc["sessions"], "",
            head, _line("Picks", sc["picks"]), _line("Seen, not picked", sc["seen"]), ""]
+    sp, sf = sc.get("speed_picks") or {}, sc.get("speed_filings") or {}
+    f = lambda x, fmt: (fmt % x) if x is not None else "-"
+    out += ["## Speed", "",
+            "News picks with a news time: %d. Average move in the pick's direction from the news to the report: %s; "
+            "from the report to the close: %s. Median minutes from news to report: %s."
+            % (sp.get("n", 0), f(sp.get("move_before_report"), "%+.2f%%"), f(sp.get("move_after_report"), "%+.2f%%"),
+               f(sp.get("median_report_lag_min"), "%.0f")),
+            "Material filings measured: %d (%d in market hours). Median minutes from filing to our capture (market hours): %s. "
+            "Median share of the day's move already done when we saw it: %s. The move kept going after we saw it: %s of the time."
+            % (sf.get("n", 0), sf.get("market_hours_n", 0), f(sf.get("median_lag_min"), "%.0f"),
+               f(sf.get("median_share_gone"), "%.2f"), f(sf.get("continued_pct"), "%.0f%%")), ""]
     for g, vals in sc["by"].items():
         out += ["## By %s" % g.replace("_", " "), "", head] + [_line(v, s) for v, s in vals.items()] + [""]
     return "\n".join(out)

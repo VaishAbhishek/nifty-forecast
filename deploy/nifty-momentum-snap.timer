@@ -1,9 +1,11 @@
 [Unit]
-Description=News report: live snapshot of every F&O stock (09:30:30 and 09:45 IST, Mon-Fri)
+Description=News reports: live snapshot of every F&O stock (09:30:30, 09:45, 11:30:30, 13:30:30 IST, Mon-Fri)
 
 [Timer]
 OnCalendar=Mon..Fri *-*-* 09:30:30 Asia/Kolkata
 OnCalendar=Mon..Fri *-*-* 09:45:00 Asia/Kolkata
+OnCalendar=Mon..Fri *-*-* 11:30:30 Asia/Kolkata
+OnCalendar=Mon..Fri *-*-* 13:30:30 Asia/Kolkata
 AccuracySec=1s
 Persistent=false
 Unit=nifty-momentum@snap.service

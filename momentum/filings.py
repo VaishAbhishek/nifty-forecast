@@ -1,0 +1,354 @@
+"""Exchange filings for F&O stocks, from every source the VM can reach, with categories and amounts.
+
+Sources, tried in this order (whichever answer are merged):
+    nse_rss   NSE's announcements RSS feed (nsearchives.nseindia.com)
+    nse_api   NSE's corporate-announcements JSON (needs the site's cookies first)
+    bse_api   BSE's announcements API (refused the Oracle VM with HTTP 403 in Nov 2026)
+
+    python3 -m momentum.run filings        # one pass: new F&O filings -> momentum/filings/<date>.jsonl,
+                                           # Telegram alert for material ones during market hours
+    python3 -m momentum.run filingsprobe   # prints which sources answer from this machine
+
+Advisory and read-only: GET requests only, nothing is posted anywhere but Telegram.
+"""
+import gzip
+import hashlib
+import http.cookiejar
+import json
+import re
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, time as dtime, timedelta
+
+from forecast import net, store
+from forecast.config import IST
+
+from . import api, calc
+
+NSE_RSS = "https://nsearchives.nseindia.com/content/RSS/Online_announcements.xml"
+NSE_HOME = "https://www.nseindia.com/companies-listing/corporate-filings-announcements"
+NSE_API = "https://www.nseindia.com/api/corporate-announcements?index=equities"
+UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36",
+      "Accept-Language": "en-US,en;q=0.9"}
+SEEN = "cache/filings_seen.json"
+
+# (category, words in the headline or exchange category). First match wins, so order matters.
+RULES = [
+    ("noise", ("newspaper", "trading window", "loss of share certificate", "duplicate share", "investor meet",
+               "analyst meet", "analysts/institutional investor meet", "audio recording", "transcript",
+               "change in rta", "certificate under regulation 74", "reg. 74(5)", "74(5)", "closure of trading",
+               "esop", "esos", "allotment of equity shares under esop", "compliance certificate", "postal ballot")),
+    ("results", ("financial result", "financial results", "quarterly result", "unaudited", "audited result",
+                 "outcome of board meeting", "q1 result", "q2 result", "q3 result", "q4 result")),
+    ("board_meeting", ("board meeting intimation", "intimation of board meeting", "prior intimation", "board meeting to consider")),
+    ("rating", ("credit rating", "rating agency", "crisil", "icra", "care ratings", "india ratings", "brickwork", "acuite")),
+    ("regulatory", ("sebi", "show cause", "penalty", "order passed", "court", "nclt", "tribunal", "income tax", "gst demand",
+                    "warning letter", "usfda", "us fda", "form 483", "import alert", "eir", "establishment inspection",
+                    "raid", "search and seizure", "litigation", "arbitration", "cci")),
+    ("order", ("order", "contract", "letter of award", "loa", "letter of intent", "loi", "tender", "work order", "bagged", "secures", "wins")),
+    ("deal", ("acquisition", "acquire", "merger", "amalgamation", "demerger", "scheme of arrangement", "stake", "joint venture",
+              "divest", "sale of", "slump sale", "block deal", "bulk deal", "open offer", "buyback", "buy-back", "takeover")),
+    ("fundraise", ("qip", "qualified institutions placement", "rights issue", "preferential issue", "fund raising", "ncd",
+                   "debentures", "commercial paper", "warrants")),
+    ("insider", ("sast", "regulation 29", "regulation 31", "pledge", "encumbrance", "insider trading", "pit", "promoter")),
+    ("management", ("resignation", "resigns", "appointment", "chief executive", "ceo", "cfo", "managing director",
+                    "whole-time director", "key managerial", "auditor")),
+    ("operations", ("plant", "shutdown", "fire", "accident", "strike", "production", "capacity", "commissioning",
+                    "launch", "approval", "anda", "license", "licence", "monthly sales", "business update")),
+    ("dividend", ("dividend", "record date", "bonus", "split", "sub-division")),
+]
+MATERIAL = {"results", "rating", "regulatory", "order", "deal", "fundraise", "insider", "management", "operations"}
+AMOUNT = re.compile(r"(?:rs\.?|inr|₹)\s*([\d,]+(?:\.\d+)?)\s*(crores?|cr\.?|lakhs?|lacs?|millions?|mn|billions?|bn)\b", re.I)
+AMOUNT2 = re.compile(r"([\d,]+(?:\.\d+)?)\s*(crores?|cr\.?)\b", re.I)
+
+
+def classify(headline, category=""):
+    text = "%s %s" % (str(headline or "").lower(), str(category or "").lower())
+    for cat, words in RULES:
+        for w in words:
+            if re.search(r"(?<![a-z0-9])%s(?![a-z0-9])" % re.escape(w), text):
+                return cat
+    return "other"
+
+
+def amount_crore(text):
+    """The largest rupee amount mentioned, in crore, or None."""
+    best = None
+    for rx in (AMOUNT, AMOUNT2):
+        for m in rx.finditer(str(text or "")):
+            try:
+                v = float(m.group(1).replace(",", ""))
+            except ValueError:
+                continue
+            u = m.group(2).lower()
+            v = v if u.startswith("cr") else v / 100 if u.startswith(("lakh", "lac")) else \
+                v / 10 if u.startswith(("million", "mn")) else v * 100
+            best = v if best is None else max(best, v)
+        if best is not None:
+            return round(best, 1)
+    return None
+
+
+def parse_time(s):
+    """Exchange time strings -> aware IST datetime, or None."""
+    s = str(s or "").strip()
+    if not s:
+        return None
+    try:
+        dt = datetime.fromisoformat(s)
+        return dt.astimezone(IST) if dt.tzinfo else dt.replace(tzinfo=IST)
+    except ValueError:
+        pass
+    for fmt in ("%d-%b-%Y %H:%M:%S", "%d-%b-%Y %H:%M", "%Y-%m-%dT%H:%M:%S.%f", "%Y-%m-%dT%H:%M:%S", "%Y-%m-%d %H:%M:%S",
+                "%a, %d %b %Y %H:%M:%S %z", "%a, %d %b %Y %H:%M:%S %Z", "%d %b %Y %H:%M:%S"):
+        try:
+            dt = datetime.strptime(s, fmt)
+        except ValueError:
+            continue
+        return dt.astimezone(IST) if dt.tzinfo else dt.replace(tzinfo=IST)
+    return None
+
+
+def _open(url, headers, opener, timeout=20):
+    req = urllib.request.Request(url, headers=dict(UA, **(headers or {})))
+    with opener.open(req, timeout=timeout) as r:
+        body = r.read()
+    return gzip.decompress(body) if body[:2] == b"\x1f\x8b" else body
+
+
+def nse_rss():
+    status, body = net.request(NSE_RSS, headers=dict(UA, Accept="application/rss+xml, text/xml"), timeout=20, retries=1)
+    root = ET.fromstring(body)
+    out = []
+    for it in root.iter("item"):
+        g = lambda k: (it.findtext(k) or "").strip()
+        title, desc = g("title"), g("description")
+        out.append({"source": "nse_rss", "company": title.split(" - ")[0].strip(), "symbol_hint": title.split(" - ")[0].strip().upper(),
+                    "headline": (desc or title)[:400], "category": "", "time": g("pubDate"), "url": g("link")})
+    return out
+
+
+def nse_api():
+    jar = http.cookiejar.CookieJar()
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
+    _open(NSE_HOME, {"Accept": "text/html"}, opener)
+    body = _open(NSE_API, {"Accept": "application/json", "Referer": NSE_HOME}, opener)
+    js = json.loads(body)
+    rows = js if isinstance(js, list) else (js or {}).get("data") or []
+    return [{"source": "nse_api", "company": r.get("sm_name") or "", "symbol_hint": str(r.get("symbol") or "").upper(),
+             "headline": (r.get("attchmntText") or r.get("desc") or "")[:400], "category": r.get("desc") or "",
+             "time": r.get("an_dt") or r.get("sort_date"), "url": r.get("attchmntFile")} for r in rows]
+
+
+def bse_api(day):
+    return [dict(r, source="bse_api", symbol_hint="") for r in api.bse_announcements(day, day, max_pages=3)]
+
+
+def fetch_all(now):
+    """Every reachable source, merged. Returns (items, health {source: {"ok", "n", "error"}})."""
+    day = now.date().isoformat()
+    health, items = {}, []
+    for name, fn in (("nse_rss", nse_rss), ("nse_api", nse_api), ("bse_api", lambda: bse_api(day))):
+        try:
+            got = fn()
+            items += got
+            health[name] = {"ok": True, "n": len(got)}
+        except Exception as e:
+            health[name] = {"ok": False, "n": 0, "error": str(e)[:160]}
+    return items, health
+
+
+def match(items, universe):
+    """Attach the F&O symbol (by exchange symbol first, then company name), category, amount and an id."""
+    by_name = {}
+    for sym, u in universe.items():
+        for n in (u.get("name"), sym):
+            k = calc.norm_name(n)
+            if k:
+                by_name.setdefault(k, sym)
+    out = []
+    for it in items:
+        sym = it.get("symbol_hint") if it.get("symbol_hint") in universe else by_name.get(calc.norm_name(it.get("company")))
+        if not sym:
+            continue
+        t = parse_time(it.get("time"))
+        cat = classify(it.get("headline"), it.get("category"))
+        amt = amount_crore(it.get("headline"))
+        key = "%s|%s|%s" % (sym, (t.isoformat() if t else ""), re.sub(r"\W+", "", str(it.get("headline") or "").lower())[:80])
+        out.append({"id": hashlib.sha1(key.encode()).hexdigest()[:12], "symbol": sym, "source": it.get("source"),
+                    "company": it.get("company"), "headline": it.get("headline"), "exch_category": it.get("category"),
+                    "category": cat, "amount_cr": amt, "material": cat in MATERIAL,
+                    "published": t.isoformat(timespec="seconds") if t else None, "url": it.get("url")})
+    # the same filing from two sources: keep one (same symbol, headline start, within 10 minutes)
+    out.sort(key=lambda r: (r["symbol"], r["published"] or ""))
+    keep = []
+    for r in out:
+        p = keep[-1] if keep else None
+        if p and p["symbol"] == r["symbol"] and p["headline"][:60].lower() == r["headline"][:60].lower():
+            continue
+        keep.append(r)
+    return keep
+
+
+def market_hours(now):
+    return dtime(9, 15) <= now.time() <= dtime(15, 30)
+
+
+def alert_text(rows, quotes):
+    lines = ["<b>New filings (F&O)</b>"]
+    for r in rows[:10]:
+        q = quotes.get(r["symbol"]) or {}
+        px = (" | now %+.1f%% on the day" % q["chg"]) if q.get("chg") is not None else ""
+        amt = (" | Rs %s cr" % ("{:,.0f}".format(r["amount_cr"]))) if r.get("amount_cr") else ""
+        pub = (r.get("published") or "")[11:16]
+        lines.append("<b>%s</b> %s%s%s\n%s" % (r["symbol"], r["category"], amt, px, esc(r["headline"][:180]))
+                     + (" <i>(filed %s)</i>" % pub if pub else ""))
+    if len(rows) > 10:
+        lines.append("... and %d more in momentum/filings" % (len(rows) - 10))
+    lines.append("<i>Unfiltered exchange filings, matched by category only. Not a trade signal on its own.</i>")
+    return "\n".join(lines)
+
+
+def esc(s):
+    return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
+
+
+# ------------------------------------------------------------------ jobs
+
+WINDOW = (dtime(7, 0), dtime(22, 0))
+ALERT_MAX_AGE = timedelta(minutes=60)     # do not alert on old filings caught late (e.g. the first run of the day)
+
+
+def cmd_filings(args, now_fn, telegram):
+    """One pass. Runs every day (filings also come out in the evening and at weekends)."""
+    now = now_fn()
+    if not (WINDOW[0] <= now.time() <= WINDOW[1]) and not args.force:
+        return 0
+    today = now.date().isoformat()
+    universe = api.load_universe()["stocks"]
+    items, health = fetch_all(now)
+    rows = match(items, universe)
+    seen = store.read_json(SEEN, {}) or {}
+    new = [r for r in rows if r["id"] not in seen]
+    for r in new:
+        r["seen"] = now.isoformat(timespec="seconds")
+        seen[r["id"]] = today
+    cutoff = (now - timedelta(days=10)).date().isoformat()
+    seen = {k: v for k, v in seen.items() if v >= cutoff}
+    alert = []
+    if market_hours(now):
+        for r in new:
+            pub = parse_time(r.get("published"))
+            if r["material"] and pub and now - pub <= ALERT_MAX_AGE:
+                alert.append(r)
+    quotes = {}
+    if alert:
+        try:
+            q = api.quotes([universe[r["symbol"]]["eq"] for r in alert])
+            for r in alert:
+                e = q.get(universe[r["symbol"]]["eq"]) or {}
+                if e.get("last") and e.get("prev"):
+                    quotes[r["symbol"]] = {"last": e["last"], "chg": calc.r2(calc.pct(e["last"], e["prev"]))}
+                    r["price_at_seen"] = quotes[r["symbol"]]
+        except Exception as ex:
+            store.log("momentum filings: quotes for alerts failed: %s" % ex)
+    if new:
+        p = store._path("momentum/filings/%s.jsonl" % today)
+        with open(p, "a") as f:
+            for r in new:
+                f.write(json.dumps(r, sort_keys=True) + "\n")
+    store.write_json(SEEN, seen)
+    if alert and not getattr(args, "no_telegram", False):
+        telegram.send(alert_text(alert, quotes), args.dry_run)
+    ok = any(h["ok"] for h in health.values())
+    store.set_status("momentum_filings", ok, [{"name": k, "ok": v["ok"], "detail": ("%d items" % v["n"]) if v["ok"] else v.get("error", "")}
+                                              for k, v in health.items()],
+                     {"matched": len(rows), "new": len(new), "alerted": len(alert)})
+    store.log("momentum filings: %s; %d F&O matched, %d new, %d alerted"
+              % (", ".join("%s %s" % (k, "ok %d" % v["n"] if v["ok"] else "FAILED") for k, v in health.items()),
+                 len(rows), len(new), len(alert)))
+    return 0
+
+
+def cmd_probe(args, now_fn):
+    now = now_fn()
+    items, health = fetch_all(now)
+    print("Filings sources from this machine (%s):" % now.strftime("%Y-%m-%d %H:%M IST"))
+    for k, v in health.items():
+        print("  %-8s %s" % (k, ("OK, %d items" % v["n"]) if v["ok"] else "FAILED: %s" % v.get("error", "")))
+    try:
+        rows = match(items, api.load_universe()["stocks"])
+        print("Matched to F&O stocks: %d. Latest material ones:" % len(rows))
+        for r in sorted([r for r in rows if r["material"]], key=lambda r: r["published"] or "", reverse=True)[:8]:
+            print("  %s %-12s %-11s %s" % ((r["published"] or "")[:16], r["symbol"], r["category"], r["headline"][:80]))
+    except Exception as e:
+        print("Matching failed: %s" % e)
+    return 0 if any(v["ok"] for v in health.values()) else 1
+
+
+# ------------------------------------------------------------------ speed (run inside eod)
+
+def _px_at(bars, t):
+    """Open of the first bar at or after time t (datetime.time), else the last close."""
+    for b in bars:
+        if b["ts"].time() >= t:
+            return b["o"]
+    return bars[-1]["c"] if bars else None
+
+
+def speed(today, prev_session, universe, eod_stocks, sleep=0.0):
+    """For material filings published between the last session's close and today's close:
+    how much of the move had happened before we saw it, and what came after."""
+    import time as _t
+    lo = "%sT15:30" % prev_session
+    hi = "%sT15:30" % today
+    rows = []
+    for day in sorted({prev_session, today}):
+        rows += store.load("momentum/filings/%s.jsonl" % day)
+    rows = [r for r in rows if r.get("material") and r.get("published") and lo <= r["published"][:16] <= hi and r.get("seen")]
+    done = {(x["date"], x["id"]) for x in store.load("momentum/latency.jsonl")}
+    out = []
+    for r in rows:
+        if (today, r["id"]) in done or r["symbol"] not in universe:
+            continue
+        try:
+            bars = [b for b in api.intraday(universe[r["symbol"]]["eq"], 1) if b["date"] == today]
+            if len(bars) < 30:
+                continue
+            st = eod_stocks.get(r["symbol"]) or {}
+            prev = st["close"] / (1 + st["chg"] / 100) if st.get("close") and st.get("chg") is not None else None
+            pub, seen = parse_time(r["published"]), parse_time(r["seen"])
+            open_t = dtime(9, 15)
+            p_pub = prev if pub.date().isoformat() < today or pub.time() < open_t else _px_at(bars, pub.time())
+            p_seen = bars[0]["o"] if seen.date().isoformat() < today or seen.time() < open_t else _px_at(bars, seen.time())
+            close = bars[-1]["c"]
+            if not (p_pub and p_seen and close):
+                continue
+            before, after = calc.pct(p_seen, p_pub), calc.pct(close, p_seen)
+            tot = abs(before) + abs(after)
+            out.append({"date": today, "id": r["id"], "symbol": r["symbol"], "category": r["category"],
+                        "published": r["published"], "seen": r["seen"],
+                        "lag_min": round((seen - pub).total_seconds() / 60, 1),
+                        "pre_market": pub.time() < open_t or pub.date().isoformat() < today,
+                        "move_before": calc.r2(before), "move_after": calc.r2(after),
+                        "share_gone": calc.r2(abs(before) / tot) if tot >= 0.3 else None,
+                        "continued": (before * after > 0) if abs(before) >= 0.3 else None})
+        except Exception as e:
+            store.log("momentum speed: %s failed: %s" % (r["symbol"], e))
+        if sleep:
+            _t.sleep(sleep)
+    if out:
+        store.append(out, "momentum/latency.jsonl")
+    return len(out)
+
+
+def speed_summary(rows):
+    if not rows:
+        return {"n": 0}
+    lag = [r["lag_min"] for r in rows if r.get("lag_min") is not None and not r.get("pre_market")]
+    gone = [r["share_gone"] for r in rows if r.get("share_gone") is not None]
+    cont = [r["continued"] for r in rows if r.get("continued") is not None]
+    return {"n": len(rows), "market_hours_n": len(lag),
+            "median_lag_min": calc.median(lag) if lag else None,
+            "median_share_gone": calc.r2(calc.median(gone)) if gone else None,
+            "continued_pct": calc.r2(sum(cont) / len(cont) * 100, 0) if cont else None}

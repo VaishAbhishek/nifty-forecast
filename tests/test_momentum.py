@@ -7,6 +7,7 @@ import json
 import os
 import random
 import shutil
+import types
 import tempfile
 import unittest
 from datetime import datetime, timedelta, time as dtime
@@ -596,11 +597,29 @@ class Pipeline(unittest.TestCase):
                      {"symbol": "STOCK07", "direction": "UP"}]}
         (Path(self.tmp) / "momentum" / "newspicks").mkdir(parents=True, exist_ok=True)
         (Path(self.tmp) / "momentum" / "newspicks" / ("%s.json" % day)).write_text(json.dumps(news))
+        # a midday run at 11:30 with its own snapshot and picks file
+        at(day + "T11:30:30+05:30")
+        self.assertEqual(run.main(["snap"]), 0)
+        sn2 = self.read("snap/%s_1130.json" % day)
+        mid = {"date": day, "generated": "11:36", "picks": [
+            {"symbol": "STOCK12", "direction": "DOWN", "news_type": "regulatory", "surprise": "high", "expected_move": "small",
+             "news_time": day + " 10:05", "ref_price": sn2["stocks"]["STOCK12"]["last"]}], "seen": []}
+        (Path(self.tmp) / "momentum" / "newspicks" / ("%s_1130.json" % day)).write_text(json.dumps(mid))
+        # a material filing caught by the watcher during the session, for the speed measurement
+        fl = Path(self.tmp) / "momentum" / "filings"
+        fl.mkdir(parents=True, exist_ok=True)
+        with open(fl / ("%s.jsonl" % day), "a") as fh:
+            fh.write(json.dumps({"id": "f-" + day, "symbol": "STOCK13", "category": "order", "material": True,
+                                 "headline": "Order win", "published": day + "T10:05:00+05:30", "seen": day + "T10:07:30+05:30"}) + "\n")
         at(day + "T10:30:00+05:30")
         self.assertEqual(run.main(["newscheck"]), 0)
         self.assertIn("News picks at 10:30", sent[-1])
         nc = self.read("newschecks/%s_1030.json" % day)
         self.assertEqual([r["symbol"] for r in nc["picks"]], ["STOCK07"])
+        at(day + "T12:00:00+05:30")
+        self.assertEqual(run.main(["newscheck"]), 0)
+        nc2 = self.read("newschecks/%s_1200.json" % day)
+        self.assertEqual([(r["symbol"], r["run"]) for r in nc2["picks"]], [("STOCK07", "0930"), ("STOCK12", "1130")])
         self.assertIn(nc["picks"][0]["status"], ("open", "stopped", "target"))
 
         for clock in ("09:55:05", "15:06:05"):
@@ -627,8 +646,17 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(len([r for r in store.load("momentum/scores.jsonl") if r["date"] == day]), 2)
         self.assertEqual(self.read("eod_latest.json")["date"], day)
         nrows = [r for r in store.load("momentum/news_scores.jsonl") if r["date"] == day]
-        self.assertEqual(sorted((r["symbol"], r["picked"]) for r in nrows),
-                         [("STOCK07", True), ("STOCK09", False), ("STOCK10", False)])
+        self.assertEqual(sorted((r["symbol"], r["picked"], r["run"]) for r in nrows),
+                         [("STOCK07", True, "0930"), ("STOCK09", False, "0930"), ("STOCK10", False, "0930"), ("STOCK12", True, "1130")])
+        n12 = next(r for r in nrows if r["symbol"] == "STOCK12")
+        self.assertEqual(n12["published"], "11:36")
+        self.assertIsNotNone(n12["move_before_report"])
+        self.assertEqual(n12["report_lag_min"], 91.0)
+        lat = [r for r in store.load("momentum/latency.jsonl") if r["date"] == day]
+        self.assertEqual([(r["symbol"], r["lag_min"], r["pre_market"]) for r in lat], [("STOCK13", 2.5, False)])
+        bars13 = [b for b in fake_net.minute_bars(day)]
+        want_before = calc.pct(next(b[1] for b in bars13 if b[0][11:16] >= "10:07"), next(b[1] for b in bars13 if b[0][11:16] >= "10:05"))
+        self.assertAlmostEqual(lat[0]["move_before"], want_before, places=1)
         n7 = next(r for r in nrows if r["symbol"] == "STOCK07")
         bars = [b for b in fake_net.minute_bars(day) if b[0][11:16] >= "09:52"]
         want = calc.pct(bars[-1][4], bars[0][1])
@@ -664,7 +692,11 @@ class Pipeline(unittest.TestCase):
         self.assertEqual([r.get("ret_3d") is not None for r in n7], [True] * 5 + [False] * 2)
         self.assertEqual([r.get("ret_5d") is not None for r in n7], [True] * 3 + [False] * 4)
         nsc = self.read("news_scorecard.json")
-        self.assertEqual(nsc["picks"]["n"], 7)
+        self.assertEqual(nsc["picks"]["n"], 14)
+        self.assertEqual(nsc["by"]["run"]["1130"]["n"], 7)
+        self.assertEqual(nsc["speed_filings"]["n"], 7)
+        self.assertEqual(nsc["speed_picks"]["n"], 14)    # picks without a news time are measured from the previous close
+        self.assertIn("## Speed", (Path(self.tmp) / "momentum" / "news_scorecard.md").read_text())
         self.assertEqual(nsc["seen"]["n"], 7)              # STOCK09 has a direction; STOCK10 does not
         self.assertEqual(nsc["by"]["news_type"]["order"]["n"], 7)
         self.assertEqual(nsc["sessions"], 7)
@@ -766,3 +798,76 @@ class AuctionReread(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Filings(unittest.TestCase):
+    def test_classify_amounts_times(self):
+        from momentum import filings as f
+        self.assertEqual(f.classify("Outcome of Board Meeting - Financial Results"), "results")
+        self.assertEqual(f.classify("Receipt of Letter of Award worth Rs 1,250 crore"), "order")
+        self.assertEqual(f.classify("Loan agreement signed"), "other")          # 'loa' must not match inside 'loan'
+        self.assertEqual(f.classify("Newspaper Publication"), "noise")
+        self.assertEqual(f.classify("USFDA issues Form 483"), "regulatory")
+        self.assertEqual(f.amount_crore("order of Rs 1,250 crore"), 1250.0)
+        self.assertEqual(f.amount_crore("INR 450 million"), 45.0)
+        self.assertEqual(f.amount_crore("₹ 82.5 Cr"), 82.5)
+        self.assertIsNone(f.amount_crore("no money here"))
+        self.assertEqual(f.parse_time("29-Nov-2026 17:30:12").isoformat(), "2026-11-29T17:30:12+05:30")
+
+    def test_job_writes_dedupes_and_alerts(self):
+        from momentum import filings as f
+        tmp = tempfile.mkdtemp(prefix="nf_fil_")
+        saved = (store.DATA_DIR, f.fetch_all, api.load_universe, api.quotes, os.environ.get("NF_FAKE_NOW"))
+        sent = []
+        tg = types.SimpleNamespace(send=lambda text, dry: sent.append(text))
+        uni = {"stocks": {"ABC": {"eq": "NSE_EQ|ABC", "name": "Abc Industries Limited"},
+                          "XYZ": {"eq": "NSE_EQ|XYZ", "name": "Xyz Limited"}}}
+        try:
+            store.DATA_DIR = Path(tmp)
+            (Path(tmp) / "momentum" / "filings").mkdir(parents=True)
+            (Path(tmp) / "cache").mkdir()
+            api.load_universe = lambda: uni
+            api.quotes = lambda keys: {"NSE_EQ|ABC": {"last": 102.0, "prev": 100.0}}
+            items = [
+                {"source": "nse_api", "symbol_hint": "ABC", "company": "Abc Industries Limited", "category": "Award of Order",
+                 "headline": "Order worth Rs 500 crore from NHAI", "time": "30-Nov-2026 10:01:00", "url": "u1"},
+                {"source": "bse_api", "symbol_hint": "", "company": "ABC INDUSTRIES LTD", "category": "Company Update",
+                 "headline": "Order worth Rs 500 crore from NHAI", "time": "30-Nov-2026 10:01:30", "url": "u2"},  # same filing, other source
+                {"source": "nse_rss", "symbol_hint": "XYZ", "company": "Xyz", "headline": "Newspaper Publication", "time": "30-Nov-2026 09:50:00"},
+                {"source": "nse_rss", "symbol_hint": "NOTFO", "company": "Other", "headline": "Results", "time": "30-Nov-2026 09:55:00"},
+                {"source": "nse_api", "symbol_hint": "XYZ", "company": "Xyz Limited", "headline": "Resignation of CFO",
+                 "time": "30-Nov-2026 07:10:00"}]   # material but too old to alert at 10:05
+            f.fetch_all = lambda now: (items, {"nse_rss": {"ok": False, "n": 0, "error": "HTTP 403"},
+                                               "nse_api": {"ok": True, "n": 3}, "bse_api": {"ok": True, "n": 1}})
+            now = lambda: datetime(2026, 11, 30, 10, 5, tzinfo=run.now_ist().tzinfo)
+            args = types.SimpleNamespace(force=False, dry_run=True, no_telegram=False)
+            self.assertEqual(f.cmd_filings(args, now, tg), 0)
+            rows = store.load("momentum/filings/2026-11-30.jsonl")
+            self.assertEqual(sorted((r["symbol"], r["category"]) for r in rows),
+                             [("ABC", "order"), ("XYZ", "management"), ("XYZ", "noise")])
+            abc = next(r for r in rows if r["symbol"] == "ABC")
+            self.assertEqual(abc["amount_cr"], 500.0)
+            self.assertEqual(abc["price_at_seen"]["chg"], 2.0)
+            self.assertEqual(len(sent), 1)
+            self.assertIn("ABC", sent[0])
+            self.assertNotIn("Resignation", sent[0])
+            st = store.read_json("status.json")["momentum_filings"]
+            self.assertTrue(st["ok"])
+            self.assertEqual(st["new"], 3)
+            # second pass: nothing new, no alert
+            self.assertEqual(f.cmd_filings(args, now, tg), 0)
+            self.assertEqual(len(store.load("momentum/filings/2026-11-30.jsonl")), 3)
+            self.assertEqual(len(sent), 1)
+            # outside 07:00-22:00 nothing runs
+            late = lambda: datetime(2026, 11, 30, 23, 0, tzinfo=run.now_ist().tzinfo)
+            items.append({"source": "nse_api", "symbol_hint": "ABC", "headline": "Results", "time": "30-Nov-2026 22:50:00"})
+            self.assertEqual(f.cmd_filings(args, late, tg), 0)
+            self.assertEqual(len(store.load("momentum/filings/2026-11-30.jsonl")), 3)
+        finally:
+            store.DATA_DIR, f.fetch_all, api.load_universe, api.quotes, fake_now = saved
+            shutil.rmtree(tmp, ignore_errors=True)
+
+    def test_snap_labels(self):
+        from momentum import newstrack as nt
+        self.assertEqual([nt.snap_label(dtime(*t)) for t in ((9, 30), (9, 45), (11, 30), (13, 30), (9, 52))],
+                         ["0930", "0945", "1130", "1330", "0945"])

@@ -213,6 +213,20 @@ looked at but did not pick (the control group). The VM supports it with:
 | 10:30, 12:00 | `newscheck` | each news pick against its reference price -> Telegram |
 | 16:05 | `eod` | day-1 result from the minute the report was published, vs Nifty and the stock's industry; day 3 and day 5 later -> `momentum/news_scores.jsonl`, `momentum/news_scorecard.md` |
 
+Added on 29 Nov 2026:
+
+| Time (IST) | Job | What |
+|---|---|---|
+| every 2 min 09:00-15:58 Mon-Fri; every 10 min 07:00-08:50 and 16:00-21:50 daily; every 30 min 09:00-15:30 weekends | `filings` | new exchange filings for F&O stocks from NSE's RSS feed, NSE's API and BSE's API (whichever answer the VM), with category, rupee amount and a material flag -> `momentum/filings/<date>.jsonl`; Telegram alert for material ones filed in the last hour during market hours |
+| 11:30:30, 13:30:30 | `snap` | midday snapshots for the 11:27 and 13:27 Claude runs, which write `momentum/newspicks/<date>_<HHMM>.json` |
+| 15:00 | `newscheck` | a third check of all the day's news picks |
+| 16:05 | `eod` | also measures speed: for each material filing, minutes from filing to capture, the move before we saw it and after (`momentum/latency.jsonl`); for picks, the move from the news time to the report |
+| by hand | `filingsprobe` | `python3 -m momentum.run filingsprobe` prints which filings sources answer from the VM |
+
+A 21:00 Claude task (Sun-Thu) writes `momentum/expect/<next trading day>.json`: tomorrow's events, the market's
+expectations for companies reporting results (recorded before they report), and checks of rating agencies,
+tender results, USFDA, SEBI and tribunal orders.
+
 `config/news_history.json` (built by `research/news_history.py` from daily data) gives each F&O stock's usual
 daily move and how it behaved on past news-like days. The code is in `momentum/newstrack.py`; it never
 reads or writes the older momentum picks.
