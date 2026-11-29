@@ -586,6 +586,20 @@ class Pipeline(unittest.TestCase):
             r7 = sn["stocks"]["STOCK07"]
             for k in ("gap", "chg", "from_open", "range_pos", "vs_vwap", "fut_oi_chg", "industry", "atr_pct"):
                 self.assertIsNotNone(r7.get(k), k)
+        # the dossier for news stocks: one named by last evening's prep, plus the biggest movers
+        ex = Path(self.tmp) / "momentum" / "expect"
+        ex.mkdir(parents=True, exist_ok=True)
+        (ex / ("%s.json" % day)).write_text(json.dumps({"date": day, "evening": [{"symbol": "STOCK05", "headline": "x"}]}))
+        at(day + "T09:31:00+05:30")
+        self.assertEqual(run.main(["dossier"]), 0)
+        dz = self.read("dossier/%s_0930.json" % day)
+        self.assertIn("STOCK05", dz["stocks"])
+        d5 = dz["stocks"]["STOCK05"]
+        self.assertIn("expect:evening", d5["why"])
+        for k in ("levels", "ret60", "vs_sma200", "updown_vol_20d", "heaviest_days_60d", "trend", "now"):
+            self.assertIn(k, d5, k)
+        self.assertIn("day_move_pct", d5.get("options") or {}, dz["errors"])
+        self.assertGreaterEqual(len(dz["stocks"]), 10)
         ref = sn["stocks"]["STOCK07"]["last"]
         news = {"date": day, "generated": "09:52", "picks": [
             {"symbol": "STOCK07", "direction": "BUY", "news_type": "order", "surprise": "high", "expected_move": "medium",
@@ -691,6 +705,10 @@ class Pipeline(unittest.TestCase):
         n7 = [r for r in nrows if r["symbol"] == "STOCK07"]
         self.assertEqual([r.get("ret_3d") is not None for r in n7], [True] * 5 + [False] * 2)
         self.assertEqual([r.get("ret_5d") is not None for r in n7], [True] * 3 + [False] * 4)
+        from momentum import dossier as dsr
+        ov = dsr.oi_view("STOCK05")
+        self.assertEqual(ov["sessions"], 5)
+        self.assertIn(ov["label"], ("long build-up", "short build-up", "short covering", "long unwinding"))
         nsc = self.read("news_scorecard.json")
         self.assertEqual(nsc["picks"]["n"], 14)
         self.assertEqual(nsc["by"]["run"]["1130"]["n"], 7)

@@ -223,6 +223,13 @@ Added on 29 Nov 2026:
 | 16:05 | `eod` | also measures speed: for each material filing, minutes from filing to capture, the move before we saw it and after (`momentum/latency.jsonl`); for picks, the move from the news time to the report |
 | by hand | `filingsprobe` | `python3 -m momentum.run filingsprobe` prints which filings sources answer from the VM |
 
+Stock dossiers (`dossier` job, 09:31, 11:31, 13:31 Mon-Fri and 20:40 Sun-Thu -> `momentum/dossier/<date>_<HHMM>.json`):
+for up to 40 stocks with fresh material filings, named in the evening prep, or moving most, the measured context a
+fund analyst checks before judging news: trend vs the 20/50/200-day averages, run-up into the news (10 and 60 days),
+support and resistance (10-day, 60-day, 52-week), buying vs selling volume, volume vs normal, the heaviest-volume days,
+futures open interest over five sessions (`cache/oi_hist.json`, saved by eod), the live options-implied move and IV
+vs realised volatility, momentum rank, industry rank, the stock's news-day history and its latest filings.
+
 A 21:00 Claude task (Sun-Thu) writes `momentum/expect/<next trading day>.json`: tomorrow's events, the market's
 expectations for companies reporting results (recorded before they report), and checks of rating agencies,
 tender results, USFDA, SEBI and tribunal orders.

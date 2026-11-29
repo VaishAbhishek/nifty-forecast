@@ -11,6 +11,7 @@ snap     09:30, 09:45, 11:30, 13:30  live snapshot of every F&O stock for the ne
 newscheck 10:30, 12:00, 15:00  the news picks against their reference prices
 filings  07:00-22:00 every day  new exchange filings for F&O stocks; Telegram alerts in market hours (momentum/filings.py)
 filingsprobe  by hand: which filings sources answer from this machine
+dossier  09:31, 11:31, 13:31, 20:40  measured fact sheet for stocks with fresh news (momentum/dossier.py)
 
 Advisory and read-only. It places no orders and does not touch the EMA bot or the forecast rules.
 """
@@ -26,7 +27,7 @@ from forecast import store, telegram
 from forecast import upstox as ux
 from forecast.config import CONFIG_DIR, git_sha, now_ist, redact
 
-from . import api, brief, calc, filings, newstrack
+from . import api, brief, calc, dossier, filings, newstrack
 
 D = "momentum/"
 OPENVOL = "cache/momentum_openvol.json"
@@ -1017,6 +1018,10 @@ def cmd_eod(args):
     except Exception as e:
         checks.append({"name": "filings_speed", "ok": False, "detail": redact(str(e))[:120]})
     try:
+        dossier.save_oi(today, (store.read_json(D + "eod_latest.json") or {}).get("stocks") or {})
+    except Exception as e:
+        checks.append({"name": "oi_history", "ok": False, "detail": redact(str(e))[:120]})
+    try:
         nchecks, ntoday, nsc = newstrack.score_news(today, universe)
         checks += nchecks
         news_msg = newstrack.eod_message(ntoday, nsc)
@@ -1130,7 +1135,7 @@ def cmd_selftest(args):
 def main(argv=None):
     ap = argparse.ArgumentParser(prog="momentum.run", description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("command", choices=["data", "preopen", "check5", "check30", "watch", "eod", "selftest",
-                                                "snap", "newscheck", "filings", "filingsprobe"])
+                                                "snap", "newscheck", "filings", "filingsprobe", "dossier"])
     ap.add_argument("--dry-run", action="store_true", help="print Telegram messages instead of sending")
     ap.add_argument("--force", action="store_true", help="run outside the normal time window")
     ap.add_argument("--no-telegram", action="store_true", help="selftest: skip the Telegram test message")
@@ -1138,7 +1143,8 @@ def main(argv=None):
     fn = {"data": cmd_data, "preopen": cmd_preopen, "check5": lambda a: cmd_check(a, "5"),
           "check30": lambda a: cmd_check(a, "30"), "watch": cmd_watch, "eod": cmd_eod, "selftest": cmd_selftest,
           "snap": lambda a: newstrack.cmd_snap(a, stage), "newscheck": lambda a: newstrack.cmd_newscheck(a, stage),
-          "filings": lambda a: filings.cmd_filings(a, now_ist, telegram), "filingsprobe": lambda a: filings.cmd_probe(a, now_ist)}[args.command]
+          "filings": lambda a: filings.cmd_filings(a, now_ist, telegram), "filingsprobe": lambda a: filings.cmd_probe(a, now_ist),
+          "dossier": dossier.cmd_dossier}[args.command]
     try:
         return fn(args)
     except Exception as e:
