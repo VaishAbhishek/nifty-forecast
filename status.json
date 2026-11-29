@@ -90,12 +90,12 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "47 items",
+    "detail": "53 items",
     "name": "nse_rss",
     "ok": true
    },
    {
-    "detail": "16 items",
+    "detail": "19 items",
     "name": "nse_api",
     "ok": true
    },
@@ -105,11 +105,11 @@
     "ok": false
    }
   ],
-  "code": "72e3ef0afb",
-  "matched": 3,
-  "new": 0,
+  "code": "722cdd3fd8",
+  "matched": 6,
+  "new": 2,
   "ok": true,
-  "ts": "2026-11-29T20:50:02+05:30"
+  "ts": "2026-11-29T21:10:05+05:30"
  },
  "momentum_preopen": {
   "checks": [
@@ -174,9 +174,9 @@
     "required": true
    }
   ],
-  "code": "1081c008ab",
+  "code": "619c492dfc",
   "ok": true,
-  "ts": "2026-11-29T20:26:57+05:30"
+  "ts": "2026-11-29T21:15:25+05:30"
  },
  "morning": {
   "checks": [
@@ -419,10 +419,10 @@
     "required": true
    }
   ],
-  "code": "1081c008ab",
+  "code": "619c492dfc",
   "ok": true,
   "python": "3.10.12",
-  "ts": "2026-11-29T20:26:53+05:30",
-  "tz_now": "2026-11-29T20:26:31+05:30"
+  "ts": "2026-11-29T21:15:22+05:30",
+  "tz_now": "2026-11-29T21:15:07+05:30"
  }
 }

@@ -3,56 +3,56 @@
   "error": null,
   "items": 50,
   "name": "ET Markets",
-  "newest_h": 5.4,
+  "newest_h": 6.2,
   "ok": true
  },
  {
   "error": null,
   "items": 50,
   "name": "ET Stocks",
-  "newest_h": 5.4,
+  "newest_h": 6.2,
   "ok": true
  },
  {
   "error": null,
   "items": 100,
   "name": "Moneycontrol (via Google News)",
-  "newest_h": 1.2,
+  "newest_h": 0.9,
   "ok": true
  },
  {
   "error": null,
   "items": 35,
   "name": "Mint Markets",
-  "newest_h": 0.4,
+  "newest_h": 0.5,
   "ok": true
  },
  {
   "error": null,
   "items": 35,
   "name": "Business Standard Markets",
-  "newest_h": 1.4,
+  "newest_h": 2.2,
   "ok": true
  },
  {
   "error": null,
-  "items": 46,
+  "items": 60,
   "name": "Google News: Nifty",
-  "newest_h": 0.1,
+  "newest_h": 0.9,
   "ok": true
  },
  {
   "error": null,
   "items": 4,
   "name": "Google News: FII DII",
-  "newest_h": 6.6,
+  "newest_h": 0.9,
   "ok": true
  },
  {
   "error": null,
-  "items": 91,
+  "items": 57,
   "name": "Google News: global cues",
-  "newest_h": 0.6,
+  "newest_h": 0.5,
   "ok": true
  }
 ]
