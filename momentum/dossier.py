@@ -1,7 +1,7 @@
 """Stock dossiers: a measured fact sheet for every stock with fresh news, so the news reports
 reason over numbers instead of hunting for them.
 
-    dossier  09:31, 11:31, 13:31 (Mon-Fri) and 20:40 (Sun-Thu)
+    dossier  09:31, then hourly 10:31-14:31 (Mon-Fri), and 20:40 (Sun-Thu)
              -> momentum/dossier/<date>_<HHMM>.json
 
 Stocks covered (at most 40): material filings since the last session's close, symbols named in the
@@ -33,7 +33,7 @@ def _label(now):
     if t >= dtime(18, 0):
         return "2040"
     mins = t.hour * 60 + t.minute
-    return min(("0930", "1130", "1330"), key=lambda s: abs(int(s[:2]) * 60 + int(s[2:]) - mins))
+    return min(("0930", "1030", "1130", "1230", "1330", "1430"), key=lambda s: abs(int(s[:2]) * 60 + int(s[2:]) - mins))
 
 
 def save_oi(today, eod_stocks):
@@ -116,7 +116,7 @@ def candidates(today, prev, snap):
 def cmd_dossier(args):
     now = now_ist()
     t = now.time()
-    if not args.force and not (dtime(9, 28) <= t <= dtime(14, 0) or dtime(20, 0) <= t <= dtime(21, 30)):
+    if not args.force and not (dtime(9, 28) <= t <= dtime(14, 50) or dtime(20, 0) <= t <= dtime(21, 30)):
         return 0
     today = now.date().isoformat()
     label = _label(now)

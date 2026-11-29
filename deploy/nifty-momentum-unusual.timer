@@ -1,0 +1,11 @@
+[Unit]
+Description=Unusual moves: F&O stocks moving far beyond their normal range on heavy volume (every 5 min in market hours)
+
+[Timer]
+OnCalendar=Mon..Fri *-*-* 09..15:00/5:00 Asia/Kolkata
+AccuracySec=5s
+Persistent=false
+Unit=nifty-momentum@unusual.service
+
+[Install]
+WantedBy=timers.target

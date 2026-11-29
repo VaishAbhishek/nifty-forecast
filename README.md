@@ -223,7 +223,16 @@ Added on 29 Nov 2026:
 | 16:05 | `eod` | also measures speed: for each material filing, minutes from filing to capture, the move before we saw it and after (`momentum/latency.jsonl`); for picks, the move from the news time to the report |
 | by hand | `filingsprobe` | `python3 -m momentum.run filingsprobe` prints which filings sources answer from the VM |
 
-Stock dossiers (`dossier` job, 09:31, 11:31, 13:31 Mon-Fri and 20:40 Sun-Thu -> `momentum/dossier/<date>_<HHMM>.json`):
+Unusual moves (`unusual` job, every 5 min 09:35-15:25 -> `momentum/unusual/<date>.jsonl`, Telegram): a stock moving at
+least 1.5x its usual whole-day move (and 1.5%) within ~30 minutes, on volume at least 3x its pace earlier in the day,
+alerted once per direction per day with any filing from the last 3 hours. Replayed on 2026 minute data for 24 large
+caps it fired about 0.5 times a day. Filing alerts also show the move since the open, the usual daily move, the
+typical news-day move and how often such moves continued.
+
+Hourly news checks: a Claude task at 10:27, 11:27, 12:27, 13:27 and 14:27 (it stops at once when nothing new has
+arrived), with snapshots at :30:30, dossiers at :31 and syncs at :31:20, :33:30 and :58 each hour 10-14.
+
+Stock dossiers (`dossier` job, 09:31, then hourly 10:31-14:31 Mon-Fri and 20:40 Sun-Thu -> `momentum/dossier/<date>_<HHMM>.json`):
 for up to 40 stocks with fresh material filings, named in the evening prep, or moving most, the measured context a
 fund analyst checks before judging news: trend vs the 20/50/200-day averages, run-up into the news (10 and 60 days),
 support and resistance (10-day, 60-day, 52-week), buying vs selling volume, volume vs normal, the heaviest-volume days,

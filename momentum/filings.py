@@ -210,6 +210,16 @@ def alert_text(rows, quotes):
     for r in rows[:10]:
         q = quotes.get(r["symbol"]) or {}
         px = (" | now %+.1f%% on the day" % q["chg"]) if q.get("chg") is not None else ""
+        if q.get("from_open") is not None:
+            px += ", %+.1f%% since the open" % q["from_open"]
+        ctx = []
+        if q.get("usual_move"):
+            ctx.append("usual day %.1f%%" % q["usual_move"])
+        if q.get("news_day_move"):
+            ctx.append("typical news day %.1f%%" % q["news_day_move"])
+        if q.get("continued_pct") is not None:
+            ctx.append("continued next day %d%% of the time" % q["continued_pct"])
+        px += ("\n<i>%s</i>" % "; ".join(ctx)) if ctx else ""
         amt = (" | Rs %s cr" % ("{:,.0f}".format(r["amount_cr"]))) if r.get("amount_cr") else ""
         pub = (r.get("published") or "")[11:16]
         lines.append("<b>%s</b> %s%s%s\n%s" % (r["symbol"], r["category"], amt, px, esc(r["headline"][:180]))
@@ -256,10 +266,19 @@ def cmd_filings(args, now_fn, telegram):
     if alert:
         try:
             q = api.quotes([universe[r["symbol"]]["eq"] for r in alert])
+            try:
+                from forecast.config import CONFIG_DIR
+                hist = json.loads((CONFIG_DIR / "news_history.json").read_text()).get("stocks") or {}
+            except Exception:
+                hist = {}
             for r in alert:
                 e = q.get(universe[r["symbol"]]["eq"]) or {}
                 if e.get("last") and e.get("prev"):
-                    quotes[r["symbol"]] = {"last": e["last"], "chg": calc.r2(calc.pct(e["last"], e["prev"]))}
+                    h = hist.get(r["symbol"]) or {}
+                    quotes[r["symbol"]] = {"last": e["last"], "chg": calc.r2(calc.pct(e["last"], e["prev"])),
+                                           "from_open": calc.r2(calc.pct(e["last"], e["open"])) if e.get("open") else None,
+                                           "usual_move": h.get("usual_move"), "news_day_move": h.get("median_move"),
+                                           "continued_pct": h.get("next_day_continued_pct")}
                     r["price_at_seen"] = quotes[r["symbol"]]
         except Exception as ex:
             store.log("momentum filings: quotes for alerts failed: %s" % ex)

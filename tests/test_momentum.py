@@ -889,3 +889,69 @@ class Filings(unittest.TestCase):
         from momentum import newstrack as nt
         self.assertEqual([nt.snap_label(dtime(*t)) for t in ((9, 30), (9, 45), (11, 30), (13, 30), (9, 52))],
                          ["0930", "0945", "1130", "1330", "0945"])
+
+
+class Unusual(unittest.TestCase):
+    def test_detect(self):
+        from momentum import unusual as u
+        day = "2026-11-30"
+        t = lambda hm: "%sT%s:00+05:30" % (day, hm)
+        trail = {
+            t("10:00"): {"JUMP": [100.0, 100000], "SLOW": [100.0, 100000], "QUIET": [100.0, 100000], "DROP": [200.0, 50000]},
+            t("10:15"): {"JUMP": [101.0, 130000], "SLOW": [100.5, 110000], "QUIET": [100.2, 101000], "DROP": [196.0, 80000]},
+            t("10:30"): {"JUMP": [103.5, 300000], "SLOW": [103.5, 115000], "QUIET": [100.4, 102000], "DROP": [192.0, 160000]},
+        }
+        usual = {"JUMP": 1.2, "SLOW": 1.2, "QUIET": 1.2, "DROP": 1.5}
+        now = datetime.fromisoformat(t("10:30"))
+        got = {r["symbol"]: r for r in u.detect(trail, now, usual)}
+        # JUMP: +3.5% in 30 min (2.9x its usual day); 200k shares in 30 min vs 100k in the 45 min before: 3.0x -> flagged
+        # DROP: -4% (2.7x usual); 110k in 30 min vs 50k in the 45 min before: 3.3x -> flagged
+        # SLOW: +3.5% but only 15k shares in 30 min (0.2x) -> not flagged; QUIET: +0.4% -> not flagged
+        self.assertEqual(sorted(got), ["DROP", "JUMP"])
+        self.assertEqual(got["JUMP"]["vol_pace_x"], 3.0)
+        self.assertEqual(got["DROP"]["direction"], "DOWN")
+        self.assertEqual(got["DROP"]["move"], -4.0)
+        self.assertEqual(got["DROP"]["minutes"], 30)
+        self.assertGreaterEqual(got["DROP"]["vol_pace_x"], 3.0)
+        # SLOW moved a lot but on little volume; QUIET did not move
+        # too early in the session: nothing (needs 45 minutes of trading for a volume pace)
+        early = {k.replace("10:", "09:").replace("09:00", "09:20").replace("09:15", "09:35").replace("09:30", "09:50"): v
+                 for k, v in trail.items()}
+        self.assertEqual(u.detect(early, datetime.fromisoformat(t("09:50")), usual), [])
+        # one point only: nothing
+        self.assertEqual(u.detect({t("10:30"): trail[t("10:30")]}, now, usual), [])
+
+    def test_job_alerts_once_with_filing(self):
+        from momentum import unusual as u
+        tmp = tempfile.mkdtemp(prefix="nf_unu_")
+        saved = (store.DATA_DIR, api.load_universe, api.quotes, u.now_ist)
+        sent = []
+        tg = types.SimpleNamespace(send=lambda text, dry: sent.append(text))
+        uni = {"stocks": {"DROP": {"eq": "NSE_EQ|DROP"}, "FLAT": {"eq": "NSE_EQ|FLAT"}}}
+        prices = {"10:00": (200.0, 50000), "10:15": (196.0, 80000), "10:30": (192.0, 160000), "10:35": (191.0, 170000)}
+        clock = {"t": "10:00"}
+        try:
+            store.DATA_DIR = Path(tmp)
+            for d in ("momentum/unusual", "momentum/filings", "cache"):
+                (Path(tmp) / d).mkdir(parents=True)
+            store.write_json("momentum/latest.json", {"stocks": {"DROP": {"atr_pct": 2.25}, "FLAT": {"atr_pct": 2.0}}})
+            with open(Path(tmp) / "momentum/filings/2026-11-30.jsonl", "w") as fh:
+                fh.write(json.dumps({"symbol": "DROP", "category": "regulatory", "headline": "SEBI order",
+                                     "published": "2026-11-30T10:02:00+05:30"}) + "\n")
+            api.load_universe = lambda: uni
+            api.quotes = lambda keys: {"NSE_EQ|DROP": {"last": prices[clock["t"]][0], "volume": prices[clock["t"]][1], "prev": 200.0},
+                                       "NSE_EQ|FLAT": {"last": 100.0, "volume": 1000, "prev": 100.0}}
+            u.now_ist = lambda: datetime.fromisoformat("2026-11-30T%s:00+05:30" % clock["t"])
+            args = types.SimpleNamespace(force=False, dry_run=True)
+            for hm in ("10:00", "10:15", "10:30", "10:35"):
+                clock["t"] = hm
+                self.assertEqual(u.cmd_unusual(args, tg), 0)
+            rows = store.load("momentum/unusual/2026-11-30.jsonl")
+            self.assertEqual([(r["symbol"], r["time"]) for r in rows], [("DROP", "10:30")])   # alerted once
+            self.assertEqual(rows[0]["filing"]["category"], "regulatory")
+            self.assertEqual(len(sent), 1)
+            self.assertIn("DROP", sent[0])
+            self.assertIn("SEBI order", sent[0])
+        finally:
+            store.DATA_DIR, api.load_universe, api.quotes, u.now_ist = saved
+            shutil.rmtree(tmp, ignore_errors=True)
