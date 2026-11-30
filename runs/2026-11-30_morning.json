@@ -1,0 +1,930 @@
+{
+ "context": {
+  "flows": {
+   "dii_net_cr": null,
+   "fii_net_cr": null,
+   "source": null
+  },
+  "global": {
+   "brent": {
+    "key": "GLOBAL_INDICATOR|BZUSD",
+    "last": 90.37,
+    "pct": -1.48,
+    "prev": 91.73
+   },
+   "gift": {
+    "key": "GLOBAL_INDEX|SGX NIFTY",
+    "last": 25905.5,
+    "pct": -0.35,
+    "prev": 25995.5
+   },
+   "nasdaq": {
+    "key": "GLOBAL_INDEX|IXIX",
+    "last": 24150.5,
+    "pct": 2.3,
+    "prev": 23606.805
+   },
+   "spx": {
+    "key": "GLOBAL_INDEX|^GSPC",
+    "last": 7325.1,
+    "pct": 1.68,
+    "prev": 7203.78
+   },
+   "usdinr": {
+    "key": "GLOBAL_INDICATOR|USDINR",
+    "last": 92.98,
+    "pct": 0.59,
+    "prev": 92.435
+   }
+  },
+  "open_source": "quote",
+  "options": {
+   "atm_strike": 25800.0,
+   "call_wall": 27000.0,
+   "expiry": "2026-12-01",
+   "implied_day_move": 235.0,
+   "max_pain": 25700.0,
+   "pcr": 0.59,
+   "put_wall": 25000.0,
+   "sessions_left": 2,
+   "straddle": 265.6
+  },
+  "sectors": {
+   "heavy": [
+    {
+     "last": 868.45,
+     "name": "HDFC Bank",
+     "pct": 1.31
+    },
+    {
+     "last": 1386.1,
+     "name": "Reliance",
+     "pct": 0.25
+    },
+    {
+     "last": 1620.3,
+     "name": "ICICI Bank",
+     "pct": 1.69
+    },
+    {
+     "last": 1157.7,
+     "name": "Infosys",
+     "pct": 0.56
+    },
+    {
+     "last": 2089.5,
+     "name": "Bharti Airtel",
+     "pct": 1.04
+    },
+    {
+     "last": 2544.2,
+     "name": "TCS",
+     "pct": -1.1
+    },
+    {
+     "last": 4120.9,
+     "name": "L&T",
+     "pct": 0.3
+    },
+    {
+     "last": 306.4,
+     "name": "ITC",
+     "pct": 0.56
+    },
+    {
+     "last": 1128.5,
+     "name": "SBI",
+     "pct": 0.41
+    }
+   ],
+   "missing": [],
+   "sectors": [
+    {
+     "d5": -0.04,
+     "last": 63655.4,
+     "name": "Bank",
+     "pct": 0.97,
+     "yday": -0.78
+    },
+    {
+     "d5": 0.13,
+     "last": 28597.35,
+     "name": "Financials",
+     "pct": 0.92,
+     "yday": -1.33
+    },
+    {
+     "d5": 5.95,
+     "last": 32574.3,
+     "name": "IT",
+     "pct": -0.56,
+     "yday": -1.88
+    },
+    {
+     "d5": -1.4,
+     "last": 28429.65,
+     "name": "Auto",
+     "pct": 0.81,
+     "yday": -1.48
+    },
+    {
+     "d5": 2.12,
+     "last": 29055.9,
+     "name": "Pharma",
+     "pct": 0.28,
+     "yday": -0.4
+    },
+    {
+     "d5": -3.43,
+     "last": 11928.25,
+     "name": "Metal",
+     "pct": 0.42,
+     "yday": 1.4
+    },
+    {
+     "d5": 1.33,
+     "last": 49541.7,
+     "name": "FMCG",
+     "pct": 0.67,
+     "yday": -0.93
+    },
+    {
+     "d5": -1.26,
+     "last": 37176.85,
+     "name": "Energy",
+     "pct": 0.65,
+     "yday": 0.15
+    },
+    {
+     "d5": 3.88,
+     "last": 966.45,
+     "name": "Realty",
+     "pct": 0.78,
+     "yday": -1.43
+    }
+   ]
+  },
+  "vix_live": 15.81
+ },
+ "ensemble": {
+  "net_votes": 1,
+  "p_up": 0.5,
+  "reasons": [
+   "Signals are weak or split (net vote +1 of 4)"
+  ],
+  "verdict": "NO_TRADE",
+  "votes": {
+   "S3_gap": {
+    "vote": 0,
+    "why": "mid-size gap +0.70%: no rule"
+   },
+   "S4_trend": {
+    "vote": 1,
+    "why": "uptrend: close above the 20, 50 and 200-day averages"
+   },
+   "S5_meanrev": {
+    "vote": 0,
+    "why": "not stretched (RSI2 35, streak -1)"
+   },
+   "S8_news": {
+    "vote": 0,
+    "why": "driver news mixed (+0.21)"
+   }
+  }
+ },
+ "features": {
+  "atr14": 331.7,
+  "ema20": 24975.2,
+  "ema200": 24116.5,
+  "ema50": 24243.3,
+  "gap_pct": 0.697,
+  "gap_pts": 178.5,
+  "nr7": false,
+  "open_0915": 25785.7,
+  "prev_close": 25607.2,
+  "prev_date": "2026-11-27",
+  "prev_range": 343.2,
+  "range_model": {
+   "clim60_oc": 0.133,
+   "clim60_range": 0.333,
+   "compressed": false,
+   "expected_range": 395.1,
+   "n": 500,
+   "n_cond": 386,
+   "p_oc": 0.138,
+   "p_range": 0.432,
+   "p_range_cond": 0.443
+  },
+  "rsi14": 65.5,
+  "rsi2": 34.7,
+  "streak": -1,
+  "vix_prev": 16.55
+ },
+ "feed_health": [
+  {
+   "error": null,
+   "items": 50,
+   "name": "ET Markets",
+   "newest_h": 0.3,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 50,
+   "name": "ET Stocks",
+   "newest_h": 0.3,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 100,
+   "name": "Moneycontrol (via Google News)",
+   "newest_h": 0.3,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 35,
+   "name": "Mint Markets",
+   "newest_h": 0.4,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 35,
+   "name": "Business Standard Markets",
+   "newest_h": 0.9,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 84,
+   "name": "Google News: Nifty",
+   "newest_h": 0.0,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 8,
+   "name": "Google News: FII DII",
+   "newest_h": 0.6,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 80,
+   "name": "Google News: global cues",
+   "newest_h": 0.0,
+   "ok": true
+  }
+ ],
+ "headlines": [
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty 50 Inches Lower at Monday Open",
+   "ts": "2026-11-30T09:14:28+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Opec+ Oil Producers Warn Of Threats To Global Energy Flows",
+   "ts": "2026-11-30T09:14:13+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty outpaces Wall Street in Nov; experts see India outperforming in 2027",
+   "ts": "2026-11-30T09:07:34+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Stock Market LIVE Updates, Sensex Today: Markets Likely To Open In Green, Tata Shares In Focus",
+   "ts": "2026-11-30T09:04:56+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Trade setup for Nov 30: Can NIFTY50 reclaim 25,800 on Monday? GIFT NIFTY indicates a gap up opening",
+   "ts": "2026-11-30T09:02:47+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Indian Stock Market Set For Positive Opening As GIFT Nifty Rises 129 Points",
+   "ts": "2026-11-30T09:01:07+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "rbi",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian rupee awaits RBI rate call as oil prices, foreign flows stay in focus",
+   "ts": "2026-11-30T09:00:00+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Tata Sons Board Meets Today | US Tech stocks resume rally | APL Apollo Open offer in focus",
+   "ts": "2026-11-30T08:57:03+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Negative breakout: These 7 stocks close below their 200 DMAs",
+   "ts": "2026-11-30T08:56:24+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "INDIA VIX Stock Price, India VIX Market Indices, India VIX Price, Stock Performance & Comparison",
+   "ts": "2026-11-30T08:56:18+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Mint Markets",
+   "title": "Time to buy gold or bet on silver\u2019s recovery as Gold-Silver ratio crosses 80 amid crash and rebound? What does it signal",
+   "ts": "2026-11-30T08:53:24+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Spain's conservatives win election, expected to rule with far right",
+   "ts": "2026-11-30T08:49:30+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Asian Markets Track Wall Street Higher",
+   "ts": "2026-11-30T08:47:00+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "rbi",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "What RBI Bulletin, FinMin's Economic Review tell us about the rate decision this week",
+   "ts": "2026-11-30T08:45:50+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "rbi",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Traders gauge scope of rupee rally with equity flows; RBI rate path in focus",
+   "ts": "2026-11-30T08:42:38+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "China\u2019s factory activity extends decline as slowdown spreads",
+   "ts": "2026-11-30T08:40:15+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Sensex & Nifty 50 | Stock Market Live Updates Today: GIFT Nifty Gains 0.8%; GDP Data, Power Grid and Tata Steel in Focus",
+   "ts": "2026-11-30T08:38:39+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "South Korean shares rise over 3% as government expands market support fund",
+   "ts": "2026-11-30T08:34:16+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Asian shares extend rally as investors eye Nvidia woes, US jobs data",
+   "ts": "2026-11-30T08:21:02+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Business Standard Markets",
+   "title": "Stocks to watch: ITC Hotels, Lupin, SBI, NTPC, RailTel, GAIL, BCCL, BPCL",
+   "ts": "2026-11-30T08:19:30+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Trade Setup for Today: Wall Street Surge and GIFT Nifty Dip Set Mixed Tone for Monday as of November 30, 2026",
+   "ts": "2026-11-30T08:09:23+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "fed",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Dollar hovers near 20-month high on AI rally, bets on tighter Fed policy",
+   "ts": "2026-11-30T08:02:39+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Major Opec+ members end meeting without disclosing 2027 production targets",
+   "ts": "2026-11-30T07:59:11+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Indian shares may open higher as markets head for best month in six years",
+   "ts": "2026-11-30T07:57:06+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Stock Market LIVE: GIFT Nifty rises 100 pts; Asia mkts advance as tech shares rebound",
+   "ts": "2026-11-30T07:57:03+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Mint Markets",
+   "title": "Top stocks to watch today: APL Apollo Tube, BPCL, Dr Reddy's, Tata Group Companies, Lupin, Groww, and 14 others in focus",
+   "ts": "2026-11-30T07:56:32+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Oil heads for first monthly loss in five on Middle East exports",
+   "ts": "2026-11-30T07:45:00+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Angel One sees Nifty hurdle at 26,000; bullish on 360 ONE, Affle, Zen Tech",
+   "ts": "2026-11-30T07:41:51+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Gold prices extend recovery as focus shifts to US jobs data",
+   "ts": "2026-11-30T07:41:13+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "2027 could finally see a true emerging-market rally: Harsh Gupta Madhusudan",
+   "ts": "2026-11-30T07:36:51+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Japan's 10-year bond yield jumps as BOJ chief signals December rate hike",
+   "ts": "2026-11-30T07:34:10+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "ET Stocks",
+   "title": "Stock Market Live Updates: Gift Nifty hints at positive start; Asian markets rally",
+   "ts": "2026-11-30T07:29:16+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Options Show Skepticism in World\u2019s Best Stock Market This Month",
+   "ts": "2026-11-30T07:26:31+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Stock Market Today: Gift Nifty, FII Inflows To Oil Prices; Five Key Factors That May Drive Sensex, Nifty 50 On November 30",
+   "ts": "2026-11-30T07:02:09+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Green start for Indian markets today? GIFT NIFTY futures hint gap-up open on Nov 30; key things investors need to track",
+   "ts": "2026-11-30T06:58:58+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Stock market outlook today,30 Nov:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "ts": "2026-11-30T06:44:22+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Stock recommendations for 30 November from MarketSmith India",
+   "ts": "2026-11-30T06:30:41+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Stock market cues to watch today: GIFT Nifty, FII, crude, and other data",
+   "ts": "2026-11-30T06:16:37+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Raja Venkatraman recommends three stocks for 30 November",
+   "ts": "2026-11-30T06:15:21+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "earnings",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "See Nifty earnings growth at mid-teens after stellar Q2",
+   "ts": "2026-11-30T06:00:39+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "rbi",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "ET Stocks",
+   "title": "RBI likely to raise rates by 50 bps in December policy: SBI Research",
+   "ts": "2026-11-29T15:04:44+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "BSE, Hindustan Zinc among 5 stocks with revenue growth of up to 170% in 1 year. Check details",
+   "ts": "2026-11-29T13:30:39+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "ET Stocks",
+   "title": "From refiners to hotels: 7 offbeat stocks Jefferies says buy for up to 28% returns",
+   "ts": "2026-11-29T12:36:37+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "ET Stocks",
+   "title": "FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov",
+   "ts": "2026-11-29T12:11:27+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "ET Stocks",
+   "title": "Dalal Street Week Ahead: Nifty faces crucial 26,000\u201326,300 hurdle; eyes further consolidation",
+   "ts": "2026-11-28T16:22:36+05:30"
+  }
+ ],
+ "levels": {
+  "band_hi": 25983.25,
+  "band_lo": 25588.15,
+  "dist20_pct": 2.53,
+  "hi20": 25992.6,
+  "hi5": 25992.6,
+  "lo20": 22905.1,
+  "lo5": 25343.85,
+  "pdc": 25607.2,
+  "pdh": 25909.15,
+  "pdl": 25565.9,
+  "pivot": 25694.08,
+  "r1": 25822.27,
+  "r2": 26037.33,
+  "s1": 25479.02,
+  "s2": 25350.83
+ },
+ "outages": [],
+ "sentiment": {
+  "binary_event_today": null,
+  "catalysts": {
+   "earnings": [
+    "See Nifty earnings growth at mid-teens after stellar Q2"
+   ],
+   "fed": [
+    "Dollar hovers near 20-month high on AI rally, bets on tighter Fed policy"
+   ],
+   "global_riskoff": [
+    "China\u2019s factory activity extends decline as slowdown spreads"
+   ],
+   "oil_geo": [
+    "Opec+ Oil Producers Warn Of Threats To Global Energy Flows",
+    "Major Opec+ members end meeting without disclosing 2027 production targets",
+    "Oil heads for first monthly loss in five on Middle East exports"
+   ],
+   "rbi": [
+    "Indian rupee awaits RBI rate call as oil prices, foreign flows stay in focus",
+    "What RBI Bulletin, FinMin's Economic Review tell us about the rate decision this week",
+    "Traders gauge scope of rupee rally with equity flows; RBI rate path in focus"
+   ]
+  },
+  "dii_net_cr": null,
+  "events_today": [
+   "Tata Sons board meeting",
+   "US jobs data (scheduled tonight)",
+   "GDP data (mentioned as in focus)"
+  ],
+  "fii_net_cr": null,
+  "key_risk": "US jobs data and broader global market moves (which can swing flows and risk sentiment) are the biggest single risk to any directional view today.",
+  "lexicon_score": 0.353,
+  "llm_error": null,
+  "method": "llm",
+  "model": "openai/gpt-5-mini",
+  "n_high_impact": 0,
+  "n_neg": 3,
+  "n_pos": 7,
+  "n_relevant": 18,
+  "n_reports": 8,
+  "n_views": 12,
+  "score": 0.208,
+  "summary": "Global cues (Asian/US market moves) and flows remain the dominant drivers for Nifty today, with oil headlines and FII activity the key influences. Positive factors include reports of strong FPI investments and weak oil, while ongoing RBI-rate speculation, dollar strength and China activity pose offsetting risks."
+ }
+}
