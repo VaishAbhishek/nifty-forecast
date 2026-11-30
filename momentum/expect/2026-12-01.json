@@ -1,0 +1,416 @@
+{
+ "date": "2026-12-01",
+ "generated": "2026-11-30T21:08:26+05:30",
+ "events": [
+  {
+   "symbol": "TATASTEEL",
+   "type": "board_meeting",
+   "time": "unknown",
+   "detail": "Tata Steel board considers stakeholder feedback on the APL Apollo deal (Rs 28,000 cr asset sale to APL; 26.6% promoter stake at Rs 2,100; open offer 26% at Rs 2,301.40). SEBI moved the DPS deadline from 1 Dec to 8 Dec; proxy advisers IiAS/InGovern objected; restructuring reported likely. Confirmed meeting; restructuring reported.",
+   "source": "https://www.business-standard.com/companies/news/tata-steel-board-to-meet-on-december-1-amid-concerns-over-apl-apollo-deal-126112900770_1.html"
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "type": "board_meeting",
+   "time": "unknown",
+   "detail": "APL Apollo board to review shareholder/minority feedback on the Tata Steel agreements and decide next steps. Two agents report the date as 1 Dec; a third found only Tata Steel's 1 Dec meeting. Reported.",
+   "source": "https://businessupturn.com/business/apl-apollo-tubes-board-to-review-feedback-on-transactions-with-tata-steel/"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "1 Dec 15:30",
+   "detail": "Nifty weekly expiry. OI as of 27 Nov: calls 27,000/26,000/26,500, puts 25,000/24,500/25,500, PCR 0.59 (stale; Nifty since jumped to 26,150). 30 Nov set-up not found.",
+   "source": "https://www.marketcalls.in/futures-and-options/pre-market-report-30-november-2026.html"
+  },
+  {
+   "symbol": null,
+   "type": "monthly_data",
+   "time": "1 Dec, through the day",
+   "detail": "November auto sales. CNBC-TV18 estimates YoY: Maruti 2.43 lakh (+6%); M&M UV 65k (+14%), tractors ~35.7k (-19%); Tata PV 67k (+13%), CV 43k (+19%); Bajaj 2W 5.10 lakh (+13%); TVS 6.15 lakh (+19%); Hero 6.49 lakh (+7%); Ashok Leyland ~20.6k (+13%). Jefferies: Maruti +6%, M&M +1%. Reported.",
+   "source": "https://autoindiadaily.in/auto-news/november-2026-auto-sales-estimates/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "1 Dec ~10:30 (usual)",
+   "detail": "HSBC India Manufacturing PMI final Nov; expected 55.3 vs 54.7. Reported.",
+   "source": "https://equitybrew.substack.com/p/week-ahead-december-market-momentum"
+  },
+  {
+   "symbol": null,
+   "type": "monthly_data",
+   "time": "1 Dec, time unknown",
+   "detail": "November GST collections; no consensus found. October gross Rs 2.31 lakh cr (+22.9%).",
+   "source": "https://gst.taxbykk.com/gst-news/enforcement/gst-collection-october-2026-2-31-lakh-crore-up-23-domestic-imports-refunds/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "1 Dec, time unknown",
+   "detail": "India current account data; deficit expected ~$19.8 bn vs $4.2 bn. Reported.",
+   "source": "https://equitybrew.substack.com/p/week-ahead-december-market-momentum"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "1 Dec ~07:15",
+   "detail": "China Caixin/RatingDog manufacturing PMI Nov; no consensus found. Official NBS PMI 30 Nov: 49.4.",
+   "source": "https://www.ebc.com/forex/china-manufacturing-pmi-november-2026"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "1 Dec 20:30",
+   "detail": "US ISM Manufacturing Nov: consensus 55.0 (prior 55.5); JOLTS Oct: 7.5 mn (prior 7.52 mn). Reported.",
+   "source": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "decision Fri 4 Dec ~10:00",
+   "detail": "RBI MPC 2-4 Dec. Repo 5.50%; consensus 25bp HIKE to 5.75%, 50bp possible. Oct CPI 6.09%. PNB raised MCLR 10bp from 1 Dec. Reported.",
+   "source": "https://www.outlookmoney.com/invest/rbi-december-mpc-meeting-25-or-50-bps-repo-rate-hike-expectations"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "2 Dec 18:45; 4 Dec 19:00; FOMC 10 Dec 00:30",
+   "detail": "US ADP Nov 80k exp; NFP Nov 90k exp, unemployment 4.1%; FOMC 8-9 Dec, ~25bp hike priced (Polymarket 94.5%). Reported.",
+   "source": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
+  },
+  {
+   "symbol": "BANKBARODA",
+   "type": "other",
+   "time": "3 Dec",
+   "detail": "Bank union strike (AIBEA, AIBOA, BEFI) on 3 Dec; reportedly linked to IDBI Bank sale; may affect PSU bank branches. Confirmed (filing).",
+   "source": "https://businessupturn.com/business/bank-of-baroda-faces-potential-strike-by-banking-employee-unions-on-december-3/"
+  },
+  {
+   "symbol": null,
+   "type": "index_change",
+   "time": "effective 30 Nov close (done)",
+   "detail": "MSCI Nov review done: COFORGE, LICI, ADANIGREEN added; PIIND deleted. Watch for reversal of the closing-auction flows on 1 Dec. Stock-level close data not found.",
+   "source": "https://www.angelone.in/news/market-updates/msci-november-2026-rejig-lic-adani-green-coforge-meesho-added"
+  },
+  {
+   "symbol": "TECHM",
+   "type": "ex_date",
+   "time": "2 Dec",
+   "detail": "1:1 bonus shares (ex 30 Nov) begin trading 2 Dec. Confirmed earlier.",
+   "source": "https://www.kotakneo.com/news/stocks/tech-mahindra-fixes-30-november-as-1-1-bonus-share-record-date-and-sets-2-december-trading-date/"
+  },
+  {
+   "symbol": null,
+   "type": "results",
+   "time": "n/a",
+   "detail": "No F&O company results found for 1 Dec (off-season); no F&O ex-dates, AGMs or index changes on 1 Dec found.",
+   "source": "https://trendlyne.com/equity/calendar-v1/all/all/"
+  }
+ ],
+ "expectations": [
+  {
+   "symbol": "TATASTEEL",
+   "reports": "NEXT board meeting on APL deal (not results)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Univest broker roundup",
+     "url": "https://univest.in/blogs/apl-apollo-tubes-shares-crash-52-week-low-brokerage-downgrades-tata-steel-deal-25-november-2026",
+     "published": "2026-11-25"
+    },
+    {
+     "name": "Business Today (NDTV report of restructuring)",
+     "url": "https://www.businesstoday.in/markets/stocks/story/apl-apollo-shares-recover-amid-report-tata-steel-may-tweak-deal-structure-569367-2026-11-25",
+     "published": "2026-11-25"
+    }
+   ],
+   "watch": "Whether the board revises the deal (cheaper debt for APL, smaller asset leg) or holds terms; SEBI comments before 8 Dec DPS.",
+   "valuation": "not found",
+   "analysts": "Targets: Jefferies 240, Macquarie 241, JM 240, GS 215, UBS 220, Investec 220, MS 185, HSBC Hold 185, JPM 179; close 165.75",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "reports": "NEXT board meeting on Tata deal (reported)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Univest",
+     "url": "https://univest.in/blogs/apl-apollo-tubes-shares-crash-52-week-low-brokerage-downgrades-tata-steel-deal-25-november-2026",
+     "published": "2026-11-25"
+    }
+   ],
+   "watch": "Minority-friendly revision (lower debt, cheaper asset price) already partly priced after +6.25% today; any cancellation of the asset leg is the upside case.",
+   "valuation": "not found",
+   "analysts": "ICICI Sec Sell 1,345; Axis Sell 1,420; Centrum Sell 1,500; Nuvama Hold 1,739 or 1,459 (conflicting); Ambit 1,200; JM 2,300. Close 1,603.8",
+   "holdings": "Tata Steel bought 9.91% via block at Rs 2,100 earlier",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "AUTOS",
+   "reports": "NEXT November sales (through the day)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "units, see events"
+   },
+   "sources": [
+    {
+     "name": "CNBC-TV18 via autoindiadaily",
+     "url": "https://autoindiadaily.in/auto-news/november-2026-auto-sales-estimates/",
+     "published": "2026-11-30"
+    },
+    {
+     "name": "Business Today (Jefferies, Nuvama, Nomura)",
+     "url": "https://www.businesstoday.in/markets/stocks/story/auto-stocks-ahead-of-november-sales-data-top-picks-by-jefferies-others-570263-2026-11-30",
+     "published": "2026-11-30"
+    }
+   ],
+   "watch": "TVS +19%, Bajaj +13%, Tata CV +19%, Maruti +6%, M&M tractors -19%; Nomura flags retail weaker than wholesale.",
+   "valuation": "not found",
+   "analysts": "not found",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  }
+ ],
+ "official": [
+  {
+   "symbol": "BANKINDIA",
+   "kind": "rating",
+   "headline": "Infomerics assigns IVR AAA issuer rating, Stable",
+   "published": "2026-11-30 16:22",
+   "url": "https://blacklitt.com/insights/bank-of-india-gets-infomerics-ivr-aaa-issuer-rating-outlook-stable",
+   "direction_hint": "NONE",
+   "size": "issuer rating, no amount"
+  },
+  {
+   "symbol": "ABCAPITAL",
+   "kind": "insider",
+   "headline": "Promoter Grasim buys 1.94 cr ABCL shares in block deal; stake 52.96% -> 53.67%",
+   "published": "2026-11-30 16:13",
+   "url": "https://www.businesstoday.in/markets/stocks/story/grasim-industries-buys-additional-stake-in-aditya-birla-capital-for-rs-799-crore-570312-2026-11-30",
+   "direction_hint": "UP",
+   "size": "Rs 799.07 cr, ~Rs 412/share, +0.71pp"
+  },
+  {
+   "symbol": "ABCAPITAL",
+   "kind": "insider",
+   "headline": "Promoter-group Thai Rayon sells all 26.95 lakh ABCL GDRs (0.10%)",
+   "published": "2026-11-30 18:57",
+   "url": "https://businessupturn.com/business/thai-rayon-public-company-divests-26-95-000-gdrs-of-aditya-birla-capital/",
+   "direction_hint": "NONE",
+   "size": "0.10% to nil"
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "kind": "insider",
+   "headline": "Promoters sell 12,29,600 shares (26-30 Nov) for philanthropic pledge",
+   "published": "2026-11-30 19:51",
+   "url": "https://businessupturn.com/business/motilal-oswal-financial-services-promoters-sell-shares-worth-philanthropic-commitment/",
+   "direction_hint": "NONE",
+   "size": "12.3 lakh shares; ~Rs 153 cr block to HDFC Life reported, unverified"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "kind": "sebi",
+   "headline": "SEBI extends open-offer DPS deadline to 8 Dec; companies met SEBI; restructuring reported",
+   "published": "2026-11-30 15:48",
+   "url": "https://www.businesstoday.in/india/story/tata-steel-apl-apollo-explain-deal-to-sebi-as-restructuring-looms-over-governance-concerns-report-570290-2026-11-30",
+   "direction_hint": "NONE",
+   "size": "Rs 28,000 cr deal"
+  },
+  {
+   "symbol": "TCS",
+   "kind": "court",
+   "headline": "Tata Sons board backs listing proposal (Noel Tata dissent); SP Group stake liquidity to be explored; HC challenge pending",
+   "published": "2026-11-30 18:11-20:29",
+   "url": "https://www.nationalheraldindia.com/business/tata-sons-listing-noel-tata-opposition-sp-group-liquidity",
+   "direction_hint": "NONE",
+   "size": "SP Group 18.37% of Tata Sons; RBI roadmap due 11 Dec"
+  },
+  {
+   "symbol": "LUPIN",
+   "kind": "usfda",
+   "headline": "Launched generic Januvia (sitagliptin) in US",
+   "published": "2026-11-30 08:02",
+   "url": "https://businessupturn.com/finance/stock-market/stocks-to-watch-today-tata-steel-apl-apollo-bpcl-kec-zee-dalmia-bharat-eicher-motors-lupin-jagran-prakashan/",
+   "direction_hint": "NONE",
+   "size": "not given; stock +2.46% on 30 Nov (traded)"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "APLAPOLLO",
+   "category": "board_meeting",
+   "headline": "Board to consider stakeholder feedback on Tata Steel transaction",
+   "published": "2026-11-29T22:28:34+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/APLAPOLLO_29112026222653_Board_Meeting_Notice_SE.pdf",
+   "substance": "Tata Steel and (reported) APL boards meet 1 Dec on feedback; SEBI pushed DPS to 8 Dec; proxy advisers objected; restructuring in favour of minorities reported. APL +6.25% to 1,603.8 on 30 Nov.",
+   "expected_vs_actual": "Market expects a minority-friendly revision; no terms disclosed yet.",
+   "context": "-32% into news, far below 200-dma, sell-side mostly Sell 1,200-1,500; open offer 2,301 well above price; day move priced ~2.8%.",
+   "surprise": "medium",
+   "direction_hint": "NONE",
+   "watch_at_open": "Board outcome headline; holds above 1,600 = revision priced; slip below 1,510 = disappointment.",
+   "linked": [
+    "TATASTEEL",
+    "JSWSTEEL",
+    "JINDALSTEL"
+   ]
+  },
+  {
+   "symbol": "ABCAPITAL",
+   "category": "insider",
+   "headline": "Grasim buys 1.94 cr ABCL shares; Thai Rayon sells GDRs",
+   "published": "2026-11-30T16:13:19+05:30",
+   "url": "https://nsearchives.nseindia.com/corporate/GRASIM_30112026161319_SEIntimationABCL.pdf",
+   "substance": "Block deal Rs 799 cr at ~Rs 412; Grasim to 53.67% (+0.71pp). Thai Rayon sold 0.10% GDRs. ABCL closed 427.15 (+4.1%) at day high.",
+   "expected_vs_actual": "Unexpected promoter creep buying; but the deal was traded intraday and largely priced.",
+   "context": "Uptrend, 52w high 430.7 just above; short build-up into today; day move priced 1.7%, usual news move 1.25%.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Break above 430.7 (52w high) confirms; open below 420 = priced in.",
+   "linked": [
+    "GRASIM"
+   ]
+  },
+  {
+   "symbol": "ALKEM",
+   "category": "other",
+   "headline": "Forensic audit report (Grant Thornton) received",
+   "published": "2026-11-30T20:27:27+05:30",
+   "url": "https://nsearchives.nseindia.com/corporate/ALKEM_30112026202652_Reg30Updateonforensicaudit30112026signed.pdf",
+   "substance": "Former CISO steered IT vendors; Rs 15.81 cr routed to linked accounts, possible further Rs 7 cr; Rs 5 cr refunded; legal action planned.",
+   "expected_vs_actual": "Audit ordered 21 Oct; size immaterial vs company; closes the overhang.",
+   "context": "Closed 5,308.5 (+3.5%) before filing; no dossier entry.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Gap under 1% either way = ignore; a >2% drop would be over-reaction.",
+   "linked": []
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "category": "insider",
+   "headline": "Promoters sold 12.3 lakh shares for charity pledge",
+   "published": "2026-11-30T19:51:10+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/MOTILALOFS_30112026195005_SEIntimation_for_Sale_of_Shares_signed.pdf",
+   "substance": "12,29,600 shares sold 26-30 Nov under the July 2023 10% charity pledge; ~Rs 150 cr at ~Rs 1,219 (my arithmetic).",
+   "expected_vs_actual": "Pre-announced pledge; continuing supply overhang.",
+   "context": "Close 1,219.2 (-0.24%); no dossier entry.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Nothing unless it underperforms capital-market peers.",
+   "linked": [
+    "HDFCLIFE"
+   ]
+  },
+  {
+   "symbol": "BANKBARODA",
+   "category": "operations",
+   "headline": "Notice of bank union strike on 3 Dec",
+   "published": "2026-11-30T19:33:27+05:30",
+   "url": "https://nsearchives.nseindia.com/corporate/BANKBARODA_30112026193314_SESTRIKE.pdf",
+   "substance": "AIBEA, AIBOA, BEFI strike 3 Dec; operations may be affected; reportedly over IDBI sale.",
+   "expected_vs_actual": "Routine one-day strike.",
+   "context": "Up 2.95% to 283 today with PSU banks +2.7%.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": [
+    "PNB",
+    "CANBK",
+    "UNIONBANK",
+    "BANKINDIA",
+    "INDIANB"
+   ]
+  },
+  {
+   "symbol": "PNB",
+   "category": "other",
+   "headline": "MCLR raised 10bp across tenors from 1 Dec",
+   "published": "2026-11-30T18:21:56+05:30",
+   "url": "https://www.equitybulls.com/news/379870/punjab-national-bank-raises-mclr-across-tenors-10",
+   "substance": "1-yr MCLR 8.90% -> 9.00%; overnight 8.10% -> 8.20%.",
+   "expected_vs_actual": "In line with rising-rate cycle ahead of expected RBI hike.",
+   "context": "PSU banks led 30 Nov (+2.7%).",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Whether peers follow; mildly NIM-positive.",
+   "linked": [
+    "SBIN",
+    "BANKBARODA",
+    "CANBK",
+    "UNIONBANK"
+   ]
+  },
+  {
+   "symbol": "HDFCBANK",
+   "category": "management",
+   "headline": "CFO Srinivasan Vaidyanathan retires; Puneet Sharma CFO from 1 Dec",
+   "published": "2026-11-30T20:39:12+05:30",
+   "url": "https://nsearchives.nseindia.com/corporate/HDFCBANK3_30112026203613_Stock_exchange_intimation_-_Srini_V.pdf",
+   "substance": "Planned succession announced June 2026.",
+   "expected_vs_actual": "Expected.",
+   "context": "Closed 874.3 (+2%).",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": []
+  },
+  {
+   "symbol": "TATACONSUM",
+   "category": "other",
+   "headline": "Tata Sons board backs listing; TATACONSUM worst Nifty stock today",
+   "published": "2026-11-30T20:29:00+05:30",
+   "url": "https://www.nationalheraldindia.com/business/tata-sons-listing-noel-tata-opposition-sp-group-liquidity",
+   "substance": "Listing proposal passed (casting vote), Noel Tata dissent; SP 18.37% stake liquidity explored; RBI roadmap 11 Dec; HC hearing Jan 2027. TATACONSUM -3.71% to 1,112.2 (reason not found).",
+   "expected_vs_actual": "Listing path was the base case; dissent keeps litigation risk.",
+   "context": "Group sentiment only; no direct cash flow to listed Tata cos.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Tata group basket vs Nifty; TCS overhang talk if SP-exit funding headlines appear.",
+   "linked": [
+    "TCS",
+    "TATASTEEL",
+    "TMPV",
+    "TRENT",
+    "TATAPOWER",
+    "TITAN",
+    "INDHOTEL",
+    "TATAELXSI"
+   ]
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "category": "deal",
+   "headline": "Acquiring Swiss Sintetica for EV CHF 190m",
+   "published": "2026-11-30T12:58:10+05:30",
+   "url": "https://www.business-standard.com/companies/news/zydus-to-acquire-swiss-drugmaker-sintetica-for-rs-2100-crore-126113000618_1.html",
+   "substance": "~Rs 2,108 cr all cash, ~2.4x CY25 sales CHF 77.9m; margin-accretive per company; close early 2027. Traded today: +1.8% to 1,177.4.",
+   "expected_vs_actual": "Unanticipated; small vs balance sheet. Saroglitazar CRL on 27 Nov still weighs.",
+   "context": "35 analysts: 20 Buy/9 Hold/6 Sell; no dossier entry.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Already traded; ignore unless broker notes rerate.",
+   "linked": []
+  }
+ ],
+ "regime": "30 Nov: Nifty +2.12% to 26,150.55, Bank Nifty +2.77%, VIX 16.16; realty, PSU banks, pharma, IT led; FII +Rs 6,305 cr, DII -2,306 cr. November: Nifty +13.4%, financials/realty led, large caps beat small, FIIs bought every session (+Rs 1.36 lakh cr).",
+ "global": "US ~20:05 IST: S&P +0.6%, Nasdaq +0.9%; Brent +1.6% to $92.3; Kospi +6.2%; INR 92.29 (+69p); 10-yr, DXY, Gift Nifty not found.",
+ "notes": "Check first: (1) Tata Steel/APL Apollo board outcomes (headline time unknown, could be intraday); (2) after a +2.1% Nifty day, expiry-day follow-through vs GDP beat (7.9% vs 7.6%), Oct IIP +13.2% (reported) and fiscal deficit 56.3% of BE; (3) auto sales vs estimates through the day; (4) MSCI closing-flow reversal in COFORGE, LICI, ADANIGREEN, PIIND; (5) ABCAPITAL vs 52w high 430.7. Dossier 2040 levels/closes appear to be from 27 Nov (e.g. APLAPOLLO 1509.5 vs actual 30 Nov close 1603.8), so re-base levels on today's closes. Yesterday's expect checked: GDP 7.9% beat; Tata Sons listing approved; OPEC+ held. Most filing facts are from media summaries (NSE PDFs did not open)."
+}
