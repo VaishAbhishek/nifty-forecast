@@ -19,9 +19,9 @@
     "ok": true
    }
   ],
-  "code": "9e3fcabf65",
+  "code": "619c492dfc",
   "ok": true,
-  "ts": "2026-11-27T09:20:20+05:30"
+  "ts": "2026-11-30T09:20:19+05:30"
  },
  "momentum_data": {
   "checks": [
@@ -90,7 +90,7 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "92 items",
+    "detail": "93 items",
     "name": "nse_rss",
     "ok": true
    },
@@ -109,7 +109,7 @@
   "matched": 1,
   "new": 0,
   "ok": true,
-  "ts": "2026-11-30T09:20:06+05:30"
+  "ts": "2026-11-30T09:24:04+05:30"
  },
  "momentum_preopen": {
   "checks": [

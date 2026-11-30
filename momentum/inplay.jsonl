@@ -69,3 +69,13 @@
 {"atr": 131.01, "date": "2026-11-27", "direction": "UP", "or_high": 4766.6, "or_low": 4664.9, "relvol": 3.4, "rules_version": 3, "symbol": "TITAN", "trade": {"entry": 4766.6, "entry_i": 0, "exit_i": 369, "r": -0.9, "status": "closed"}}
 {"atr": 30.43, "date": "2026-11-27", "direction": "UP", "or_high": 2440.0, "or_low": 2417.0, "relvol": 3.2, "rules_version": 3, "symbol": "ANANDRATHI", "trade": {"entry": 2440.0, "entry_i": 0, "exit_i": 145, "r": -1.0, "status": "stopped"}}
 {"atr": 26.68, "date": "2026-11-27", "direction": "DOWN", "or_high": 963.0, "or_low": 939.15, "relvol": 3.2, "rules_version": 3, "symbol": "SHRIRAMFIN", "trade": {"entry": 939.15, "entry_i": 0, "exit_i": 369, "r": 0.66, "status": "closed"}}
+{"atr": 109.1, "date": "2026-11-30", "direction": "UP", "or_high": 1565.0, "or_low": 1539.5, "relvol": 49.0, "rules_version": 3, "symbol": "APLAPOLLO", "trade": null}
+{"atr": 52.01, "date": "2026-11-30", "direction": "UP", "or_high": 1870.5, "or_low": 1830.5, "relvol": 14.0, "rules_version": 3, "symbol": "GODFRYPHLP", "trade": null}
+{"atr": 125.09, "date": "2026-11-30", "direction": "UP", "or_high": 3324.2, "or_low": 3180.0, "relvol": 11.3, "rules_version": 3, "symbol": "ENRIN", "trade": null}
+{"atr": 33.13, "date": "2026-11-30", "direction": "DOWN", "or_high": 1495.0, "or_low": 1477.6, "relvol": 4.7, "rules_version": 3, "symbol": "UNITDSPR", "trade": null}
+{"atr": 50.19, "date": "2026-11-30", "direction": "UP", "or_high": 1372.5, "or_low": 1350.3, "relvol": 4.7, "rules_version": 3, "symbol": "ADANIENSOL", "trade": null}
+{"atr": 7.83, "date": "2026-11-30", "direction": "DOWN", "or_high": 412.3, "or_low": 408.3, "relvol": 4.1, "rules_version": 3, "symbol": "LICI", "trade": null}
+{"atr": 16.33, "date": "2026-11-30", "direction": "UP", "or_high": 386.5, "or_low": 380.0, "relvol": 4.0, "rules_version": 3, "symbol": "ANGELONE", "trade": null}
+{"atr": 78.43, "date": "2026-11-30", "direction": "DOWN", "or_high": 2099.7, "or_low": 2031.7, "relvol": 3.4, "rules_version": 3, "symbol": "COFORGE", "trade": null}
+{"atr": 6.33, "date": "2026-11-30", "direction": "DOWN", "or_high": 312.5, "or_low": 304.25, "relvol": 3.3, "rules_version": 3, "symbol": "BPCL", "trade": null}
+{"atr": 42.38, "date": "2026-11-30", "direction": "DOWN", "or_high": 1796.0, "or_low": 1777.7, "relvol": 3.1, "rules_version": 3, "symbol": "BHARATFORG", "trade": null}
