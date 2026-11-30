@@ -83,11 +83,11 @@ Rules v2 (from 23 Nov 2026): the top 10 stocks at three times their usual volume
 break of the first five minutes' range in the direction of the first move, stop at the other side of the range, exit at
 the close. Rules v1 signals (stop 10% of ATR inside the range) are kept but were mostly cancelled before entry.
 
-71 signals, 41 trades, average -0.15 R, total -6.3 R.
+81 signals, 50 trades, average -0.14 R, total -7.1 R.
 
 ## 09:20 engine trades (rules v3)
 
-4 trades, 3 with a result, 1 won, total +0.8 R, average +0.27 R. Do not read much into fewer than about 30 trades.
+6 trades, 5 with a result, 2 won, total -0.2 R, average -0.03 R. Do not read much into fewer than about 30 trades.
 
 | Date | Stock | Dir | Entry | Stop | Result | R |
 |---|---|---|---|---|---|---|
@@ -95,6 +95,8 @@ the close. Rules v1 signals (stop 10% of ATR inside the range) are kept but were
 | 2026-11-27 | HINDZINC | UP | 548.0 | 536.0 | expired | - |
 | 2026-11-27 | KEI | UP | 3777.0 | 3686.0 | 15:00 exit | -0.26 |
 | 2026-11-27 | TITAN | UP | 4766.6 | 4664.9 | 15:00 exit | -0.58 |
+| 2026-11-30 | ADANIENSOL | UP | 1372.5 | 1350.3 | stop | -1.00 |
+| 2026-11-30 | ANGELONE | UP | 386.5 | 380.0 | 15:00 exit | +0.02 |
 
 ## What the record says about each kind of evidence
 
