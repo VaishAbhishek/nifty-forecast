@@ -102,12 +102,12 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "207 items",
+    "detail": "208 items",
     "name": "nse_rss",
     "ok": true
    },
    {
-    "detail": "4 items",
+    "detail": "5 items",
     "name": "nse_api",
     "ok": true
    },
@@ -121,7 +121,7 @@
   "matched": 1,
   "new": 0,
   "ok": true,
-  "ts": "2026-11-30T09:50:06+05:30"
+  "ts": "2026-11-30T10:02:02+05:30"
  },
  "momentum_preopen": {
   "checks": [
@@ -212,7 +212,7 @@
   ],
   "code": "619c492dfc",
   "ok": true,
-  "ts": "2026-11-30T09:50:06+05:30"
+  "ts": "2026-11-30T10:00:06+05:30"
  },
  "morning": {
   "checks": [
