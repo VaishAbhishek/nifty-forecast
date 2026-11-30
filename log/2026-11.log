@@ -134,3 +134,8 @@
 2026-11-30T09:22:03+05:30 momentum filings: nse_rss ok 93, nse_api ok 3, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
 2026-11-30T09:22:35+05:30 momentum watch: ENTRY ADANIENSOL UP: 1373.80 broke the opening range 1372.50. Stop 1350.30, book half at 1416.90 (2R).
 2026-11-30T09:24:04+05:30 momentum filings: nse_rss ok 93, nse_api ok 3, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-11-30T09:26:02+05:30 momentum filings: nse_rss ok 93, nse_api ok 3, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-11-30T09:28:04+05:30 momentum filings: nse_rss ok 93, nse_api ok 3, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-11-30T09:30:02+05:30 momentum filings: nse_rss ok 93, nse_api ok 3, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-11-30T09:30:32+05:30 momentum snap 0930: 218 stocks
+2026-11-30T09:31:20+05:30 momentum dossier 0930: 25 stocks, 0 errors
