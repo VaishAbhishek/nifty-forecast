@@ -222,3 +222,22 @@
 2026-11-30T11:54:05+05:30 momentum filings: nse_rss ok 299, nse_api ok 28, bse_api FAILED; 5 F&O matched, 0 new, 0 alerted
 2026-11-30T11:56:02+05:30 momentum filings: nse_rss ok 301, nse_api ok 29, bse_api FAILED; 5 F&O matched, 0 new, 0 alerted
 2026-11-30T11:58:02+05:30 momentum filings: nse_rss ok 302, nse_api ok 30, bse_api FAILED; 6 F&O matched, 1 new, 0 alerted
+2026-11-30T12:00:02+05:30 momentum newscheck: no news picks
+2026-11-30T12:00:03+05:30 momentum filings: nse_rss ok 302, nse_api ok 30, bse_api FAILED; 6 F&O matched, 0 new, 0 alerted
+2026-11-30T12:02:03+05:30 momentum filings: nse_rss ok 304, nse_api ok 30, bse_api FAILED; 6 F&O matched, 0 new, 0 alerted
+2026-11-30T12:04:06+05:30 momentum filings: nse_rss ok 310, nse_api ok 35, bse_api FAILED; 7 F&O matched, 1 new, 0 alerted
+2026-11-30T12:06:03+05:30 momentum filings: nse_rss ok 350, nse_api ok 36, bse_api FAILED; 7 F&O matched, 0 new, 0 alerted
+2026-11-30T12:08:04+05:30 momentum filings: nse_rss ok 350, nse_api ok 36, bse_api FAILED; 7 F&O matched, 0 new, 0 alerted
+2026-11-30T12:10:02+05:30 momentum filings: nse_rss ok 352, nse_api ok 38, bse_api FAILED; 8 F&O matched, 1 new, 0 alerted
+2026-11-30T12:12:05+05:30 momentum filings: nse_rss ok 352, nse_api ok 38, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
+2026-11-30T12:14:05+05:30 momentum filings: nse_rss ok 353, nse_api ok 39, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
+2026-11-30T12:16:05+05:30 momentum filings: nse_rss ok 353, nse_api ok 39, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
+2026-11-30T12:18:05+05:30 momentum filings: nse_rss ok 354, nse_api ok 40, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
+2026-11-30T12:20:06+05:30 momentum filings: nse_rss ok 355, nse_api ok 41, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
+2026-11-30T12:22:05+05:30 momentum filings: nse_rss ok 356, nse_api ok 43, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
+2026-11-30T12:24:05+05:30 momentum filings: nse_rss ok 357, nse_api ok 43, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
+2026-11-30T12:26:01+05:30 momentum filings: nse_rss ok 357, nse_api ok 43, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
+2026-11-30T12:28:05+05:30 momentum filings: nse_rss ok 357, nse_api ok 44, bse_api FAILED; 9 F&O matched, 1 new, 0 alerted
+2026-11-30T12:30:06+05:30 momentum filings: nse_rss ok 359, nse_api ok 44, bse_api FAILED; 9 F&O matched, 1 new, 0 alerted
+2026-11-30T12:30:32+05:30 momentum snap 1230: 218 stocks
+2026-11-30T12:31:20+05:30 momentum dossier 1230: 25 stocks, 0 errors
