@@ -99,3 +99,17 @@
 2026-11-29T20:50:02+05:30 momentum filings: nse_rss ok 47, nse_api ok 16, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
 2026-11-29T21:00:05+05:30 momentum filings: nse_rss ok 48, nse_api ok 18, bse_api FAILED; 4 F&O matched, 1 new, 0 alerted
 2026-11-29T21:10:05+05:30 momentum filings: nse_rss ok 53, nse_api ok 19, bse_api FAILED; 6 F&O matched, 2 new, 0 alerted
+2026-11-29T21:20:04+05:30 momentum filings: nse_rss ok 53, nse_api ok 19, bse_api FAILED; 6 F&O matched, 0 new, 0 alerted
+2026-11-29T21:30:05+05:30 momentum filings: nse_rss ok 54, nse_api ok 20, bse_api FAILED; 6 F&O matched, 0 new, 0 alerted
+2026-11-29T21:40:05+05:30 momentum filings: nse_rss ok 56, nse_api ok 21, bse_api FAILED; 6 F&O matched, 0 new, 0 alerted
+2026-11-29T21:50:05+05:30 momentum filings: nse_rss ok 57, nse_api ok 21, bse_api FAILED; 7 F&O matched, 1 new, 0 alerted
+2026-11-30T07:00:07+05:30 momentum filings: nse_rss ok 0, nse_api ok 20, bse_api FAILED; 4 F&O matched, 2 new, 0 alerted
+2026-11-30T07:10:05+05:30 momentum filings: nse_rss ok 86, nse_api ok 20, bse_api FAILED; 4 F&O matched, 0 new, 0 alerted
+2026-11-30T07:20:05+05:30 momentum filings: nse_rss ok 86, nse_api ok 20, bse_api FAILED; 4 F&O matched, 0 new, 0 alerted
+2026-11-30T07:30:05+05:30 momentum filings: nse_rss ok 86, nse_api ok 20, bse_api FAILED; 4 F&O matched, 0 new, 0 alerted
+2026-11-30T07:40:05+05:30 momentum filings: nse_rss ok 86, nse_api ok 20, bse_api FAILED; 4 F&O matched, 0 new, 0 alerted
+2026-11-30T07:50:05+05:30 momentum filings: nse_rss ok 86, nse_api ok 20, bse_api FAILED; 4 F&O matched, 0 new, 0 alerted
+2026-11-30T08:00:05+05:30 momentum filings: nse_rss ok 86, nse_api ok 20, bse_api FAILED; 4 F&O matched, 0 new, 0 alerted
+2026-11-30T08:10:02+05:30 momentum filings: nse_rss ok 86, nse_api ok 20, bse_api FAILED; 4 F&O matched, 0 new, 0 alerted
+2026-11-30T08:11:29+05:30 momentum data: 218 stocks, 0 failed, focus 20
+2026-11-30T08:20:05+05:30 momentum filings: nse_rss ok 86, nse_api ok 20, bse_api FAILED; 4 F&O matched, 0 new, 0 alerted
