@@ -31,17 +31,17 @@
     "ok": true
    },
    {
-    "detail": "218 ok, 0 failed, session 2026-11-27",
+    "detail": "218 ok, 0 failed, session 2026-11-30",
     "name": "daily_candles",
     "ok": true
    },
    {
-    "detail": "194 stocks with peers",
+    "detail": "193 stocks with peers",
     "name": "peers",
     "ok": true
    },
    {
-    "detail": "35 of 35 focus and swing stocks",
+    "detail": "38 of 38 focus and swing stocks",
     "name": "options",
     "ok": true
    },
@@ -57,7 +57,7 @@
    "BSE filings not read (HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w: <); the report's web search is the fallback"
   ],
   "ok": true,
-  "ts": "2026-11-30T08:11:29+05:30"
+  "ts": "2026-12-01T08:11:30+05:30"
  },
  "momentum_dossier": {
   "checks": [
@@ -117,12 +117,12 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "1227 items",
+    "detail": "184 items",
     "name": "nse_rss",
     "ok": true
    },
    {
-    "detail": "368 items",
+    "detail": "5 items",
     "name": "nse_api",
     "ok": true
    },
@@ -133,10 +133,10 @@
    }
   ],
   "code": "619c492dfc",
-  "matched": 110,
+  "matched": 2,
   "new": 0,
   "ok": true,
-  "ts": "2026-11-30T20:50:03+05:30"
+  "ts": "2026-12-01T08:20:05+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
