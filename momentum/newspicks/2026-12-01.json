@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-01",
+ "generated": "09:46",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Mildly negative, rotational after +2.1% day: IT and big banks sold before RBI (4 Dec), Tata group and midcaps bid; Nifty -0.46%, VIX 16.1"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "DRREDDY",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Resumes semaglutide supplies after API impurity fix",
+   "news_time": "2026-11-30 21:29",
+   "reason_skipped": "Restart expected; stock above pre-halt level; at 1,400-1,415 resistance"
+  },
+  {
+   "symbol": "TMPV",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Tata Sons board backs listing; group holdcos rerate; Nov sales due today",
+   "news_time": "2026-11-30 18:11",
+   "reason_skipped": "Up 4.5% vs 2.0% priced; auto sales due intraday"
+  },
+  {
+   "symbol": "TATAPOWER",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Tata Sons listing approval read-across (Tata Sons stake)",
+   "news_time": "2026-11-30 18:11",
+   "reason_skipped": "Indirect read-across; +2.5% already beyond usual move"
+  },
+  {
+   "symbol": "TATACONSUM",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Tata Sons listing read-across after worst Nifty day",
+   "news_time": "2026-11-30 18:11",
+   "reason_skipped": "Indirect; bounce after 30 Nov fall, no edge"
+  },
+  {
+   "symbol": "AXISBANK",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Six brokers reiterate Buy after analyst day; targets 1,550-1,790",
+   "news_time": "2026-12-01 08:18",
+   "reason_skipped": "No rating changes; guidance reiterated, not new"
+  },
+  {
+   "symbol": "LTM",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Nomura upgrades to Buy in 2027 IT outlook",
+   "news_time": "2026-12-01 08:22",
+   "reason_skipped": "Single upgrade, IT sector sold today"
+  },
+  {
+   "symbol": "ABCAPITAL",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Grasim buys 0.71% via block at Rs 412",
+   "news_time": "2026-11-30 16:13",
+   "reason_skipped": "Traded 30 Nov (+4.1%); below VWAP today"
+  },
+  {
+   "symbol": "COFORGE",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "3.2% (Rs 2,976 cr) sold in blocks as Advent lock-in ends",
+   "news_time": "2026-11-30 18:00",
+   "reason_skipped": "Gap down bought back; above VWAP; sellers look like arb desks"
+  },
+  {
+   "symbol": "PIIND",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "SocGen, Integrated Core buy 2% after MSCI exit",
+   "news_time": "2026-11-30 18:00",
+   "reason_skipped": "Index-flow arbitrage, not fundamental"
+  },
+  {
+   "symbol": "AUBANK",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "CARE outlook raised to Positive, AA reaffirmed",
+   "news_time": "2026-11-30 21:16",
+   "reason_skipped": "Outlook change only; banks weak before RBI hike"
+  },
+  {
+   "symbol": "RBLBANK",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Emirates NBD branch merger date pushed to 1 Apr 2027",
+   "news_time": "2026-11-30 21:05",
+   "reason_skipped": "Timing delay only; scheme unchanged"
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Board reviews Tata Steel deal feedback; outcome pending",
+   "news_time": "2026-11-29 22:28",
+   "reason_skipped": "F&O ban; outcome not out yet"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "medium",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Board meets on APL deal restructuring; outcome pending",
+   "news_time": "2026-11-29 22:28",
+   "reason_skipped": "Outcome pending, direction unknown"
+  },
+  {
+   "symbol": "ALKEM",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Forensic audit finds Rs 15.81 cr vendor fraud by ex-CISO",
+   "news_time": "2026-11-30 20:27",
+   "reason_skipped": "Immaterial size; closes overhang"
+  },
+  {
+   "symbol": "JSWENERGY",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Seeks approval for Rs 6,000 cr capital raise",
+   "news_time": "2026-11-30 18:00",
+   "reason_skipped": "Fundraise not clearly positive; below VWAP"
+  },
+  {
+   "symbol": "POWERGRID",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Board approves Rs 45,000 cr FY27 borrowing plus ECBs",
+   "news_time": "2026-11-30 18:00",
+   "reason_skipped": "Routine borrowing plan"
+  },
+  {
+   "symbol": "BPCL",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Rs 1.27 lakh cr AP refinery, Rs 82,326 cr debt planned",
+   "news_time": "2026-11-30 12:00",
+   "reason_skipped": "Board approval 29 Nov; already traded"
+  },
+  {
+   "symbol": "RELIANCE",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Diesel/ATF export duty cut from 1 Dec",
+   "news_time": "2026-12-01 08:00",
+   "reason_skipped": "Small earnings impact; flat reaction"
+  }
+ ]
+}
