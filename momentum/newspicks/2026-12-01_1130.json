@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-01",
+ "generated": "11:34",
+ "rules_version": "news-1",
+ "run": "1130",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "LT",
+   "direction": "NONE",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "against",
+   "headline": "'Mega' (Rs10,000-15,000 cr) order from GRSE to build 2 Next Generation Corvettes for Indian Navy",
+   "news_time": "2026-12-01 10:33",
+   "reason_skipped": "~1.5% of Rs8.5 lakh cr order book, ~4% of annual revenue; GRSE's Rs32,000 cr NGC contract signed 2 Nov, so subcontract partly expected; no reaction: -0.81%, below VWAP 4174.9, range_pos 0.19 in a -1.1% market"
+  },
+  {
+   "symbol": "RBLBANK",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Refreshed brand identity reflecting Emirates NBD Group integration",
+   "news_time": "2026-12-01 10:50",
+   "reason_skipped": "Cosmetic rebrand, no financial content; -0.4%"
+  },
+  {
+   "symbol": "UPL",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "XBRL re-filing of Advanta's Misr Hytech completion (96.66% acquired, US$110m)",
+   "news_time": "2026-12-01 10:30",
+   "reason_skipped": "Repeat of 10:01 intimation already assessed at 10:30"
+  },
+  {
+   "symbol": "IDEA",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "partly",
+   "agreement": "against",
+   "headline": "Unusual +3.4% in 40 min to 10:35 on 3.5x volume pace; no cause found",
+   "news_time": "2026-12-01 10:35",
+   "reason_skipped": "No cause found; spike faded to 11.76, below VWAP 11.84, range_pos 0.40"
+  },
+  {
+   "symbol": "POWERGRID",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "-4.1% from open, NTPC -3.1%; still no cause found (only news: Rs45,000 cr bond-borrowing approval, debt not equity)",
+   "news_time": "2026-12-01 11:30",
+   "reason_skipped": "No cause found: fade candidate only, never a momentum pick"
+  }
+ ]
+}
