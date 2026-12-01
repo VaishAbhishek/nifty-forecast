@@ -117,12 +117,12 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "184 items",
+    "detail": "193 items",
     "name": "nse_rss",
     "ok": true
    },
    {
-    "detail": "5 items",
+    "detail": "6 items",
     "name": "nse_api",
     "ok": true
    },
@@ -136,7 +136,7 @@
   "matched": 2,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-01T08:20:05+05:30"
+  "ts": "2026-12-01T08:40:05+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
