@@ -4,3 +4,4 @@
 {"date": "2026-11-27", "direction": "UP", "entry": 4766.6, "fresh": false, "news": false, "r": -0.58, "relvol": 3.4, "result": "15:00 exit", "risk": 101.7, "rules_version": 3, "stop": 4664.9, "symbol": "TITAN", "theme": "Consumer Durables"}
 {"date": "2026-11-30", "direction": "UP", "entry": 1372.5, "fresh": false, "news": false, "r": -1.0, "relvol": 4.7, "result": "stop", "risk": 22.2, "rules_version": 3, "stop": 1350.3, "symbol": "ADANIENSOL", "theme": "Power"}
 {"date": "2026-11-30", "direction": "UP", "entry": 386.5, "fresh": false, "news": false, "r": 0.02, "relvol": 4.0, "result": "15:00 exit", "risk": 6.5, "rules_version": 3, "stop": 380.0, "symbol": "ANGELONE", "theme": "Financial Services"}
+{"date": "2026-12-01", "direction": "DOWN", "entry": 1585.4, "fresh": false, "news": false, "r": 1.22, "relvol": 16.0, "result": "15:00 exit", "risk": 21.6, "rules_version": 3, "stop": 1607.0, "symbol": "APLAPOLLO", "theme": "Capital Goods"}

@@ -79,13 +79,13 @@
 {"atr": 78.43, "date": "2026-11-30", "direction": "DOWN", "or_high": 2099.7, "or_low": 2031.7, "relvol": 3.4, "rules_version": 3, "symbol": "COFORGE", "trade": {"entry": 2031.7, "entry_i": 5, "exit_i": 369, "r": -1.0, "status": "stopped"}}
 {"atr": 6.33, "date": "2026-11-30", "direction": "DOWN", "or_high": 312.5, "or_low": 304.25, "relvol": 3.3, "rules_version": 3, "symbol": "BPCL", "trade": {"entry": 304.25, "entry_i": 1, "exit_i": 369, "r": -0.88, "status": "closed"}}
 {"atr": 42.38, "date": "2026-11-30", "direction": "DOWN", "or_high": 1796.0, "or_low": 1777.7, "relvol": 3.1, "rules_version": 3, "symbol": "BHARATFORG", "trade": {"status": "cancelled"}}
-{"atr": 78.63, "date": "2026-12-01", "direction": "DOWN", "or_high": 2564.7, "or_low": 2332.2, "relvol": 42.8, "rules_version": 3, "symbol": "PHOENIXLTD", "trade": null}
-{"atr": 135.3, "date": "2026-12-01", "direction": "DOWN", "or_high": 5280.5, "or_low": 5164.0, "relvol": 20.8, "rules_version": 3, "symbol": "ALKEM", "trade": null}
-{"atr": 108.96, "date": "2026-12-01", "direction": "DOWN", "or_high": 1607.0, "or_low": 1585.4, "relvol": 16.0, "rules_version": 3, "symbol": "APLAPOLLO", "trade": null}
-{"atr": 23.37, "date": "2026-12-01", "direction": "DOWN", "or_high": 952.45, "or_low": 914.1, "relvol": 13.4, "rules_version": 3, "symbol": "TECHM", "trade": null}
-{"atr": 6.73, "date": "2026-12-01", "direction": "DOWN", "or_high": 283.0, "or_low": 274.4, "relvol": 12.6, "rules_version": 3, "symbol": "POWERGRID", "trade": null}
-{"atr": 1.8, "date": "2026-12-01", "direction": "DOWN", "or_high": 80.35, "or_low": 77.51, "relvol": 10.6, "rules_version": 3, "symbol": "NHPC", "trade": null}
-{"atr": 14.44, "date": "2026-12-01", "direction": "DOWN", "or_high": 499.0, "or_low": 490.55, "relvol": 9.2, "rules_version": 3, "symbol": "ICICILIFE", "trade": null}
-{"atr": 63.73, "date": "2026-12-01", "direction": "DOWN", "or_high": 1889.7, "or_low": 1859.9, "relvol": 8.6, "rules_version": 3, "symbol": "PRESTIGE", "trade": null}
-{"atr": 59.02, "date": "2026-12-01", "direction": "UP", "or_high": 2001.0, "or_low": 1966.1, "relvol": 7.0, "rules_version": 3, "symbol": "OBEROIRLTY", "trade": null}
-{"atr": 9.87, "date": "2026-12-01", "direction": "DOWN", "or_high": 378.05, "or_low": 366.45, "relvol": 6.7, "rules_version": 3, "symbol": "FEDERALBNK", "trade": null}
+{"atr": 78.63, "date": "2026-12-01", "direction": "DOWN", "or_high": 2564.7, "or_low": 2332.2, "relvol": 42.8, "rules_version": 3, "symbol": "PHOENIXLTD", "trade": {"entry": 2332.2, "entry_i": 2, "exit_i": 369, "r": 0.37, "status": "closed"}}
+{"atr": 135.3, "date": "2026-12-01", "direction": "DOWN", "or_high": 5280.5, "or_low": 5164.0, "relvol": 20.8, "rules_version": 3, "symbol": "ALKEM", "trade": {"status": "no_trigger"}}
+{"atr": 108.96, "date": "2026-12-01", "direction": "DOWN", "or_high": 1607.0, "or_low": 1585.4, "relvol": 16.0, "rules_version": 3, "symbol": "APLAPOLLO", "trade": {"entry": 1585.4, "entry_i": 0, "exit_i": 369, "r": -0.09, "status": "closed"}}
+{"atr": 23.37, "date": "2026-12-01", "direction": "DOWN", "or_high": 952.45, "or_low": 914.1, "relvol": 13.4, "rules_version": 3, "symbol": "TECHM", "trade": {"entry": 914.1, "entry_i": 0, "exit_i": 369, "r": -0.27, "status": "closed"}}
+{"atr": 6.73, "date": "2026-12-01", "direction": "DOWN", "or_high": 283.0, "or_low": 274.4, "relvol": 12.6, "rules_version": 3, "symbol": "POWERGRID", "trade": {"entry": 274.4, "entry_i": 13, "exit_i": 369, "r": 0.33, "status": "closed"}}
+{"atr": 1.8, "date": "2026-12-01", "direction": "DOWN", "or_high": 80.35, "or_low": 77.51, "relvol": 10.6, "rules_version": 3, "symbol": "NHPC", "trade": {"status": "no_trigger"}}
+{"atr": 14.44, "date": "2026-12-01", "direction": "DOWN", "or_high": 499.0, "or_low": 490.55, "relvol": 9.2, "rules_version": 3, "symbol": "ICICILIFE", "trade": {"entry": 490.55, "entry_i": 15, "exit_i": 369, "r": -0.2, "status": "closed"}}
+{"atr": 63.73, "date": "2026-12-01", "direction": "DOWN", "or_high": 1889.7, "or_low": 1859.9, "relvol": 8.6, "rules_version": 3, "symbol": "PRESTIGE", "trade": {"entry": 1859.9, "entry_i": 0, "exit_i": 369, "r": 1.55, "status": "closed"}}
+{"atr": 59.02, "date": "2026-12-01", "direction": "UP", "or_high": 2001.0, "or_low": 1966.1, "relvol": 7.0, "rules_version": 3, "symbol": "OBEROIRLTY", "trade": {"entry": 2001.0, "entry_i": 0, "exit_i": 14, "r": -1.0, "status": "stopped"}}
+{"atr": 9.87, "date": "2026-12-01", "direction": "DOWN", "or_high": 378.05, "or_low": 366.45, "relvol": 6.7, "rules_version": 3, "symbol": "FEDERALBNK", "trade": {"entry": 366.45, "entry_i": 0, "exit_i": 369, "r": 0.3, "status": "closed"}}
