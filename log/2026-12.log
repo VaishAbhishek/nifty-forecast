@@ -28,3 +28,7 @@
 2026-12-01T09:22:04+05:30 momentum filings: nse_rss ok 196, nse_api ok 8, bse_api FAILED; 3 F&O matched, 1 new, 1 alerted
 2026-12-01T09:24:05+05:30 momentum filings: nse_rss ok 197, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
 2026-12-01T09:24:34+05:30 momentum watch: ENTRY APLAPOLLO DOWN: 1583.90 broke the opening range 1585.40. Stop 1607.00, book half at 1542.20 (2R).
+2026-12-01T09:26:02+05:30 momentum filings: nse_rss ok 197, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-01T09:28:04+05:30 momentum filings: nse_rss ok 197, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-01T09:30:04+05:30 momentum filings: nse_rss ok 197, nse_api ok 11, bse_api FAILED; 5 F&O matched, 2 new, 2 alerted
+2026-12-01T09:30:32+05:30 momentum snap 0930: 218 stocks
