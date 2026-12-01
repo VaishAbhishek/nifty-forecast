@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-01",
+ "generated": "14:34",
+ "rules_version": "news-1",
+ "run": "1430",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "TVSMOTOR",
+   "direction": "DOWN",
+   "news_type": "results",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "partial",
+   "headline": "Nov-26 sales 581,063 (+12% YoY; EV +54%, exports +16%) vs Nirmal Bang est 623,000 (-6.7% miss); Nifty Auto -2.2% on profit-taking after +10% Nov and pre-RBI hike caution",
+   "news_time": "2026-12-01 12:58",
+   "reason_skipped": "Miss vs one retail estimate only, growth still double-digit; -4.9% already ~5x usual move and near news_history 90th pct 5.29%; sector-wide beta; bounced 13:45 off 4302 low, so chasing DOWN at 4386.6 (below VWAP 4438.9, range_pos 0.32) lacks edge"
+  },
+  {
+   "symbol": "KEI",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Unusual +1.9% in 40 min to ~3766 at 13:50 on 3.8x volume pace; no cause found",
+   "news_time": "",
+   "reason_skipped": "No cause found; just a recovery to flat (+0.09% day, 3773.3, above VWAP 3725); not a momentum pick"
+  },
+  {
+   "symbol": "RECLTD",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Incorporation of transmission SPV subsidiaries (Rs 5 lakh capital, to be sold to bidders)",
+   "news_time": "2026-12-01 13:40",
+   "reason_skipped": "Routine, immaterial; stock -0.9% in line with market"
+  },
+  {
+   "symbol": "PERSISTENT",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Launches Forward Deployed Engineering programme with Microsoft Foundry; no value disclosed",
+   "news_time": "2026-12-01 13:35",
+   "reason_skipped": "Marketing/partnership release, not material"
+  }
+ ]
+}
