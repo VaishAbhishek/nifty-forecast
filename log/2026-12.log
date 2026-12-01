@@ -24,3 +24,7 @@
 2026-12-01T09:17:16+05:30 morning: NO_TRADE logged (morning), net votes +1, p_range300 0.46
 2026-12-01T09:18:05+05:30 momentum filings: nse_rss ok 195, nse_api ok 7, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
 2026-12-01T09:20:06+05:30 momentum filings: nse_rss ok 195, nse_api ok 7, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-01T09:20:19+05:30 momentum check5: 10 in play, 0 picks
+2026-12-01T09:22:04+05:30 momentum filings: nse_rss ok 196, nse_api ok 8, bse_api FAILED; 3 F&O matched, 1 new, 1 alerted
+2026-12-01T09:24:05+05:30 momentum filings: nse_rss ok 197, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-01T09:24:34+05:30 momentum watch: ENTRY APLAPOLLO DOWN: 1583.90 broke the opening range 1585.40. Stop 1607.00, book half at 1542.20 (2R).
