@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-02",
+ "generated": "2026-12-01T21:03:59+05:30",
+ "events": [
+  {
+   "symbol": "PAYTM",
+   "type": "other",
+   "time": "before open (books ~07:00)",
+   "detail": "Block deal: Resilient Asset Management BV to sell up to ~1.98% (~1.27 cr shares, up to ~Rs 2,222 cr), floor Rs 1,752.50 (3.5% below 1 Dec close Rs 1,816); Goldman placement agent; 60-day lock-in. Stake 7.20% -> ~5.22%. Confirmed filing 19:05.",
+   "source": "https://nsearchives.nseindia.com/corporate/PAYTM_01122026190445_SEDisclosureDecember2026.pdf"
+  },
+  {
+   "symbol": "TECHM",
+   "type": "other",
+   "time": "09:15",
+   "detail": "1:1 bonus shares (record/ex 30 Nov, allotted 1 Dec) become tradable 2 Dec; supply/liquidity effect, no price adjustment.",
+   "source": "https://businessupturn.com/business/tech-mahindra-allocates-rs4-90-32-76-780-as-bonus-equity-shares-in-1-1-ratio/"
+  },
+  {
+   "symbol": null,
+   "type": "results",
+   "time": "n/a",
+   "detail": "No F&O results, board meetings, ex-dates or AGMs found for 2 Dec (off-season). Not found in aggregators; not confirmed absence.",
+   "source": "https://alfafinder.com/market/board-meetings/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "2-4 Dec; decision Fri 4 Dec 10:00",
+   "detail": "RBI MPC starts. Repo 5.50%; businessline poll 9/11 expect +25bp to 5.75%, 2/11 +50bp, none hold. Oct CPI 6.09%.",
+   "source": "https://www.tradingview.com/news/moodys:2c6ba042e0641:0-businessline-poll-rbi-seen-raising-repo-rate-by-25-bps-on-dec-4-as-inflation-breaches-comfort-zone/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "2 Dec 18:45",
+   "detail": "US ADP Nov employment, consensus 80k (prior 86k). Then ISM services 3 Dec 20:30 (54.6 exp), NFP 4 Dec 19:00 (90k exp); FOMC 8-9 Dec (decision 10 Dec 00:30 IST).",
+   "source": "https://univest.in/blogs/us-markets-week-ahead-30-november-4-december-2026-ism-adp-jobs-report-fed-8-9-december-hike-odds-ist-timings-india-impact"
+  },
+  {
+   "symbol": null,
+   "type": "monthly_data",
+   "time": "possibly 2 Dec, unknown",
+   "detail": "Hero MotoCorp Nov sales not found yet. Out 1 Dec: Maruti 2,35,478 (+2.8%, -1.1% vs est), M&M autos 1,05,624 (-9.7% vs est), TMPV 62,158 (-9.3%), TMCV 42,028 (+4.6% beat), TVS 5,81,063 (-6.7%), Bajaj 4,54,935 (+0.4% YoY), RE 1,10,769 (+10%).",
+   "source": "https://businessupturn.com/finance/stock-market/november-2026-auto-sales-miss-estimates-mahindra-tata-motors-tvs-maruti/"
+  },
+  {
+   "symbol": null,
+   "type": "monthly_data",
+   "time": "out 1 Dec",
+   "detail": "Nov GST gross Rs 2.16 lakh cr (+27.2% YoY), net Rs 1.78 lakh cr (+16.8%), refunds +113.6%.",
+   "source": "https://www.kotakneo.com/news/tax/gst-collection-november-2026-indias-gross-gst-collections-jump-27-2-percent-to-2-16-lakh-crore/"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "3 Dec",
+   "detail": "One-day bank union strike (AIBEA/AIBOA/BEFI) against IDBI Bank stake sale; notices from MAHABANK (17:36), UNIONBANK (18:00), BANKBARODA, CANBK. Operational only.",
+   "source": "https://www.oneindia.com/business/bank-strike-on-december-3-will-banks-remain-open-which-services-could-be-affected-8275587.html"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "Sensex Thu 3 Dec; Nifty weekly Tue 8 Dec; monthly Tue 29 Dec",
+   "detail": "Nifty weekly expiry is Tuesday (1 Dec just expired).",
+   "source": "https://myalgomate.com/tools/fno-expiry-calendar"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "3 Dec",
+   "detail": "HSBC India Services PMI final Nov (not 2 Dec).",
+   "source": "https://www.business-standard.com/economy/news/india-gdp-growth-data-manufacturing-pmi-rbi-mpc-forex-reserves-december-126113000232_1.html"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "type": "other",
+   "time": "by 8 Dec",
+   "detail": "APL Apollo open-offer DPS deadline (SEBI moved to 8 Dec); not restated in today's filings.",
+   "source": "https://upstox.com/news/market-news/stocks/tata-steel-shares-in-focus-as-firm-scraps-28-000-crore-apl-apollo-deal-revises-open-offer-terms/article-204270/"
+  }
+ ],
+ "expectations": [
+  {
+   "symbol": "APLAPOLLO",
+   "reports": "reported TODAY evening (deal revision, not results)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Kotak Neo (Narendran: deal to be reworked)",
+     "url": "https://www.kotakneo.com/news/stocks/tata-steel-may-rework-apl-apollo-deal-after-investor-concerns/",
+     "published": "2026-11-26"
+    },
+    {
+     "name": "Business Standard (HDFC Sec cut to Add, TP 1,750)",
+     "url": "https://www.business-standard.com/markets/news/apl-apollo-tubes-shares-gain-5-as-board-to-deliberate-on-tata-steel-deal-126113000555_1.html",
+     "published": "2026-11-30"
+    },
+    {
+     "name": "Business Today broker round-up",
+     "url": "https://www.businesstoday.in/markets/stocks/story/apl-apollo-shares-get-rating-target-cuts-after-tata-steel-deal-buy-hold-or-sell-569273-2026-11-25",
+     "published": "2026-11-25"
+    }
+   ],
+   "watch": "Expected: restructure easing debt/financing; got full cancellation of Rs 28,000 cr asset leg, offer Rs 2,301.40 kept. Watch gap size vs +6.25% already on 30 Nov.",
+   "valuation": "Nuvama: 15x EV/EBITDA fair value ~40% below historical avg; HDFC Sec cut multiple to 25x from 35x.",
+   "analysts": "Post-deal: 4 Sell, 1 Hold, 1 Add, 1 unstated; avg of 7 targets ~Rs 1,608 vs Rs 1,587 close (bear case built on asset leg).",
+   "holdings": "not found",
+   "past_reactions": "not found (news history: median move 4.2%, 90th pct 11%)"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "reports": "reported TODAY evening (deal revision, not results)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Business Today broker targets",
+     "url": "https://www.businesstoday.in/markets/stocks/story/tata-steel-share-price-targets-by-ubs-jpmorgan-jefferies-morgan-stanley-post-apl-apollo-deal-569275-2026-11-25",
+     "published": "2026-11-25"
+    }
+   ],
+   "watch": "Street worried about funding/leverage; asset-sale inflow (~Rs 28,000 cr) now gone, gross outlay up to ~Rs 26,440 cr. Watch net-debt commentary.",
+   "valuation": "TTM P/E 17.8 (Trendlyne); 5-yr avg not found.",
+   "analysts": "Trendlyne 35 analysts, consensus BUY; avg of 9 named targets ~Rs 214 vs Rs 163 close.",
+   "holdings": "not found",
+   "past_reactions": "not found (news history: median move 3.0%, next day continued 33%)"
+  }
+ ],
+ "official": [
+  {
+   "symbol": "TATACONSUM",
+   "kind": "court",
+   "headline": "CIT(Appeals) order (30 Nov) for AY 2022-23 allows Rs 790.10 cr of Rs 792.25 cr adjustments; Rs 262.09 cr demand likely mostly falls away",
+   "published": "2026-12-01 16:37",
+   "url": "https://nsearchives.nseindia.in/corporate/Sukhvinder_01122026163640_Intimation.pdf",
+   "direction_hint": "UP",
+   "size": "Rs 790 cr claims allowed; demand Rs 262 cr incl interest"
+  },
+  {
+   "symbol": "VBL",
+   "kind": "sebi",
+   "headline": "SEBI settlement order for late Reg 30 disclosure (SBC Tanzania/Ghana SPA terminations); settled without admit/deny",
+   "published": "2026-12-01 19:41",
+   "url": "https://nsearchives.nseindia.com/corporate/VBL_01122026194059_Disclosure_SettlementOrder.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs 21.94 lakh"
+  },
+  {
+   "symbol": "LT",
+   "kind": "tender",
+   "headline": "L&T wins 'Mega' GRSE subcontract for two next-gen Navy corvettes (traded intraday)",
+   "published": "2026-12-01 ~12:59",
+   "url": "https://www.businesstoday.in/markets/stocks/story/lt-wins-mega-grse-orders-for-two-navy-corvettes-bernstein-sees-13-upside-570456-2026-12-01",
+   "direction_hint": "NONE",
+   "size": "Rs 10,000-15,000 cr"
+  },
+  {
+   "symbol": "GVT&D",
+   "kind": "rating",
+   "headline": "ESG score 70 from NSE Sustainability Ratings (not a credit rating)",
+   "published": "2026-12-01 15:41",
+   "url": "https://nsearchives.nseindia.com/corporate/GETDIL1_01122026154102_GETDIntimationofchangeinCreditRatingNovember2026.pdf",
+   "direction_hint": "NONE",
+   "size": "n/a"
+  },
+  {
+   "symbol": "POWERINDIA",
+   "kind": "rating",
+   "headline": "ESG score up to 75 from 71 (NSE Sustainability Ratings), not credit",
+   "published": "2026-12-01 15:58",
+   "url": "https://nsearchives.nseindia.in/corporate/HitachiEnergy_01122026155818_Letter.pdf",
+   "direction_hint": "NONE",
+   "size": "n/a"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "APLAPOLLO",
+   "category": "deal",
+   "headline": "Tata Steel terminates Rs 28,000 cr asset sale to APL; promoter stake buy cut to 16.47%; 26% open offer at Rs 2,301.40 unchanged",
+   "published": "2026-12-01 17:58-18:02",
+   "url": "https://nsearchives.nseindia.com/corporate/APLAPOLLO_01122026180230_APL_Apollo__2_.pdf",
+   "substance": "Colors (Rs 16,300 cr) and Tubes (Rs 11,700 cr) transfers terminated; APL takes no debt/pays nothing. Tata buys 9.91%+6.57% at Rs 2,100; offer 26% at Rs 2,301.40 (45% above close); max 42.47%.",
+   "expected_vs_actual": "Expected a softened structure; got the main bear point (related-party asset purchase, leverage) removed entirely. Better than expected for minority.",
+   "context": "Close Rs 1,587 (-1.0%); -24% in 5 sessions then +6.25% 30 Nov; ATR 6.9%; options day move ~2.5%, IV/RV 0.46; heavy sell ratings.",
+   "surprise": "high",
+   "direction_hint": "UP",
+   "watch_at_open": "Gap above ~1,650 holding first 15 min confirms; fade back below 1,587 rejects.",
+   "linked": [
+    "TATASTEEL",
+    "JSWSTEEL",
+    "JINDALSTEL"
+   ]
+  },
+  {
+   "symbol": "TATASTEEL",
+   "category": "deal",
+   "headline": "Tata Steel scraps APL asset sale, trims stake purchase; open offer kept",
+   "published": "2026-12-01 17:35-18:00",
+   "url": "https://nsearchives.nseindia.com/corporate/NIDHIFADNAVIS_01122026175644_OUTCOME_OF_BM_SIGNED.pdf",
+   "substance": "Loses ~Rs 28,000 cr inflow; gross outlay up to ~Rs 26,440 cr (5,825 done +3,861 +16,756 offer) vs ~Rs 4,300 cr net before; ends ~42% not ~52.6%.",
+   "expected_vs_actual": "Market wanted governance fix; it got one but net cash cost rises ~Rs 22,000 cr at full acceptance. Mixed.",
+   "context": "Close Rs 163.02 (-1.65%), near 52w low 156.7; -6.9% 5d; options day move ~2.0%; news-day next-day continuation only 33%.",
+   "surprise": "medium",
+   "direction_hint": "NONE",
+   "watch_at_open": "Relief pop above 167 holding = governance relief wins; break below 160 = leverage worry wins.",
+   "linked": [
+    "APLAPOLLO",
+    "JSWSTEEL",
+    "JINDALSTEL",
+    "SAIL"
+   ]
+  },
+  {
+   "symbol": "PAYTM",
+   "category": "block",
+   "headline": "Resilient Asset Management to sell up to ~1.98% via block, floor Rs 1,752.50",
+   "published": "2026-12-01 19:05",
+   "url": "https://nsearchives.nseindia.com/corporate/PAYTM_01122026190445_SEDisclosureDecember2026.pdf",
+   "substance": "~1.27 cr shares, up to ~Rs 2,222 cr; floor 3.5% below Rs 1,816 close; 60-day lock-in; stake 7.20% -> ~5.22%. Previous 18 Aug block at 2.9% discount.",
+   "expected_vs_actual": "Repeat seller; not expected for tomorrow. Supply known only this evening.",
+   "context": "Up-trend, long build-up, 34.7% above 200-dma, 6% below 52w high; options day move ~2.3%.",
+   "surprise": "medium",
+   "direction_hint": "DOWN",
+   "watch_at_open": "Block print price vs 1,752.50 floor; holding above ~1,790 after block = absorbed.",
+   "linked": []
+  },
+  {
+   "symbol": "TATACONSUM",
+   "category": "court",
+   "headline": "CIT(A) allows Rs 790 cr of tax claims for AY 2022-23",
+   "published": "2026-12-01 16:37",
+   "url": "https://nsearchives.nseindia.in/corporate/Sukhvinder_01122026163640_Intimation.pdf",
+   "substance": "Adjustments Rs 792.25 cr; Rs 790.10 cr allowed; demand Rs 262.09 cr incl interest, revised order awaited.",
+   "expected_vs_actual": "No expectation; small vs ~Rs 1.1 lakh cr market cap.",
+   "context": "Close +1.9% today after -3.7% prior day; short build-up 30 Nov; options day move ~1.6%.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Small positive gap holding above today's close; otherwise ignore.",
+   "linked": []
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "category": "management",
+   "headline": "S. Damodharan (CEO API business, Head R&D Gx) resigned, left 30 Nov",
+   "published": "2026-12-01 15:46",
+   "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_01122026154550_SEIntimationforresignationofSMP.pdf",
+   "substance": "Not KMP; letter dated 2 Aug 2026, delayed disclosure.",
+   "expected_vs_actual": "Immaterial.",
+   "context": "Closed -2.9% today after breakout +3.7% on 30 Nov.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No news effect expected.",
+   "linked": []
+  },
+  {
+   "symbol": "VBL",
+   "category": "regulatory",
+   "headline": "SEBI settlement Rs 21.94 lakh",
+   "published": "2026-12-01 19:41",
+   "url": "https://nsearchives.nseindia.com/corporate/VBL_01122026194059_Disclosure_SettlementOrder.pdf",
+   "substance": "Rs 0.22 cr; closes disclosure case.",
+   "expected_vs_actual": "Immaterial; removes overhang.",
+   "context": "At 60-day resistance ~444 after +3.6% on 30 Nov.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No news effect expected.",
+   "linked": []
+  }
+ ],
+ "regime": "1 Dec: Nifty 25,893 (-0.98%) profit-taking after Nov rally; large caps lagged, smallcaps +0.8%, breadth positive; Defence +2.1%, durables up; Auto -2% (sales misses), Realty, Cement, PSU banks weak; FIIs net buyers 14 sessions to 30 Nov; RBI hike fear.",
+ "global": "US ISM 55.4 vs 55.0, JOLTS 7.74m beat; US 10y ~5.03%, DXY 104.7 up; S&P ~+0.4% early; Brent ~$91.7 (+1.4%, Hormuz tension).",
+ "notes": "Check first: (1) APLAPOLLO open vs 1,587 close and TATASTEEL vs 163 (direction split: APL relief, Tata leverage); (2) PAYTM block price/size vs 1,752.50 floor; (3) Nifty after -1% day with US yields >5% and RBI hike (25bp consensus, 50bp risk) on 4 Dec; (4) autos after misses, Hero Nov sales; (5) TECHM bonus-share supply. Dossier 2040 closes/chg1 are 30 Nov values (e.g. TATASTEEL 165.75, APL 1,603.8); 1 Dec closes from Upstox. 1 Dec FII/DII and GIFT Nifty not found. Most filing substance read via media where NSE PDFs failed."
+}
