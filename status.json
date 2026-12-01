@@ -9,7 +9,7 @@
   ],
   "code": "619c492dfc",
   "ok": true,
-  "ts": "2026-11-30T09:47:02+05:30"
+  "ts": "2026-12-01T09:47:02+05:30"
  },
  "momentum_check5": {
   "checks": [
@@ -114,15 +114,15 @@
   "ts": "2026-11-30T16:05:36+05:30"
  },
  "momentum_filings": {
-  "alerted": 0,
+  "alerted": 1,
   "checks": [
    {
-    "detail": "250 items",
+    "detail": "251 items",
     "name": "nse_rss",
     "ok": true
    },
    {
-    "detail": "14 items",
+    "detail": "15 items",
     "name": "nse_api",
     "ok": true
    },
@@ -133,10 +133,10 @@
    }
   ],
   "code": "619c492dfc",
-  "matched": 5,
-  "new": 0,
+  "matched": 6,
+  "new": 1,
   "ok": true,
-  "ts": "2026-12-01T09:44:01+05:30"
+  "ts": "2026-12-01T09:50:07+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
@@ -234,7 +234,7 @@
   ],
   "code": "619c492dfc",
   "ok": true,
-  "ts": "2026-12-01T09:45:02+05:30"
+  "ts": "2026-12-01T09:50:06+05:30"
  },
  "morning": {
   "checks": [
@@ -356,7 +356,7 @@
     "ok": true
    },
    {
-    "detail": "{'p_range': 0.357, 'n': 230}",
+    "detail": "{'p_range': 0.407, 'n': 231}",
     "name": "first30_model",
     "ok": true
    },
@@ -369,7 +369,7 @@
   "code": "619c492dfc",
   "ok": true,
   "status": "STILL NO TRADE",
-  "ts": "2026-11-30T09:46:38+05:30"
+  "ts": "2026-12-01T09:46:24+05:30"
  },
  "score": {
   "checks": [

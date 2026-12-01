@@ -41,3 +41,8 @@
 2026-12-01T09:42:03+05:30 momentum filings: nse_rss ok 248, nse_api ok 14, bse_api FAILED; 5 F&O matched, 0 new, 0 alerted
 2026-12-01T09:44:01+05:30 momentum filings: nse_rss ok 250, nse_api ok 14, bse_api FAILED; 5 F&O matched, 0 new, 0 alerted
 2026-12-01T09:45:03+05:30 momentum snap 0945: 218 stocks
+2026-12-01T09:46:02+05:30 momentum filings: nse_rss ok 250, nse_api ok 14, bse_api FAILED; 5 F&O matched, 0 new, 0 alerted
+2026-12-01T09:46:24+05:30 recheck: STILL NO TRADE (the morning call was to stand aside; this update is information only)
+2026-12-01T09:47:02+05:30 momentum check30: 10 in play, 0 picks
+2026-12-01T09:48:05+05:30 momentum filings: nse_rss ok 250, nse_api ok 14, bse_api FAILED; 5 F&O matched, 0 new, 0 alerted
+2026-12-01T09:50:07+05:30 momentum filings: nse_rss ok 251, nse_api ok 15, bse_api FAILED; 6 F&O matched, 1 new, 1 alerted
