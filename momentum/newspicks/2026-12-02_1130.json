@@ -1,0 +1,7 @@
+{"date": "2026-12-02", "generated": "11:31", "rules_version": "news-1", "run": "1130",
+ "market": {"tone": "Risk-off: Nifty -1.08% at 25,614 at 11:30; IT -2.55%, FMCG -1.56%; crude, US yields, pre-RBI (4 Dec) hike caution; VIX 16.1"},
+ "picks": [],
+ "seen": [
+  {"symbol": "DABUR", "direction": "NONE", "news_type": "deal", "surprise": "none", "priced_in": "yes", "agreement": "against", "headline": "Acquisition disclosure; appears to be follow-up on Sesa Care amalgamation (Sesa Care Bangladesh, ~Rs 21.5 cr revenue, no consideration), effective 1 Dec", "news_time": "2026-12-02 10:48", "reason_skipped": "Immaterial, already disclosed 1 Dec; -2.1% at day low tracks FMCG index -1.6%, not the filing"},
+  {"symbol": "TCS", "direction": "DOWN", "news_type": "other", "surprise": "none", "priced_in": "yes", "agreement": "with", "headline": "TCS -4.1% at day low, below VWAP; no stock-specific cause found (IT index -2.55%)", "news_time": "", "reason_skipped": "No cause found; sector move, not a news pick"}
+ ]}
