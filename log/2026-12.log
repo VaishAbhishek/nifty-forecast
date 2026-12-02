@@ -331,3 +331,9 @@
 2026-12-02T09:47:08+05:30 recheck: STILL NO TRADE (the morning call was to stand aside; this update is information only)
 2026-12-02T09:48:05+05:30 momentum filings: nse_rss ok 259, nse_api ok 5, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
 2026-12-02T09:50:06+05:30 momentum filings: nse_rss ok 259, nse_api ok 5, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-02T09:52:05+05:30 momentum filings: nse_rss ok 259, nse_api ok 5, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-02T09:54:05+05:30 momentum filings: nse_rss ok 260, nse_api ok 6, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-02T09:56:05+05:30 momentum filings: nse_rss ok 260, nse_api ok 6, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-02T09:58:03+05:30 momentum filings: nse_rss ok 260, nse_api ok 6, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-02T10:00:06+05:30 momentum filings: nse_rss ok 260, nse_api ok 6, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-02T10:02:03+05:30 momentum filings: nse_rss ok 260, nse_api ok 6, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
