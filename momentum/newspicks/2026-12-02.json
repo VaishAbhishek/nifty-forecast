@@ -1,0 +1,251 @@
+{
+ "date": "2026-12-02",
+ "generated": "09:47",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Risk-off: Nifty -0.9% at 25,657 on Brent ~$95 (Hormuz), US 10y >5%, RBI hike fear; IT/FMCG/OMCs hit, metals/ports firm"
+ },
+ "picks": [
+  {
+   "symbol": "HINDPETRO",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "medium",
+   "expected_move": "medium",
+   "priced_in": "partly",
+   "agreement": "with",
+   "horizon": "days",
+   "conviction": "low",
+   "headline": "Brent settles $94.79 (+4.8%) after Hormuz tanker mine strikes; much of jump after Indian close",
+   "source": "https://www.nationthailand.com/news/world/40074157",
+   "news_time": "2026-12-01 19:00",
+   "edge": "The market is mispricing this because HPCL fell only 0.5% on 1 Dec while ~$2.5 of the $4.35 Brent jump came after the close, squeezing marketing margins at fixed pump prices.",
+   "context": "Broke 10d support 380; below VWAP at day low; 20d +10% run-up; options priced 1.9% day move, already -3.5%; OI flat.",
+   "ref_price": 370.6,
+   "stop": 378.0,
+   "target": 355.8
+  }
+ ],
+ "seen": [
+  {
+   "symbol": "APLAPOLLO",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "high",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Tata Steel scraps Rs 28,000 cr asset sale to APL; open offer kept; brokers upgrade",
+   "news_time": "2026-12-01 18:02",
+   "reason_skipped": "In F&O ban; +5.5% gap filled, only partial recovery"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "medium",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Tata Steel scraps APL asset sale, trims stake buy; open offer kept",
+   "news_time": "2026-12-01 17:58",
+   "reason_skipped": "Mixed news; brokers split; weak near 52w low"
+  },
+  {
+   "symbol": "PAYTM",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Founder entity to sell ~1.98% via block, floor Rs 1,752.50",
+   "news_time": "2026-12-01 19:05",
+   "reason_skipped": "Block not yet printed; bounced back to floor from low"
+  },
+  {
+   "symbol": "BPCL",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Brent +4.8% on Hormuz; BPCL-Aramco 20% refinery stake talks (Reuters)",
+   "news_time": "2026-12-01 19:00",
+   "reason_skipped": "Fell 2.9% on 1 Dec; Aramco talk offsets; same trade as HPCL"
+  },
+  {
+   "symbol": "IOC",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Brent +4.8% on Hormuz tanker strikes",
+   "news_time": "2026-12-01 19:00",
+   "reason_skipped": "Weaker reaction than HPCL; same trade"
+  },
+  {
+   "symbol": "INDIGO",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Brent +4.8% raises jet fuel cost",
+   "news_time": "2026-12-01 19:00",
+   "reason_skipped": "Sector read-across only; correlated with HPCL pick"
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Crude spike lifts input costs",
+   "news_time": "2026-12-01 19:00",
+   "reason_skipped": "Mid-range at VWAP; weak read-across"
+  },
+  {
+   "symbol": "ONGC",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Brent +4.8% helps upstream realisations",
+   "news_time": "2026-12-01 19:00",
+   "reason_skipped": "Market rejecting: below VWAP near low"
+  },
+  {
+   "symbol": "OIL",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Brent +4.8% helps upstream realisations",
+   "news_time": "2026-12-01 19:00",
+   "reason_skipped": "Market rejecting: below VWAP near low"
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "against",
+   "headline": "Record Nov cargo 50 MMT, +22% YoY",
+   "news_time": "2026-12-02 08:37",
+   "reason_skipped": "Monthly update, no consensus; low surprise"
+  },
+  {
+   "symbol": "IDEA",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "medium",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Nomura upgrades to Buy, TP 16.70 on tariff-hike assumption",
+   "news_time": "2026-12-02 08:07",
+   "reason_skipped": "Gap faded below VWAP; thesis rests on unannounced tariff hike"
+  },
+  {
+   "symbol": "ABCAPITAL",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Nomura initiates Buy, TP 520",
+   "news_time": "2026-12-02 08:07",
+   "reason_skipped": "No reaction; initiation only"
+  },
+  {
+   "symbol": "ALKEM",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "medium",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "USFDA warning letter to Daman plant made public",
+   "news_time": "2026-12-01 20:46",
+   "reason_skipped": "Single secondary source; no price reaction"
+  },
+  {
+   "symbol": "TATACONSUM",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "CIT(A) allows Rs 790 cr tax claims AY 2022-23",
+   "news_time": "2026-12-01 16:37",
+   "reason_skipped": "Immaterial vs market cap; flat"
+  },
+  {
+   "symbol": "NYKAA",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "against",
+   "headline": "CRISIL upgrades bank facilities to A+",
+   "news_time": "2026-12-01 23:39",
+   "reason_skipped": "Small facility rating; immaterial"
+  },
+  {
+   "symbol": "TECHM",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "1:1 bonus shares tradable from today",
+   "news_time": "2026-12-01 18:00",
+   "reason_skipped": "Known event; IT sector selling dominates"
+  },
+  {
+   "symbol": "HEROMOTOCO",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Nov dispatches -7.8% YoY",
+   "news_time": "2026-12-01 10:00",
+   "reason_skipped": "Stale: traded on 1 Dec"
+  },
+  {
+   "symbol": "BSE",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "SEBI said to consider panel on exchange self-listing (CNBC report)",
+   "news_time": "2026-12-02 08:00",
+   "reason_skipped": "Media report only, unclear timing"
+  },
+  {
+   "symbol": "VBL",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "SEBI settlement Rs 21.94 lakh",
+   "news_time": "2026-12-01 19:41",
+   "reason_skipped": "Immaterial"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "direction": "NONE",
+   "news_type": "management",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Non-KMP API head resigned",
+   "news_time": "2026-12-01 15:46",
+   "reason_skipped": "Immaterial"
+  }
+ ]
+}
