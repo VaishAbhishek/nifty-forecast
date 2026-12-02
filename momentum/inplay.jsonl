@@ -89,3 +89,8 @@
 {"atr": 63.73, "date": "2026-12-01", "direction": "DOWN", "or_high": 1889.7, "or_low": 1859.9, "relvol": 8.6, "rules_version": 3, "symbol": "PRESTIGE", "trade": {"entry": 1859.9, "entry_i": 0, "exit_i": 369, "r": 1.55, "status": "closed"}}
 {"atr": 59.02, "date": "2026-12-01", "direction": "UP", "or_high": 2001.0, "or_low": 1966.1, "relvol": 7.0, "rules_version": 3, "symbol": "OBEROIRLTY", "trade": {"entry": 2001.0, "entry_i": 0, "exit_i": 14, "r": -1.0, "status": "stopped"}}
 {"atr": 9.87, "date": "2026-12-01", "direction": "DOWN", "or_high": 378.05, "or_low": 366.45, "relvol": 6.7, "rules_version": 3, "symbol": "FEDERALBNK", "trade": {"entry": 366.45, "entry_i": 0, "exit_i": 369, "r": 0.3, "status": "closed"}}
+{"atr": 112.68, "date": "2026-12-02", "direction": "DOWN", "or_high": 1675.0, "or_low": 1603.9, "relvol": 127.9, "rules_version": 3, "symbol": "APLAPOLLO", "trade": null}
+{"atr": 7.94, "date": "2026-12-02", "direction": "DOWN", "or_high": 375.45, "or_low": 372.7, "relvol": 4.7, "rules_version": 3, "symbol": "BIOCON", "trade": null}
+{"atr": 74.9, "date": "2026-12-02", "direction": "DOWN", "or_high": 1787.0, "or_low": 1754.4, "relvol": 4.6, "rules_version": 3, "symbol": "PAYTM", "trade": null}
+{"atr": 57.89, "date": "2026-12-02", "direction": "UP", "or_high": 1985.2, "or_low": 1956.0, "relvol": 3.3, "rules_version": 3, "symbol": "OBEROIRLTY", "trade": null}
+{"atr": 1214.08, "date": "2026-12-02", "direction": "UP", "or_high": 54265.0, "or_low": 53550.0, "relvol": 3.1, "rules_version": 3, "symbol": "BOSCHLTD", "trade": null}
