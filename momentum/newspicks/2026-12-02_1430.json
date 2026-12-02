@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-02",
+ "generated": "14:29",
+ "rules_version": "news-1",
+ "run": "1430",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "BPCL",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "no",
+   "headline": "NSE seeks clarification on report BPCL explores sale of up to 40% of Andhra (Ramayapatnam) refinery, talks with Aramco for 20%",
+   "news_time": "2026-12-02 08:00",
+   "reason_skipped": "Unconfirmed media report (company response awaited); stake sale would be capital-positive yet stock -3.9% at day low tracks HPCL -3.5% on Brent ~$95.6 Hormuz tanker attacks, not this news"
+  },
+  {
+   "symbol": "GLENMARK",
+   "direction": "NONE",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "no",
+   "headline": "Crisil upgrades long-term bank facilities to AA+/Stable from AA/Positive",
+   "news_time": "2026-12-02 13:31",
+   "reason_skipped": "Expected (Positive outlook since Sep 2025, India Ratings already AA+); stock -0.7%, below VWAP, no reaction"
+  },
+  {
+   "symbol": "ADANIENT",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no",
+   "headline": "Filing of draft prospectus for public NCD issue",
+   "news_time": "2026-12-02 13:28",
+   "reason_skipped": "Routine debt raise (prior issue Rs 1,000 cr); stock flat"
+  },
+  {
+   "symbol": "TRENT",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no",
+   "headline": "Unusual move +3.5% to 52-week high on ~3x volume pace; no cause found",
+   "news_time": "",
+   "reason_skipped": "No cause found after search (only 'stock-specific strength', 4th up day); unexplained moves are never momentum picks; not fading a trend at 52w high"
+  },
+  {
+   "symbol": "DELHIVERY",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no",
+   "headline": "Unusual move -1.8% on 3.6x volume pace; no cause found",
+   "news_time": "",
+   "reason_skipped": "Still no cause found; tracks broad sell-off (Nifty -1.1% on crude, RBI hike fears)"
+  }
+ ]
+}
