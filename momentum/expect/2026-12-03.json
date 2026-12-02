@@ -1,0 +1,409 @@
+{
+ "date": "2026-12-03",
+ "generated": "2026-12-02T21:10:00+05:30",
+ "events": [
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "all day",
+   "detail": "Bank union strike (AIBEA/AIBOA/BEFI/UFIOE) vs IDBI Bank sale to Fairfax; still ON as of 2 Dec 18:05 IST. Notices: BANKBARODA, BANKINDIA, MAHABANK, UNIONBANK, CANBK, PNB, INDIANB, RBLBANK, KARURVYSYA. Branch services only; exchanges/clearing unaffected.",
+   "source": "https://upstox.com/news/business-news/latest-updates/idbi-bank-sale-govt-assures-employees-of-job-pension-protection-ahead-of-nationwide-strike/article-204352/"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "market hours",
+   "detail": "BSE Sensex weekly expiry Thu 3 Dec. Nifty weekly Tue 8 Dec (PCR 0.85, call wall 26,000, put base 24,950); monthly stock F&O Tue 29 Dec.",
+   "source": "https://www.quantsapp.com/expiry-calendar"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "~10:30 IST (unconfirmed)",
+   "detail": "HSBC India Services PMI final Nov; flash 55.3 (Oct 55.8), flash composite 56.3. Mfg PMI final 55.7 (exp 55.3) out 1 Dec.",
+   "source": "https://www.business-standard.com/economy/news/india-gdp-growth-data-manufacturing-pmi-rbi-mpc-forex-reserves-december-126113000232_1.html"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "Fri 4 Dec 10:00 IST",
+   "detail": "RBI MPC decision (meeting 2-4 Dec). Repo 5.50%; poll 9/11 expect +25bp, 2/11 +50bp; Reuters says 50bp partly/fully priced by markets. Hawkish backdrop for banks/NBFCs/realty.",
+   "source": "https://www.angelone.in/news/economy/rbi-monetary-policy-committee-meeting-starts-today-dec-2-2026-repo-rate-announcement-due-december-4-2026"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "19:00 IST",
+   "detail": "US initial jobless claims, forecast 188k (prior 189k).",
+   "source": "https://in.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5730980"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "20:30 IST",
+   "detail": "US ISM Services Nov, forecast 54.5 (prior 54.5). NFP Fri 4 Dec 19:00 IST (92k exp). FOMC 8-9 Dec, ~90% odds of +25bp hike.",
+   "source": "https://in.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5730980"
+  },
+  {
+   "symbol": null,
+   "type": "results",
+   "time": "n/a",
+   "detail": "No F&O results, board meetings, ex-dates or AGMs found for 3 Dec (alfafinder, ICICIDirect calendar; NSE calendar not loaded). Not found, not confirmed absence.",
+   "source": "https://alfafinder.com/market/board-meetings/"
+  },
+  {
+   "symbol": "IDFCFIRSTB",
+   "type": "board_meeting",
+   "time": "Fri 4 Dec",
+   "detail": "Board to consider fund raising; media report Rs 7,000-8,000 cr with Warburg/ADIA possible (reported).",
+   "source": "https://www.angelone.in/news/stocks/idfc-first-bank-share-price-in-focus-board-meeting-scheduled-to-consider-fund-raising-on-december-4-2026"
+  },
+  {
+   "symbol": "FORTIS",
+   "type": "board_meeting",
+   "time": "Mon 7 Dec",
+   "detail": "Board to consider fund raising (QIP/preferential/rights/NCDs), amount not stated; filed 2 Dec 16:56.",
+   "source": "https://www.tradingview.com/news/cnbctv:ea0e41121094b:0/"
+  },
+  {
+   "symbol": "POLYCAB",
+   "type": "index_change",
+   "time": "30 Dec",
+   "detail": "Reported NSE exclusion from F&O from 30 Dec (no new months). Reason unverified; check NSE circular.",
+   "source": "https://businessupturn.com/finance/stock-market/polycab-india-f-o-contracts-to-be-excluded-by-nse-from-december-30-2026/"
+  },
+  {
+   "symbol": "KAYNES",
+   "type": "other",
+   "time": "before open",
+   "detail": "Reported at 100.69% of MWPL on 2 Dec, so likely in F&O ban 3 Dec (unverified); APLAPOLLO and MANAPPURAM were in ban 1 Dec.",
+   "source": "https://scanx.trade/stock-market-news/equity-markets/f-o-ban-list-02-december-2026-stocks-ban-mwpl-watchlist-kaynes/57722439"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "type": "other",
+   "time": "by 8 Dec",
+   "detail": "APL Apollo open-offer detailed public statement deadline 8 Dec (from earlier prep).",
+   "source": "https://upstox.com/news/market-news/stocks/tata-steel-shares-in-focus-as-firm-scraps-28-000-crore-apl-apollo-deal-revises-open-offer-terms/article-204270/"
+  }
+ ],
+ "expectations": [
+  {
+   "symbol": "APLAPOLLO",
+   "reports": "news (deal revision 1 Dec), not results",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Business Today broker round-up",
+     "url": "https://www.businesstoday.in/markets/stocks/story/apl-apollo-share-price-targets-raised-after-revised-tata-steel-deal-citi-suspends-its-rating-570630-2026-12-02",
+     "published": "2026-12-02 08:47"
+    }
+   ],
+   "watch": "Open-offer timetable (DPS by 8 Dec), SEBI clearance, acceptance ratio; offer Rs 2,301.40 vs price ~Rs 1,590s.",
+   "valuation": "not found (HDFC Sec had cut multiple to 25x from 35x, 30 Nov)",
+   "analysts": "Upgrades 2 Dec: Nuvama Buy 2,015, Centrum Buy 1,875, Axis Add 1,760, Equirus Add 1,791, MOFSL 1,900, Elara Acc 1,803, Dolat Acc 1,903; Citi suspended. Avg ~1,850 vs ~1,590.",
+   "holdings": "not found",
+   "past_reactions": "not found (news history median move 4.2%, 90th pct 11%)"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "reports": "news (deal revision), not results",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Business Standard broker targets",
+     "url": "https://www.business-standard.com/markets/news/tata-steel-apl-apollo-reworked-deal-brokerages-minority-shareholders-126120200492_1.html",
+     "published": "2026-12-02 13:37"
+    }
+   ],
+   "watch": "Open-offer funding (up to ~Rs 16,756 cr) and net debt; Nomura calls revision marginally net negative.",
+   "valuation": "not found (TTM P/E 17.8 per earlier prep)",
+   "analysts": "Axis Buy 180 (from 190), Emkay Buy 190 (from 210), Nomura Buy 210, Nuvama Buy 219; avg ~200 vs ~163.",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "PAYTM",
+   "reports": "news (block deal executed 2 Dec)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Upstox block deals",
+     "url": "https://upstox.com/news/market-news/stocks/block-deals-on-dec-2-paytm-share-worth-2-233-crore-changes-hands-meesho-blackbuck-see-trade-over-1-800-crore/article-204354/",
+     "published": "2026-12-02 18:28"
+    }
+   ],
+   "watch": "Overhang cleared: 1.27 cr sh at Rs 1,761.60 (Rs 2,233 cr); 60-day lock-up. SBI Sec support 1,650-1,660.",
+   "valuation": "not found",
+   "analysts": "not found",
+   "holdings": "Resilient 7.20% -> ~5.22%",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "BPCL",
+   "reports": "news (Aramco JV talks confirmed 2 Dec)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Upstox",
+     "url": "https://upstox.com/news/market-news/stocks/bpcl-shares-in-focus-on-confirming-preliminary-talks-with-saudi-aramco-for-andhra-refinery-jv-moody-s-flags-credit-risks/article-204357/",
+     "published": "2026-12-02 19:40"
+    }
+   ],
+   "watch": "Up to 40% sale of Rs 1.26 lakh cr Andhra refinery (Aramco ~20%); Moody's flags leverage; crude $95 and RBI FX-buying rollback hurt OMCs.",
+   "valuation": "not found",
+   "analysts": "not found",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  }
+ ],
+ "official": [
+  {
+   "symbol": "GLENMARK",
+   "kind": "rating",
+   "headline": "CRISIL upgrades long-term bank facilities to AA+/Stable from AA/Positive; A1+ reaffirmed",
+   "published": "2026-12-02 13:31",
+   "url": "https://nsearchives.nseindia.in/corporate/GLENMARK_02122026133019_NSE_BSE_Credit_Rating_Signed.pdf",
+   "direction_hint": "UP",
+   "size": "Rated facilities Rs 4,200 cr (from 1,850); net cash Rs 580 cr Mar-26 vs net debt 798 cr Mar-25. Traded intraday."
+  },
+  {
+   "symbol": "NYKAA",
+   "kind": "rating",
+   "headline": "CRISIL upgrades long-term bank facilities to A+/Stable from A/Stable",
+   "published": "2026-12-01 23:39",
+   "url": "https://nsearchives.nseindia.in/corporate/NYKAA_01122026233856_FSNECreditRating01122026.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs 178 cr facilities; already traded 2 Dec"
+  },
+  {
+   "symbol": "INDIGO",
+   "kind": "sebi",
+   "headline": "DGCA orders after Jul-2026 maintenance special audit: staff penalties, warnings, some authorisations suspended; nothing against KMP/directors",
+   "published": "2026-12-02 18:17",
+   "url": "https://nsearchives.nseindia.com/corporate/Indigo1_02122026181502_Disclosure_DGCAorders.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs 3.75 lakh penalties; company says no significant impact"
+  },
+  {
+   "symbol": "ICICIGI",
+   "kind": "court",
+   "headline": "Uttarakhand GST demand FY2022-23 on excess ITC; company to appeal",
+   "published": "2026-12-02 15:17",
+   "url": "https://nsearchives.nseindia.in/corporate/ICICIGI_02122026151254_SE_Intimation_Uttarakhand_FY_2022-23.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs 2.49 cr + interest, penalty Rs 24.87 lakh"
+  },
+  {
+   "symbol": "ITC",
+   "kind": "cci",
+   "headline": "CCI clears ITC Infotech acquisition of 22.106% of Happiest Minds and merger plan",
+   "published": "2026-12-02 19:42",
+   "url": "https://www.business-standard.com/companies/news/cci-clears-itc-infotech-s-acquisition-of-happiest-minds-merger-plan-126120201149_1.html",
+   "direction_hint": "NONE",
+   "size": "22.106% stake; value not disclosed; expected approval"
+  },
+  {
+   "symbol": "LT",
+   "kind": "tender",
+   "headline": "'Major' EPC order (Rs 5,000-10,000 cr) for Bengaluru airport T2 Phase-II",
+   "published": "2026-12-02 15:39",
+   "url": "https://business-standard.com/companies/news/l-t-bags-5k-cr-10k-cr-order-for-bengaluru-airport-s-terminal-2-expansion-126120200592_1.html",
+   "direction_hint": "UP",
+   "size": "Rs 5,000-10,000 cr (~1-2% of order book); after close"
+  },
+  {
+   "symbol": "PAYTM",
+   "kind": "insider",
+   "headline": "Resilient (VSS vehicle) sells ~1.98% via pre-open block at Rs 1,761.60",
+   "published": "2026-12-02 ~09:00",
+   "url": "https://upstox.com/news/market-news/stocks/block-deals-on-dec-2-paytm-share-worth-2-233-crore-changes-hands-meesho-blackbuck-see-trade-over-1-800-crore/article-204354/",
+   "direction_hint": "NONE",
+   "size": "1.27 cr sh, Rs 2,233 cr; buyers undisclosed; traded"
+  },
+  {
+   "symbol": "OIL",
+   "kind": "sebi",
+   "headline": "Board comments on exchange fine (board composition, typical recurring)",
+   "published": "2026-12-02 17:04",
+   "url": "https://nsearchives.nseindia.in/corporate/OIL_02122026170443_BoardComments0212026_signed.pdf",
+   "direction_hint": "NONE",
+   "size": "not found; past fines Rs 5-10 lakh"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "BSE",
+   "category": "regulatory",
+   "headline": "SEBI approves monthly F&O on MSCI BSE India Index",
+   "published": "2026-12-02 17:29",
+   "url": "https://nsearchives.nseindia.in/corporate/BSE1_02122026172921_NSEIntimation.pdf",
+   "substance": "Cash-settled monthly futures and options on 165-stock MSCI BSE India index (~85% mcap), last-Thursday expiry; launch date to be notified. Stock closed ~Rs 3,970, -2.7% on 2 Dec.",
+   "expected_vs_actual": "Product had been flagged; approval adds a new derivative line, no volume guidance. Modest positive.",
+   "context": "Uptrend, +8.6% 5d into 1 Dec, 2.2% priced day move, long unwinding 5d; res ~4,165, sup ~3,694.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Hold above 2 Dec low and reclaim ~4,000 confirms; below 3,900 rejects.",
+   "linked": [
+    "ANGELONE",
+    "CDSL",
+    "MCX",
+    "CAMS"
+   ]
+  },
+  {
+   "symbol": "FORTIS",
+   "category": "board_meeting",
+   "headline": "Board 7 Dec to consider fund raising; Delhi HC plea on EWS free-treatment order",
+   "published": "2026-12-02 16:56 / 17:59",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/PRIOR_INTIMATION_2587_WebXMLFile_20261202_165637016.xml",
+   "substance": "Equity/bonds/NCDs via QIP, preferential or rights; amount not stated. Separately sought HC protection against 5 Nov DGHS EWS communication (Shalimar Bagh); impact not quantified.",
+   "expected_vs_actual": "Not expected; dilution risk unknown size.",
+   "context": "No dossier entry.",
+   "surprise": "medium",
+   "direction_hint": "DOWN",
+   "watch_at_open": "Gap down held below prior close confirms dilution worry; full recovery in 30 min rejects.",
+   "linked": [
+    "APOLLOHOSP",
+    "MAXHEALTH"
+   ]
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "category": "management",
+   "headline": "Change in senior management personnel / Directors-KMP",
+   "published": "2026-12-02 18:37 / 19:09",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/CIM_1118_WebXMLFile_20261202_190909351.xml",
+   "substance": "Content not found (filings would not open; no media report). CEO Vaswani exits 31 Dec, Anup Saha takes over 1 Jan 2027 (known).",
+   "expected_vs_actual": "Succession known; nature of tonight's change unknown.",
+   "context": "Uptrend, +5% into news, long build-up, 1.3% priced day move; res 525, sup 492.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Read filing first; only act if a senior exit beyond succession plan.",
+   "linked": [
+    "HDFCBANK",
+    "ICICIBANK",
+    "AXISBANK"
+   ]
+  },
+  {
+   "symbol": "ETERNAL",
+   "category": "other",
+   "headline": "Opens internal AI platform 'Ether' to enterprises (likely the 20:34 filing)",
+   "published": "2026-12-02 20:34",
+   "url": "https://nsearchives.nseindia.in/corporate/ZOMATO_02122026203429_DisclosureStockeexchangesigned.pdf",
+   "substance": "3,363 internal users, 5,000+ apps/agents; for firms with 1,000+ staff; no pricing or revenue guidance. Link to filing unconfirmed.",
+   "expected_vs_actual": "Not expected but no financials; sentiment only.",
+   "context": "Closed ~Rs 373.6 flat; no dossier entry.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore unless opens >2% up on volume.",
+   "linked": [
+    "SWIGGY",
+    "NAUKRI"
+   ]
+  },
+  {
+   "symbol": "TATASTEEL",
+   "category": "management",
+   "headline": "VP Financial Control Sandeep Bhattacharya resigns (SMP, personal reasons)",
+   "published": "2026-12-02 20:28",
+   "url": "https://nsearchives.nseindia.in/corporate/NIDHIFADNAVIS_02122026202628_BSENSE.pdf",
+   "substance": "Senior management, not KMP/CFO; effective 2 Dec close.",
+   "expected_vs_actual": "Noise; main driver remains APL open-offer funding.",
+   "context": "Downtrend, -10.6% into news, short build-up, 1.75% priced day move; sup ~156.7.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Trades with metals/APL deal flow, not this filing.",
+   "linked": [
+    "APLAPOLLO"
+   ]
+  },
+  {
+   "symbol": "PAYTM",
+   "category": "fundraise",
+   "headline": "ESOP allotment and update on Resilient block trade (economic value to Antfin)",
+   "published": "2026-12-02 18:32 / 18:36",
+   "url": "https://nsearchives.nseindia.com/corporate/PAYTM_02122026183207_SEDisclosureNRCESOPAllotmentandUpdateonBlockMarketTradesd.pdf",
+   "substance": "Block 1.27 cr sh at Rs 1,761.60 (Rs 2,233 cr); stake 7.20%->5.22%; 60-day lock-up. ESOP count not found. Stock low 1,726 (-5%) on 2 Dec.",
+   "expected_vs_actual": "Block announced 1 Dec; executed at 3% discount as expected. Overhang now cleared.",
+   "context": "Uptrend, short build-up 5d, 2.5% priced move; sup ~1,664, res ~1,922.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Holding above 1,726 low = absorbed; break of 1,700 = supply still weighing.",
+   "linked": [
+    "ETERNAL",
+    "POLICYBZR"
+   ]
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "category": "operations",
+   "headline": "Final approval for USD 5 bn Euro MTN programme",
+   "published": "2026-12-02 16:44",
+   "url": "https://nsearchives.nseindia.in/corporate/BAJFINANCE_02122026164338_BSENSE_Intimation_MTN_-_Final_Approval_for_program_establishment.pdf",
+   "substance": "Programme set-up only, no issuance; committee approval reported ~29 Nov.",
+   "expected_vs_actual": "Expected.",
+   "context": "Uptrend, short build-up, 1.7% priced move.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Trades with RBI hike risk, not this.",
+   "linked": []
+  },
+  {
+   "symbol": "NYKAA",
+   "category": "deal",
+   "headline": "Completes 82% acquisition of Simply Nam",
+   "published": "2026-12-02 14:29 / 18:55",
+   "url": "https://nsearchives.nseindia.com/corporate/NYKAA_02122026142900_IntimationToSESimplyNam.pdf",
+   "substance": "Up to Rs 33 cr cash; target FY26 turnover Rs 17 cr; announced 4 Nov.",
+   "expected_vs_actual": "Expected, immaterial.",
+   "context": "Uptrend, long unwinding.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No action.",
+   "linked": []
+  },
+  {
+   "symbol": "JSWENERGY",
+   "category": "rating",
+   "headline": "Reaffirmation and assignment of credit rating",
+   "published": "2026-12-02 19:36",
+   "url": "https://nsearchives.nseindia.in/corporate/KRUTIKAJSWEL_02122026193600_Letter_to_BSENSE_02122026.pdf",
+   "substance": "Details not found; no upgrade/downgrade reported.",
+   "expected_vs_actual": "Routine.",
+   "context": "+5.7% on 1 Dec, short covering; res ~521.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No action.",
+   "linked": []
+  }
+ ],
+ "regime": "Risk-off: Nifty 25,670 (-0.86%) on 2 Dec after -1% on 1 Dec, VIX 16.1; IT (-2.2%, TCS -3.9%), FMCG, realty lagged; Trent, Adani Ports up; FIIs still buyers (1 Dec +Rs 604 cr, Nov +1.36 lakh cr), 2 Dec flows not found; RBI hike fear on rate-sensitives.",
+ "global": "US 10y ~5.05% (+13bp), DXY near 21-month high, USD/INR ~92.98; Brent ~$95 (Hormuz); gold ~$3,665; US open mixed (Dow up, Nasdaq -0.5%, Nvidia weak); ADP 76k vs 80k exp; Fed ~90% odds of +25bp hike 9 Dec.",
+ "notes": "Check first: (1) Nifty after two down days with UST >5%, Brent $95, INR 93 and RBI decision Fri 10:00 (25bp base, 50bp risk) - banks/NBFCs/OMCs most exposed; RBI also asked OMCs to buy half their USD in market (negative BPCL/HINDPETRO/IOC). (2) KOTAKBANK 18:37/19:09 filing content unknown - read it before acting. (3) FORTIS fund-raise gap. (4) BSE MSCI F&O approval. (5) APLAPOLLO/TATASTEEL deal flow; APL broker upgrades already 2 Dec. (6) F&O ban list (KAYNES likely). Bank strike is branch-only. Dossier 2040 closes/chg1 appear to be 1 Dec values (APL 1,587.4, PAYTM 1,816, BSE 4,080). All NSE PDFs failed to open for the agents; filing substance is from media."
+}
