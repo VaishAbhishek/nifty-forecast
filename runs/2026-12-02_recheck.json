@@ -1,0 +1,301 @@
+{
+ "f30_high": 25813.85,
+ "f30_low": 25645.95,
+ "f30_range": 167.89999999999782,
+ "last": 25658.55,
+ "levels": {
+  "dist20_pct": 2.9,
+  "hi20": 26150.55,
+  "hi5": 26150.55,
+  "lo20": 23482.8,
+  "lo5": 25565.9,
+  "pdc": 25893.25,
+  "pdh": 26077.15,
+  "pdl": 25864.35,
+  "pivot": 25944.92,
+  "r1": 26025.48,
+  "r2": 26157.72,
+  "s1": 25812.68,
+  "s2": 25732.12
+ },
+ "move_pct": -0.5509540438825359,
+ "move_pts": -142.15000000000146,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Gift Nifty signals lower opening by Geojit Investments Ltd"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 3,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Sensex falls 900 pts, Nifty near 25,650: Higher crude prices among key factors behind market decline"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex falls over 740 points, Nifty sheds 0.76% as crude surges, RBI policy caution weighs on sentiment"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Oil at $95 spooks investors: NIFTY50 falls 200 points, SENSEX breaks below 84,000"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Michael Burry says Warren Buffett inspired his investment journey: 'If Warren Buffett never..."
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Opening Bell: Sensex Falls 740 Points, Nifty 50 Slips Below 25,700 as Oil Prices Surge; 4 IPOs in Focus"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian Stocks Open Lower as Rupee Weakens and Crude Prices Rise"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Monomark Engineering IPO review: Brokerages split on the offer; here's why"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Warren Buffett saw huge opportunities in India. Why did Berkshire Hathaway largely stay away, barring..."
+  },
+  {
+   "label": {
+    "catalyst": "fed",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Asian stocks rally as Kospi jumps 3%; dollar, US yields climb on Fed bets"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "IPO review: FirstCry-backed Swara Baby gets thumbs up from brokerages"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Warren Buffett, investor and philanthropist, 1930-2026"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Swiggy among 4 Nifty500 stocks flashing RSI Trending Up signals"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "APL Apollo Tubes shares rise 4%, Tata Steel flat after Rs 28,000 cr asset sale scrapped, acquisition..."
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 3,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Oil rises nearly 5% as demand rebounds, Middle East supply disrupted"
+  }
+ ],
+ "news_high_impact": 2,
+ "news_score": -0.529,
+ "open": 25800.7,
+ "or_high": 25813.85,
+ "or_low": 25654.55,
+ "orb": 0,
+ "p_n": 231,
+ "p_range_morning": 0.456,
+ "p_range_new": 0.567,
+ "range_so_far": 167.89999999999782,
+ "reason": "the morning call was to stand aside; this update is information only",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 855.5,
+    "name": "HDFC Bank",
+    "pct": -1.45
+   },
+   {
+    "last": 1344.8,
+    "name": "Reliance",
+    "pct": -1.77
+   },
+   {
+    "last": 1641.0,
+    "name": "ICICI Bank",
+    "pct": -0.3
+   },
+   {
+    "last": 1157.3,
+    "name": "Infosys",
+    "pct": -1.65
+   },
+   {
+    "last": 2069.1,
+    "name": "Bharti Airtel",
+    "pct": -1.35
+   },
+   {
+    "last": 2550.4,
+    "name": "TCS",
+    "pct": -2.85
+   },
+   {
+    "last": 4138.5,
+    "name": "L&T",
+    "pct": 0.15
+   },
+   {
+    "last": 305.05,
+    "name": "ITC",
+    "pct": -1.04
+   },
+   {
+    "last": 1129.0,
+    "name": "SBI",
+    "pct": -0.59
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 63643.65,
+    "name": "Bank",
+    "pct": -0.82
+   },
+   {
+    "last": 28614.85,
+    "name": "Financials",
+    "pct": -0.72
+   },
+   {
+    "last": 32710.15,
+    "name": "IT",
+    "pct": -1.75
+   },
+   {
+    "last": 28112.3,
+    "name": "Auto",
+    "pct": -0.23
+   },
+   {
+    "last": 29581.9,
+    "name": "Pharma",
+    "pct": -0.07
+   },
+   {
+    "last": 11912.0,
+    "name": "Metal",
+    "pct": -0.03
+   },
+   {
+    "last": 49085.15,
+    "name": "FMCG",
+    "pct": -1.09
+   },
+   {
+    "last": 37310.65,
+    "name": "Energy",
+    "pct": -0.39
+   },
+   {
+    "last": 967.65,
+    "name": "Realty",
+    "pct": -0.1
+   }
+  ]
+ },
+ "status": "STILL NO TRADE",
+ "vix_morning": 15.74,
+ "vix_now": 15.99
+}
