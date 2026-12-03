@@ -591,3 +591,7 @@
 2026-12-03T09:17:35+05:30 morning: NO_TRADE logged (morning), net votes +1, p_range300 0.468
 2026-12-03T09:18:05+05:30 momentum filings: nse_rss ok 198, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
 2026-12-03T09:20:06+05:30 momentum filings: nse_rss ok 201, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-03T09:20:19+05:30 momentum check5: 10 in play, 0 picks
+2026-12-03T09:21:34+05:30 momentum watch: ENTRY ENRIN UP: 3433.00 broke the opening range 3428.50. Stop 3336.80, book half at 3611.90 (2R).
+2026-12-03T09:22:02+05:30 momentum filings: nse_rss ok 201, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-03T09:24:03+05:30 momentum filings: nse_rss ok 201, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted

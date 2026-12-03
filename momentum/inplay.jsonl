@@ -94,3 +94,13 @@
 {"atr": 74.9, "date": "2026-12-02", "direction": "DOWN", "or_high": 1787.0, "or_low": 1754.4, "relvol": 4.6, "rules_version": 3, "symbol": "PAYTM", "trade": {"entry": 1754.4, "entry_i": 1, "exit_i": 369, "r": 0.23, "status": "closed"}}
 {"atr": 57.89, "date": "2026-12-02", "direction": "UP", "or_high": 1985.2, "or_low": 1956.0, "relvol": 3.3, "rules_version": 3, "symbol": "OBEROIRLTY", "trade": {"entry": 1985.2, "entry_i": 0, "exit_i": 51, "r": -1.0, "status": "stopped"}}
 {"atr": 1214.08, "date": "2026-12-02", "direction": "UP", "or_high": 54265.0, "or_low": 53550.0, "relvol": 3.1, "rules_version": 3, "symbol": "BOSCHLTD", "trade": {"entry": 54265.0, "entry_i": 1, "exit_i": 90, "r": -1.0, "status": "stopped"}}
+{"atr": 5.81, "date": "2026-12-03", "direction": "DOWN", "or_high": 205.99, "or_low": 194.09, "relvol": 23.5, "rules_version": 3, "symbol": "CROMPTON", "trade": null}
+{"atr": 115.29, "date": "2026-12-03", "direction": "DOWN", "or_high": 1635.0, "or_low": 1605.1, "relvol": 8.5, "rules_version": 3, "symbol": "APLAPOLLO", "trade": null}
+{"atr": 42.01, "date": "2026-12-03", "direction": "UP", "or_high": 1237.7, "or_low": 1210.0, "relvol": 5.7, "rules_version": 3, "symbol": "VOLTAS", "trade": null}
+{"atr": 63.5, "date": "2026-12-03", "direction": "UP", "or_high": 1812.4, "or_low": 1750.1, "relvol": 5.4, "rules_version": 3, "symbol": "BLUESTARCO", "trade": null}
+{"atr": 775.88, "date": "2026-12-03", "direction": "UP", "or_high": 23300.0, "or_low": 22675.0, "relvol": 4.7, "rules_version": 3, "symbol": "FORCEMOT", "trade": null}
+{"atr": 21.18, "date": "2026-12-03", "direction": "UP", "or_high": 592.0, "or_low": 575.25, "relvol": 4.7, "rules_version": 3, "symbol": "PGEL", "trade": null}
+{"atr": 1.92, "date": "2026-12-03", "direction": "UP", "or_high": 79.91, "or_low": 79.17, "relvol": 3.9, "rules_version": 3, "symbol": "NHPC", "trade": null}
+{"atr": 83.76, "date": "2026-12-03", "direction": "DOWN", "or_high": 3463.2, "or_low": 3429.5, "relvol": 3.7, "rules_version": 3, "symbol": "TRENT", "trade": null}
+{"atr": 17.94, "date": "2026-12-03", "direction": "DOWN", "or_high": 565.55, "or_low": 549.6, "relvol": 3.4, "rules_version": 3, "symbol": "UPL", "trade": null}
+{"atr": 134.26, "date": "2026-12-03", "direction": "UP", "or_high": 3428.5, "or_low": 3336.8, "relvol": 3.4, "rules_version": 3, "symbol": "ENRIN", "trade": null}
