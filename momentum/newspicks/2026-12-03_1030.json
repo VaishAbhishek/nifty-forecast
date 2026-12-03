@@ -1,0 +1,78 @@
+{
+ "date": "2026-12-03",
+ "generated": "10:32",
+ "rules_version": "news-1",
+ "run": "1030",
+ "market": {
+  "tone": "Nifty -0.27% (-0.69% from open) at 25,602; IT/FMCG weakest; VIX -4.7%; PSU banks down"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "CROMPTON",
+   "direction": "DOWN",
+   "news_type": "management",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Group CFO Kaleeswaran Arunachalam resigns (last day 13 Dec); interim head from 14 Dec, company says no other material reason",
+   "news_time": "2026-12-02 (exchange filing; media 2026-12-03 09:30)",
+   "reason_skipped": "News predates window; -6.1% already ~2.1 ATR, range_pos 0.38 - move largely priced, CFO exit low materiality"
+  },
+  {
+   "symbol": "IDEA",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Nomura upgrades to Buy, TP 16.70 (reported 2 Dec); TRAI Oct +3 lakh subs",
+   "news_time": "2026-12-02 (CNBC-TV18 report); media 2026-12-03 09:58",
+   "reason_skipped": "Broker note, reported prior day; +3.95% near VWAP (+0.25%), not a fresh material event"
+  },
+  {
+   "symbol": "UNOMINDA",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "+4.25%, range_pos 0.92, above VWAP - no cause found",
+   "news_time": "",
+   "reason_skipped": "No cause found; no momentum pick on unexplained move"
+  },
+  {
+   "symbol": "MAXHEALTH",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "+3.4% from open, at day high - no cause found",
+   "news_time": "",
+   "reason_skipped": "No cause found; holding highs so not a fade either"
+  },
+  {
+   "symbol": "IOC",
+   "direction": "NONE",
+   "news_type": "management",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Change in Directors/KMP filing",
+   "news_time": "2026-12-03 09:50",
+   "reason_skipped": "Routine board change; -0.13%, no reaction"
+  },
+  {
+   "symbol": "ICICILIFE",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "-2.9%, at day low - no cause found",
+   "news_time": "",
+   "reason_skipped": "No cause found"
+  }
+ ]
+}
