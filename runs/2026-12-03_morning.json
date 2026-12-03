@@ -1,0 +1,902 @@
+{
+ "context": {
+  "flows": {
+   "dii_net_cr": null,
+   "fii_net_cr": null,
+   "source": null
+  },
+  "global": {
+   "brent": {
+    "key": "GLOBAL_INDICATOR|BZUSD",
+    "last": 95.72,
+    "pct": 1.13,
+    "prev": 94.65
+   },
+   "gift": {
+    "key": "GLOBAL_INDEX|SGX NIFTY",
+    "last": 25920.5,
+    "pct": 0.17,
+    "prev": 25876.0
+   },
+   "nasdaq": {
+    "key": "GLOBAL_INDEX|IXIX",
+    "last": 24779.18,
+    "pct": -0.18,
+    "prev": 24823.584
+   },
+   "spx": {
+    "key": "GLOBAL_INDEX|^GSPC",
+    "last": 7439.05,
+    "pct": 0.16,
+    "prev": 7427.13
+   },
+   "usdinr": {
+    "key": "GLOBAL_INDICATOR|USDINR",
+    "last": 92.97,
+    "pct": 0.52,
+    "prev": 92.49
+   }
+  },
+  "open_source": "quote",
+  "options": {
+   "atm_strike": 25800.0,
+   "call_wall": 27000.0,
+   "expiry": "2026-12-08",
+   "implied_day_move": 216.0,
+   "max_pain": 25700.0,
+   "pcr": 0.68,
+   "put_wall": 25000.0,
+   "sessions_left": 4,
+   "straddle": 344.8
+  },
+  "sectors": {
+   "heavy": [
+    {
+     "last": 868.4,
+     "name": "HDFC Bank",
+     "pct": 1.19
+    },
+    {
+     "last": 1355.4,
+     "name": "Reliance",
+     "pct": 0.47
+    },
+    {
+     "last": 1661.0,
+     "name": "ICICI Bank",
+     "pct": 0.67
+    },
+    {
+     "last": 1169.5,
+     "name": "Infosys",
+     "pct": 1.17
+    },
+    {
+     "last": 2047.5,
+     "name": "Bharti Airtel",
+     "pct": -0.12
+    },
+    {
+     "last": 2547.6,
+     "name": "TCS",
+     "pct": 1.0
+    },
+    {
+     "last": 4137.0,
+     "name": "L&T",
+     "pct": 0.66
+    },
+    {
+     "last": 304.3,
+     "name": "ITC",
+     "pct": 0.26
+    },
+    {
+     "last": 1133.0,
+     "name": "SBI",
+     "pct": -0.04
+    }
+   ],
+   "missing": [],
+   "sectors": [
+    {
+     "d5": 0.13,
+     "last": 64044.9,
+     "name": "Bank",
+     "pct": 0.41,
+     "yday": -0.6
+    },
+    {
+     "d5": -0.45,
+     "last": 28789.05,
+     "name": "Financials",
+     "pct": 0.54,
+     "yday": -0.65
+    },
+    {
+     "d5": 1.05,
+     "last": 32880.65,
+     "name": "IT",
+     "pct": 1.02,
+     "yday": -2.24
+    },
+    {
+     "d5": -2.16,
+     "last": 28326.85,
+     "name": "Auto",
+     "pct": 0.45,
+     "yday": 0.08
+    },
+    {
+     "d5": 2.25,
+     "last": 29566.25,
+     "name": "Pharma",
+     "pct": -0.16,
+     "yday": 0.03
+    },
+    {
+     "d5": 2.75,
+     "last": 11944.55,
+     "name": "Metal",
+     "pct": 0.4,
+     "yday": -0.16
+    },
+    {
+     "d5": -2.47,
+     "last": 48992.1,
+     "name": "FMCG",
+     "pct": 0.17,
+     "yday": -1.45
+    },
+    {
+     "d5": 1.27,
+     "last": 37336.25,
+     "name": "Energy",
+     "pct": 0.54,
+     "yday": -0.86
+    },
+    {
+     "d5": 1.77,
+     "last": 962.0,
+     "name": "Realty",
+     "pct": 0.34,
+     "yday": -1.02
+    }
+   ]
+  },
+  "vix_live": 15.61
+ },
+ "ensemble": {
+  "net_votes": 1,
+  "p_up": 0.5,
+  "reasons": [
+   "Signals are weak or split (net vote +1 of 4)"
+  ],
+  "verdict": "NO_TRADE",
+  "votes": {
+   "S3_gap": {
+    "vote": 0,
+    "why": "mid-size gap +0.43%: no rule"
+   },
+   "S4_trend": {
+    "vote": 1,
+    "why": "uptrend: close above the 20, 50 and 200-day averages"
+   },
+   "S5_meanrev": {
+    "vote": 0,
+    "why": "not stretched (RSI2 29, streak -2)"
+   },
+   "S8_news": {
+    "vote": 0,
+    "why": "driver news mixed (+0.03)"
+   }
+  }
+ },
+ "features": {
+  "atr14": 361.3,
+  "ema20": 25212.1,
+  "ema200": 24169.4,
+  "ema50": 24430.5,
+  "gap_pct": 0.428,
+  "gap_pts": 109.8,
+  "nr7": false,
+  "open_0915": 25779.85,
+  "prev_close": 25670.0,
+  "prev_date": "2026-12-02",
+  "prev_range": 277.0,
+  "range_model": {
+   "clim60_oc": 0.15,
+   "clim60_range": 0.35,
+   "compressed": false,
+   "expected_range": 415.5,
+   "n": 500,
+   "n_cond": 385,
+   "p_oc": 0.152,
+   "p_range": 0.468,
+   "p_range_cond": 0.481
+  },
+  "rsi14": 61.4,
+  "rsi2": 28.6,
+  "streak": -2,
+  "vix_prev": 16.1
+ },
+ "feed_health": [
+  {
+   "error": null,
+   "items": 50,
+   "name": "ET Markets",
+   "newest_h": 0.3,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 50,
+   "name": "ET Stocks",
+   "newest_h": 0.3,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 100,
+   "name": "Moneycontrol (via Google News)",
+   "newest_h": 0.6,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 35,
+   "name": "Mint Markets",
+   "newest_h": 0.5,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 35,
+   "name": "Business Standard Markets",
+   "newest_h": 1.1,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 100,
+   "name": "Google News: Nifty",
+   "newest_h": 0.0,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 21,
+   "name": "Google News: FII DII",
+   "newest_h": 1.0,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 100,
+   "name": "Google News: global cues",
+   "newest_h": 0.8,
+   "ok": true
+  }
+ ],
+ "headlines": [
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Extends Losing Streak Amid Heavyweight Selling - Religare Broking Ltd",
+   "ts": "2026-12-03T09:13:59+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Negative breakout: 5 stocks close below their 200 DMA",
+   "ts": "2026-12-03T08:58:44+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "ETMarkets Smart Talk | Luxury second homes emerging as a new asset class for HNIs; why the Himalayas are attracting buyers: Amar Kapoor",
+   "ts": "2026-12-03T08:55:16+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Top stocks to watch today: BSE, Jio Platforms, Paytm, NTPC, Meesho, Lenskart and 11 others in focus on 3 December",
+   "ts": "2026-12-03T08:44:19+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Stock market fell in last two sessions. Will Sensex, Nifty open lower again today?",
+   "ts": "2026-12-03T08:38:26+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Live: Gap-Up Start Likely as Global Cues Stay Mixed: Can Nifty Bounce Back Today? | Opening Bell",
+   "ts": "2026-12-03T08:38:07+05:30"
+  },
+  {
+   "also": 2,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "GIFT Nifty rises 160 pts, signals firm start for Sensex, Nifty after two-day slide; RBI policy, crude oil...",
+   "ts": "2026-12-03T08:29:54+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Pre-Market 3 December 2026: GIFT Nifty Signals a Positive Start; RBI Policy, Crude Oil and Global Cues in Focus",
+   "ts": "2026-12-03T08:21:03+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Crude Oil Trading Alert: Larger-than-expected EIA inventory build fails to offset geopolitical premium; U.S. crude prices continue to rise",
+   "ts": "2026-12-03T08:17:19+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Trading Plan: Can Nifty 50, Bank Nifty bounce back after two days of weakness amid consolidation?",
+   "ts": "2026-12-03T08:15:13+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Trade setup for Dec 3: GIFT NIFTY indicates gap up open for NIFTY50, will it sustain?",
+   "ts": "2026-12-03T08:14:14+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Business Standard Markets",
+   "title": "Kalyan Jewellers, TVS Motor Company, BHEL: Ajit Mishra's 3 stock ideas",
+   "ts": "2026-12-03T08:09:29+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Trade Setup for Today: GIFT Nifty Signals Gap-Up as Asian Markets Rally; FIIs Turn Buyers as of December 3, 2026",
+   "ts": "2026-12-03T08:06:57+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Oil Extends Two-Day Gain on Report of Intensified Hormuz Clashes",
+   "ts": "2026-12-03T08:06:00+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Stocks to watch: Jio Platforms, BSE, Fortis Health, Supriya Life, ITI",
+   "ts": "2026-12-03T08:04:08+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Stock Market LIVE: GIFT Nifty rises 100 pts; Asia markets gain; Brent above $95",
+   "ts": "2026-12-03T08:01:01+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 3,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Oil extends rally as fresh attacks on Hormuz shipments raise supply fears",
+   "ts": "2026-12-03T08:00:30+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "rbi",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Indian shares may open higher after 2-day losses; RBI policy awaited",
+   "ts": "2026-12-03T07:59:29+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Nifty uptrend intact; BHEL, Adani Ports among 3 stock picks by Jatin Gedia",
+   "ts": "2026-12-03T07:53:04+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Nvidia share price slips 3%: What CEO Jensen Huang said about chips diverted to China?",
+   "ts": "2026-12-03T07:43:26+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "Warren Buffett: The investing genius who built a $1 trillion empire",
+   "ts": "2026-12-03T07:42:37+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 3,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Gold eases after rally as focus shifts to US payrolls report",
+   "ts": "2026-12-03T07:31:00+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Dollar climbs as traders bet on US growth, interest rate hikes",
+   "ts": "2026-12-03T07:27:44+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Stocks to Watch Today: Manaksia Coated Metals, Welspun Speciality, Happiest Minds, BSE, Brigade...",
+   "ts": "2026-12-03T07:15:38+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Commodity Corner: Crude oil rises for third day on US-Iran tensions; gold gains on weak US jobs data",
+   "ts": "2026-12-03T07:13:59+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "ET Stocks",
+   "title": "Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
+   "ts": "2026-12-03T07:08:36+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Can Indian markets recover after 2-day selloff? GIFT NIFTY futures hint gap-up open on Dec 3; key things to track today",
+   "ts": "2026-12-03T06:59:11+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Stock market outlook today, 3 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "ts": "2026-12-03T06:48:17+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Stock market cues to watch today: GIFT Nifty, FII, crude, and other data",
+   "ts": "2026-12-03T06:35:09+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Global Market Today: Asian stocks post modest gains, oil advances",
+   "ts": "2026-12-03T06:21:35+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Mint Markets",
+   "title": "Soframycin maker Encube Ethicals hits the market: is its US generics boom worth the price?",
+   "ts": "2026-12-03T06:01:08+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Indian stocks look expensive as Buffett indicator rises to 134%, but global markets are pricier",
+   "ts": "2026-12-03T06:00:23+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Mint Markets",
+   "title": "Stock recommendations for 3 December from MarketSmith India",
+   "ts": "2026-12-03T06:00:06+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Pre-market action: Here's the trade setup for today's session",
+   "ts": "2026-12-03T06:00:00+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "Why Warren Buffett largely stayed away from India's booming economy",
+   "ts": "2026-12-03T05:59:29+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Mint Markets",
+   "title": "Drug Rehab Chain Eyes Muni Market for $616 Million Deal",
+   "ts": "2026-12-03T05:33:51+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Benchmarks slide nearly 1% amid rising oil prices; Sensex declines 850 pts",
+   "ts": "2026-12-02T22:28:41+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Business Standard Markets",
+   "title": "BSE gets Sebi's approval to launch derivatives on MSCI India index",
+   "ts": "2026-12-02T21:44:53+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "ET Stocks",
+   "title": "Market Trading Guide: Trent among 3 stocks to buy on Thursday for healthy returns",
+   "ts": "2026-12-02T21:12:08+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Business Standard Markets",
+   "title": "Sebi flags risks of unregulated foreign securities after account breaches",
+   "ts": "2026-12-02T20:30:57+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "SEBI clarifies norms for dual directorships on AMC and sponsor group company boards",
+   "ts": "2026-12-02T19:11:56+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "Anand Mahindra remembers Warren Buffett as 'Warren the Wise', highlights his message on compounding kindness",
+   "ts": "2026-12-02T19:09:01+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "Warren Buffett\u2019s biggest investing mistakes and a winning contrarian bet",
+   "ts": "2026-12-02T17:37:21+05:30"
+  }
+ ],
+ "levels": {
+  "band_hi": 25987.6,
+  "band_lo": 25572.1,
+  "dist20_pct": 1.82,
+  "hi20": 26150.55,
+  "hi5": 26150.55,
+  "lo20": 23696.15,
+  "lo5": 25536.8,
+  "pdc": 25670.0,
+  "pdh": 25813.85,
+  "pdl": 25536.8,
+  "pivot": 25673.55,
+  "r1": 25810.3,
+  "r2": 25950.6,
+  "s1": 25533.25,
+  "s2": 25396.5
+ },
+ "outages": [],
+ "sentiment": {
+  "binary_event_today": null,
+  "catalysts": {
+   "global_riskoff": [
+    "Live: Gap-Up Start Likely as Global Cues Stay Mixed: Can Nifty Bounce Back Today? | Opening Bell",
+    "Trade Setup for Today: GIFT Nifty Signals Gap-Up as Asian Markets Rally; FIIs Turn Buyers as of December 3, 2026",
+    "Stock Market Live Updates: GIFT Nifty signals a positive start; Asian shares trade higher",
+    "Can Indian markets recover after 2-day selloff? GIFT NIFTY futures hint gap-up open on Dec 3; key things to track today",
+    "Indian stocks look expensive as Buffett indicator rises to 134%, but global markets are pricier"
+   ],
+   "oil_geo": [
+    "GIFT Nifty rises 160 pts, signals firm start for Sensex, Nifty after two-day slide; RBI policy, crude oil...",
+    "Pre-Market 3 December 2026: GIFT Nifty Signals a Positive Start; RBI Policy, Crude Oil and Global Cues in Focus",
+    "Crude Oil Trading Alert: Larger-than-expected EIA inventory build fails to offset geopolitical premium; U.S. crude prices continue to rise",
+    "Oil Extends Two-Day Gain on Report of Intensified Hormuz Clashes",
+    "Stock Market LIVE: GIFT Nifty rises 100 pts; Asia markets gain; Brent above $95",
+    "Oil extends rally as fresh attacks on Hormuz shipments raise supply fears",
+    "Commodity Corner: Crude oil rises for third day on US-Iran tensions; gold gains on weak US jobs data",
+    "Stock market cues to watch today: GIFT Nifty, FII, crude, and other data",
+    "Benchmarks slide nearly 1% amid rising oil prices; Sensex declines 850 pts"
+   ],
+   "rbi": [
+    "Indian shares may open higher after 2-day losses; RBI policy awaited"
+   ]
+  },
+  "dii_net_cr": null,
+  "events_today": [],
+  "fii_net_cr": null,
+  "key_risk": null,
+  "lexicon_score": 0.032,
+  "llm_error": "TimeoutError for https://api.openai.com/v1/chat/completions: The read operation timed out",
+  "method": "lexicon",
+  "model": null,
+  "n_high_impact": 2,
+  "n_neg": 8,
+  "n_pos": 8,
+  "n_relevant": 19,
+  "n_reports": 6,
+  "n_views": 5,
+  "score": 0.032,
+  "summary": null
+ }
+}
