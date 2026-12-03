@@ -595,3 +595,8 @@
 2026-12-03T09:21:34+05:30 momentum watch: ENTRY ENRIN UP: 3433.00 broke the opening range 3428.50. Stop 3336.80, book half at 3611.90 (2R).
 2026-12-03T09:22:02+05:30 momentum filings: nse_rss ok 201, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
 2026-12-03T09:24:03+05:30 momentum filings: nse_rss ok 201, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-03T09:26:05+05:30 momentum filings: nse_rss ok 201, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-03T09:28:05+05:30 momentum filings: nse_rss ok 201, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-03T09:30:06+05:30 momentum filings: nse_rss ok 202, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-03T09:30:32+05:30 momentum snap 0930: 218 stocks
+2026-12-03T09:30:35+05:30 momentum watch: ENTRY VOLTAS UP: 1237.70 broke the opening range 1237.70. Stop 1210.00, book half at 1293.10 (2R).
