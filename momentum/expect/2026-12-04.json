@@ -1,0 +1,458 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-03T21:07:56+05:30",
+ "events": [
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "10:00 IST",
+   "detail": "RBI MPC decision. Repo 5.50% (hiked 25bp Oct), SDF 5.25%, stance 'calibrated tightening'. Reuters poll 56/61 +25bp to 5.75%, 2 +50bp; Bloomberg poll 31/40 +25bp, 9/40 +50bp; Nomura switched to +50bp. 1y OIS ~6.47%. Oct CPI 6.09%, WPI 12.2%. Swing factors: 50bp, Feb guidance, liquidity (OMO/FX swap/CRR). Press conference time not found (usually ~12:00).",
+   "source": "https://www.kotakneo.com/news/regulations/rbi-monetary-policy-meeting-december-2-4-2026-repo-rate-decision-date-time-and-hike-expectations/"
+  },
+  {
+   "symbol": "IDFCFIRSTB",
+   "type": "board_meeting",
+   "time": "unknown (outcome likely during/after market)",
+   "detail": "Board to consider fund raising (filed 1 Dec). Reported preferential equity Rs 6,000-8,000 cr to Warburg (~9.42%), ADIA (~5.07%), a third sovereign fund; CAR 14.67% -> ~16.5%. Price/discount not disclosed; close 85.43.",
+   "source": "https://www.businesstoday.in/amp/markets/trending-stocks/story/idfc-first-bank-eyes-to-raise-rs-7000-crore-warburg-pincus-adia-likely-to-participate-570752-2026-12-02"
+  },
+  {
+   "symbol": null,
+   "type": "results",
+   "time": "n/a",
+   "detail": "No F&O results found for 4 Dec (off-season); no F&O ex-dates/record dates 3-8 Dec, no AGMs found. Not found, not confirmed absence.",
+   "source": "https://alfafinder.com/market/upcoming-dividends/"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "before open",
+   "detail": "F&O ban 3 Dec: AMBUJACEM, APLAPOLLO, MANAPPURAM. 4 Dec list not found; may carry over.",
+   "source": "https://www.angelone.in/news/market-updates/sensex-weekly-expiry-ambuja-cements-apl-apollo-tubes-and-manappuram-finance-under-f-o-ban-on-december-3-2026"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "n/a",
+   "detail": "No expiry on 4 Dec. Nifty weekly Tue 8 Dec; Sensex weekly Thu 10 Dec; monthly stock/index F&O Tue 29 Dec.",
+   "source": "https://tredye.com/market-calendar/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "~17:00 IST",
+   "detail": "RBI forex reserves (week to 27 Nov); prior $700.90 bn, -$4.44 bn, 16-week low.",
+   "source": "https://english.hindusthansamachar.in/Encyc/2026/11/27/Forex-reserves-fell-4443-billi.php"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "19:00 IST",
+   "detail": "US Nov nonfarm payrolls: consensus ~+90-92k (prior +165k), unemployment 4.1%, AHE +0.3% m/m. Impacts Monday's open.",
+   "source": "https://admiralmarkets.com/analytics/traders-blog/nonfarm-payrolls-december-4-2026-preview"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "20:30 IST",
+   "detail": "UMich sentiment prelim, consensus 53.1 (prior 51.5). FOMC 9 Dec, decision 00:30 IST 10 Dec, ~91-99% odds +25bp hike; Fed blackout.",
+   "source": "https://in.investing.com/news/stock-market-news/key-economic-data-to-watch-the-week-of-nov-30dec-4-2026-93CH-5730980"
+  },
+  {
+   "symbol": "FORTIS",
+   "type": "board_meeting",
+   "time": "Mon 7 Dec",
+   "detail": "Board to consider fund raise (QIP/preferential/rights/debt), size not stated. Stock +8.28% to 872.75 on 3 Dec.",
+   "source": "https://www.business-standard.com/markets/news/fortis-healthcare-shares-rally-8-as-board-to-consider-fundraise-next-week-126120300675_1.html"
+  },
+  {
+   "symbol": "POLYCAB",
+   "type": "index_change",
+   "time": "30 Dec",
+   "detail": "Reported exclusion from NSE F&O from 30 Dec (no new months); circular not opened.",
+   "source": "https://businessupturn.com/finance/stock-market/polycab-india-f-o-contracts-to-be-excluded-by-nse-from-december-30-2026/"
+  },
+  {
+   "symbol": "PATANJALI",
+   "type": "ex_date",
+   "time": "record date 11 Dec",
+   "detail": "2nd interim dividend Rs 1.25 (reported).",
+   "source": "https://alfafinder.com/market/upcoming-dividends/"
+  }
+ ],
+ "expectations": [
+  {
+   "symbol": "IDFCFIRSTB",
+   "reports": "NEXT market hours (board meeting, fund raise; not results)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "BusinessToday (Moneycontrol sources)",
+     "url": "https://www.businesstoday.in/amp/markets/trending-stocks/story/idfc-first-bank-eyes-to-raise-rs-7000-crore-warburg-pincus-adia-likely-to-participate-570752-2026-12-02",
+     "published": "2026-12-02 15:39"
+    },
+    {
+     "name": "AIR News",
+     "url": "https://www.airnews.in/articles/5b8679afc9-idfc-first-bank-weighs-8-000-crore-fundraise-as-stock-slips-1-43",
+     "published": "2026-12-02"
+    }
+   ],
+   "watch": "Expected Rs 6,000-8,000 cr preferential to Warburg/ADIA/sovereign. Watch issue price vs Rs 85.43 close, size vs Rs 7,000 cr, third investor.",
+   "valuation": "not found",
+   "analysts": "not found",
+   "holdings": "not found (Warburg ~9.42%, ADIA ~5.07% reported)",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "BAJFINANCE",
+   "reports": "NEXT 10:00 RBI policy (rate-sensitive; not results)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Univest rate-sensitive list",
+     "url": "https://univest.in/blogs/rate-sensitive-stocks-banks-autos-realty-ahead-of-rbi-policy-december-2026",
+     "published": "2026-12-03 15:55"
+    }
+   ],
+   "watch": "25bp priced; 50bp or hawkish Feb guidance hurts NBFCs. Raised 10y NCDs at 8.70% today, a funding-cost read.",
+   "valuation": "not found",
+   "analysts": "not found",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  }
+ ],
+ "official": [
+  {
+   "symbol": "IDEA",
+   "kind": "rating",
+   "headline": "ICRA assigns A-(Stable) to Rs 5,000 cr NCDs; AGR dues finalised Rs 64,046 cr (27% below provisional)",
+   "published": "2026-12-03 14:02",
+   "url": "https://www.businesstoday.in/markets/stocks/story/vodafone-idea-stock-rises-on-icras-two-rating-actions-570972-2026-12-03",
+   "direction_hint": "UP",
+   "size": "Rs 5,000 cr NCD; stock +5.29% to 12.25 already"
+  },
+  {
+   "symbol": "TATAPOWER",
+   "kind": "tender",
+   "headline": "LoA from SJVN for 330 MW/2,640 MWh pumped-storage supply (Bhivpuri), 40 yrs",
+   "published": "2026-12-03 14:14",
+   "url": "https://www.equitybulls.com/news/380061/tata-power-wins-40-year-330-mw-pumped",
+   "direction_hint": "UP",
+   "size": "~Rs 384 cr/yr fixed charges x 40 yrs"
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "kind": "usfda",
+   "headline": "USFDA EIR closes PAI of Auroactive API unit, Srikakulam (2 observations)",
+   "published": "2026-12-03 12:30",
+   "url": "https://www.sahi.com/news/aurobindo-pharma-unit-receives-us-fda-eir-confirming-inspection-closure-with-2-observations",
+   "direction_hint": "UP",
+   "size": "2 observations; stock +2% intraday, partly priced"
+  },
+  {
+   "symbol": "NBCC",
+   "kind": "tender",
+   "headline": "MoU with West Bengal UD&MA dept: hawker zones, slum redevelopment (Kolkata/Howrah/Bidhannagar)",
+   "published": "2026-12-03 18:21",
+   "url": "https://nsearchives.nseindia.com/corporate/NBCC_03122026182101_intimation_MOUWESTBengal.pdf",
+   "direction_hint": "UP",
+   "size": "5% agency fee; project value not disclosed"
+  },
+  {
+   "symbol": "FORTIS",
+   "kind": "court",
+   "headline": "NCLT intervention application IA 71/2026 vs Shivinder Singh personal insolvency; next date 14 Jan 2027",
+   "published": "2026-12-03 19:27",
+   "url": "https://nsearchives.nseindia.com/corporate/FORTIS_03122026192710_FINAL.pdf",
+   "direction_hint": "NONE",
+   "size": "~Rs 400 cr recovery claim; financial impact 'not applicable'"
+  },
+  {
+   "symbol": "INDIGO",
+   "kind": "sebi",
+   "headline": "DGCA orders after maintenance audit: Rs 3.75 lakh penalties, staff authorisations suspended; none vs KMP",
+   "published": "2026-12-03 17:58",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_13226_WebXMLFile_20261203_175806883.xml",
+   "direction_hint": "NONE",
+   "size": "Rs 3.75 lakh"
+  },
+  {
+   "symbol": "VOLTAS",
+   "kind": "court",
+   "headline": "CGST Kolkata FY23 excess ITC order; will appeal",
+   "published": "2026-12-03 15:41",
+   "url": "https://nsearchives.nseindia.com/corporate/VOLTAS_RB_03122026154040_SE03122026signed.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs 1.56 cr demand + Rs 0.16 cr penalty"
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "kind": "court",
+   "headline": "GST appeal drops part of subsidiary demand (FY18 ITC)",
+   "published": "2026-12-03 18:05",
+   "url": "https://nsearchives.nseindia.com/corporate/Cadilahc_03122026180446_Demanddropped03122026.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs 2.25 mn of Rs 3.87 mn dropped (filing; Reuters headline said Rs 41.77 mn - check)"
+  },
+  {
+   "symbol": "BANKINDIA",
+   "kind": "rating",
+   "headline": "CARE reaffirms AA+/Stable (infra Rs 25,000 cr, Tier II Rs 5,000 cr), A1+ CDs Rs 50,000 cr",
+   "published": "2026-12-03 18:20",
+   "url": "https://nsearchives.nseindia.com/corporate/BANKINDIA2_03122026182006_Press_Release_care.pdf",
+   "direction_hint": "NONE",
+   "size": "no change"
+  },
+  {
+   "symbol": "PNB",
+   "kind": "rating",
+   "headline": "ICRA reaffirms AT1 AA+, infra bonds AAA, CDs A1+",
+   "published": "2026-12-03 18:24",
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/pnb2_03122026182042_Intimation_Rating_ICRA_03122026_DS.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs 68,200 cr total, no change"
+  },
+  {
+   "symbol": "JSWENERGY",
+   "kind": "rating",
+   "headline": "Ind-Ra assigns IND A-/Stable to step-down sub JSW Energy PSP Eleven",
+   "published": "2026-12-03 20:04",
+   "url": "https://nsearchives.nseindia.com/corporate/KRUTIKAJSWEL_03122026200415_Letter_to_BSENSE_03122026.pdf",
+   "direction_hint": "NONE",
+   "size": "amount not stated"
+  },
+  {
+   "symbol": "SUZLON",
+   "kind": "court",
+   "headline": "CGST appeal allowed in full for Suzlon Global Services",
+   "published": "2026-12-03 17:09",
+   "url": "https://nsearchives.nseindia.com/corporate/SUZLON1_03122026170824_Suzlon03122026.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs 11.03 lakh penalty set aside"
+  },
+  {
+   "symbol": "CROMPTON",
+   "kind": "insider",
+   "headline": "Group CFO & strategy head Kaleeswaran Arunachalam resigns",
+   "published": "2026-12-03 14:02",
+   "url": "https://upstox.com/news/market-news/stocks/share-market-live-news-updates-nse-nifty-bse-sensex-share-price-today-on-december-3-2026/liveblog-204370/",
+   "direction_hint": "DOWN",
+   "size": "stock fell up to 8.97% intraday, priced"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "TVSMOTOR",
+   "category": "deal",
+   "headline": "TVS Motor (Singapore) sells entire Killwatt GmbH stake to SE Invest GmbH",
+   "published": "2026-12-03 16:25",
+   "url": "https://nsearchives.nseindia.in/corporate/TVSMOTOR_03122026162322_TVSM_-_Reg_30_-_Killwatt_DisinvestmentSD.pdf",
+   "substance": "24,500 shares sold for EUR 17 mn (~Rs 175 cr at 92.96 INR/USD-equivalent est.), unrelated buyer, close by 31 Dec; cost/gain undisclosed. Tiny vs market cap.",
+   "expected_vs_actual": "No expectation; small portfolio clean-up.",
+   "context": "Close 4,390 (-0.92%). Not in dossier.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore unless opens >1% off; trade with autos/RBI.",
+   "linked": [
+    "BAJAJ-AUTO",
+    "HEROMOTOCO",
+    "EICHERMOT"
+   ]
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "category": "other",
+   "headline": "Rumour verification Reg 30(11): no undisclosed event, move market-driven",
+   "published": "2026-12-03 17:39",
+   "url": "https://nsearchives.nseindia.com/corporate/ULTRACEMCO_03122026173833_SE03122026.pdf",
+   "substance": "Exchange query on 3 Dec price move; company not aware of any pending information. Cement index -4.8% in 3 days; Nomura: Nov trade prices down >Rs 10/bag MoM.",
+   "expected_vs_actual": "Clarification only; no new fact.",
+   "context": "Close 12,223 (-1.43%), ~-5% in 5 days; sector pricing weak.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Cement drift continues if GRASIM/AMBUJACEM weak; no event bid.",
+   "linked": [
+    "GRASIM",
+    "AMBUJACEM",
+    "SHREECEM"
+   ]
+  },
+  {
+   "symbol": "DRREDDY",
+   "category": "management",
+   "headline": "S. Damodharan (ex-Sun Pharma API CEO) appointed CEO, API business",
+   "published": "2026-12-03 17:13",
+   "url": "https://nsearchives.nseindia.com/corporate/DRREDDY_03122026171332_SE_intimation_Reg30_change_in_mgt_3122026.pdf",
+   "substance": "Hire from Sun Pharma, 32+ yrs; joins Management Council effective 3 Dec; no departure disclosed.",
+   "expected_vs_actual": "Unscheduled; routine hire.",
+   "context": "Close 1,405 (+2.87%) in pharma rally; not in dossier.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Pharma leadership holding? Not a stock-specific trigger.",
+   "linked": [
+    "SUNPHARMA",
+    "DIVISLAB",
+    "AUROPHARMA",
+    "LAURUSLABS"
+   ]
+  },
+  {
+   "symbol": "FORTIS",
+   "category": "regulatory",
+   "headline": "NCLT intervention in ex-promoter Shivinder Singh insolvency; board 7 Dec fund raise",
+   "published": "2026-12-03 19:27",
+   "url": "https://nsearchives.nseindia.com/corporate/FORTIS_03122026192710_FINAL.pdf",
+   "substance": "Seeks rejection of s.94 IBC petition to protect ~Rs 400 cr+interest recovery; listed 14 Jan 2027; impact 'not applicable'.",
+   "expected_vs_actual": "Fund-raise size unknown; Q2 PAT Rs 320 cr (-2.5% YoY).",
+   "context": "+8.28% to 872.75 on 3 Dec into 200-DMA ~888; dossier long build-up, day move priced 2.94%.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Hold above ~850 after 8% pop? Fade risk if equity dilution feared.",
+   "linked": [
+    "MAXHEALTH",
+    "APOLLOHOSP"
+   ]
+  },
+  {
+   "symbol": "INDIGO",
+   "category": "regulatory",
+   "headline": "DGCA orders after maintenance special audit (received 30 Nov, delayed disclosure)",
+   "published": "2026-12-03 17:58",
+   "url": "https://nsearchives.nseindia.com/corporate/xbrl/AIATOP_13226_WebXMLFile_20261203_175806883.xml",
+   "substance": "Penalties Rs 3.75 lakh; some staff authorisations suspended/withdrawn; nothing vs directors/KMP; no significant impact expected.",
+   "expected_vs_actual": "Already reported 2 Dec; repeat disclosure.",
+   "context": "Close 5,499; dossier short build-up 5d, support 5,409, priced move 1.72%.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Crude ~$93-96 matters more; watch 5,409 support.",
+   "linked": []
+  },
+  {
+   "symbol": "NBCC",
+   "category": "order",
+   "headline": "MoUs with West Bengal UD&MA for hawker zones and slum redevelopment",
+   "published": "2026-12-03 18:21",
+   "url": "https://nsearchives.nseindia.com/corporate/NBCC_03122026182101_intimation_MOUWESTBengal.pdf",
+   "substance": "Deposit work at cost + 5% agency fee; Kolkata, Howrah, Bidhannagar; value not disclosed.",
+   "expected_vs_actual": "No value; MoU not order.",
+   "context": "Not in dossier.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Headline pop >2% likely faded without value.",
+   "linked": []
+  },
+  {
+   "symbol": "VOLTAS",
+   "category": "regulatory",
+   "headline": "CGST order FY23 excess ITC",
+   "published": "2026-12-03 15:41",
+   "url": "https://nsearchives.nseindia.com/corporate/VOLTAS_RB_03122026154040_SE03122026signed.pdf",
+   "substance": "Demand Rs 1.56 cr + interest, penalty Rs 0.16 cr; appeal planned; no material impact.",
+   "expected_vs_actual": "Immaterial.",
+   "context": "+2.27% to 1,214.3 on 3 Dec on 6-8% AC price hike reports from 1 Jan.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Price-hike follow-through, not the order.",
+   "linked": [
+    "BLUESTARCO",
+    "HAVELLS"
+   ]
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "category": "regulatory",
+   "headline": "GST demand partly dropped on appeal",
+   "published": "2026-12-03 18:05",
+   "url": "https://nsearchives.nseindia.com/corporate/Cadilahc_03122026180446_Demanddropped03122026.pdf",
+   "substance": "Rs 2.25 mn of Rs 3.87 mn dropped (Zydus Healthcare, FY18 ITC); Rs 1.62 mn contested.",
+   "expected_vs_actual": "Immaterial.",
+   "context": "Close 1,205.8 (+0.57%).",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Nothing; pharma sector tone.",
+   "linked": []
+  },
+  {
+   "symbol": "BANKINDIA",
+   "category": "rating",
+   "headline": "CARE reaffirms AA+/Stable and A1+",
+   "published": "2026-12-03 18:20",
+   "url": "https://nsearchives.nseindia.com/corporate/BANKINDIA2_03122026182006_Press_Release_care.pdf",
+   "substance": "Infra bonds Rs 25,000 cr, Tier II Rs 5,000 cr AA+/Stable; CDs Rs 50,000 cr A1+; no change.",
+   "expected_vs_actual": "Reaffirmation as expected.",
+   "context": "Close 160.98 (-2.35%); dossier short build-up, support 156.85; PSU banks -1.76% on RBI fear.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "RBI outcome drives; 156.85 support.",
+   "linked": [
+    "PNB",
+    "CANBK",
+    "UNIONBANK"
+   ]
+  },
+  {
+   "symbol": "PNB",
+   "category": "rating",
+   "headline": "ICRA reaffirms AA+/AAA/A1+",
+   "published": "2026-12-03 18:24",
+   "url": "https://nsearchives.nseindia.com/content/debt/WDM/pnb2_03122026182042_Intimation_Rating_ICRA_03122026_DS.pdf",
+   "substance": "AT1 Rs 7,000 cr AA+, infra Rs 1,200 cr AAA, CDs Rs 60,000 cr A1+; no change.",
+   "expected_vs_actual": "As expected.",
+   "context": "Close 145.70 (-2.76%); dossier long unwinding; support 145.25 at risk.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "RBI outcome; 145 support.",
+   "linked": [
+    "BANKINDIA",
+    "CANBK"
+   ]
+  },
+  {
+   "symbol": "JSWENERGY",
+   "category": "rating",
+   "headline": "Ind-Ra IND A-/Stable/A1 for subsidiary JSW Energy PSP Eleven",
+   "published": "2026-12-03 20:04",
+   "url": "https://nsearchives.nseindia.com/corporate/KRUTIKAJSWEL_03122026200415_Letter_to_BSENSE_03122026.pdf",
+   "substance": "Step-down WOS bank facilities rated; amount not stated.",
+   "expected_vs_actual": "Routine.",
+   "context": "Dossier short covering, mixed trend.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Nothing stock-specific.",
+   "linked": []
+  },
+  {
+   "symbol": "LODHA",
+   "category": "management",
+   "headline": "Margareth Rose Henriquez Schemel appointed additional non-exec director",
+   "published": "2026-12-03 18:59",
+   "url": "https://nsearchives.nseindia.com/corporate/LODHA_03122026185803_LDL_Appointment_of_Director_031202026.pdf",
+   "substance": "Non-executive non-independent, effective 3 Dec; no resignation.",
+   "expected_vs_actual": "Immaterial.",
+   "context": "Close 1,245; dossier short build-up; realty is the RBI trade.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Realty reaction to RBI tone.",
+   "linked": [
+    "DLF",
+    "GODREJPROP",
+    "PRESTIGE"
+   ]
+  }
+ ],
+ "regime": "Rate-hike fear: PSU banks (-1.76% 3 Dec), NBFCs, realty, IT (UST >5%, Salesforce) punished; healthcare/hospitals, pharma, exchanges (BSE) rewarded. Nifty 25,648.5 (-0.08%), 3 down days; VIX 15.3 (-4.8%); FIIs -1,096 cr 3 Dec, first net sale in >1 month.",
+ "global": "US mid-session down ~0.7-0.9% (Salesforce, Nvidia -3%, crypto -11%); ISM services 55.8 vs 54.5 and claims 181k vs 196k = hawkish; UST10 ~5.05%; dollar 21-month high; USD/INR 92.96; Brent ~$93-96 (Hormuz); gold ~$3,767; Fed ~91% hike odds 9 Dec.",
+ "notes": "(1) RBI 10:00: 25bp priced (polls), 50bp the tail (Nomura, 9/40 Bloomberg); first 30 min is pre-event - judge banks/NBFC/realty after 10:00 and on liquidity/Feb guidance. (2) IDFCFIRSTB fund-raise outcome: price vs 85.43. (3) FORTIS +8% into 200-DMA ~888; fund-raise 7 Dec. (4) Hawkish US data + Wall St weakness -> IT and weak gap risk; check GIFT Nifty. (5) F&O ban list for 4 Dec (AMBUJACEM, APLAPOLLO, MANAPPURAM on 3 Dec). (6) ZYDUSLIFE demand size conflict (filing Rs 2.25 mn vs Reuters 41.77 mn) - immaterial either way. (7) Dossier 2040 closes look stale (e.g. FORTIS 806 vs actual 872.75, PNB 149.83 vs 145.70) - use bhavcopy. ACUTAAS KMP filing substance not found. Valuation/analyst/holdings data not found tonight."
+}
