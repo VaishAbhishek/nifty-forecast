@@ -1,0 +1,257 @@
+{
+ "f30_high": 25820.0,
+ "f30_low": 25676.65,
+ "f30_range": 143.34999999999854,
+ "last": 25687.5,
+ "levels": {
+  "dist20_pct": 1.82,
+  "hi20": 26150.55,
+  "hi5": 26150.55,
+  "lo20": 23696.15,
+  "lo5": 25536.8,
+  "pdc": 25670.0,
+  "pdh": 25813.85,
+  "pdl": 25536.8,
+  "pivot": 25673.55,
+  "r1": 25810.3,
+  "r2": 25950.6,
+  "s1": 25533.25,
+  "s2": 25396.5
+ },
+ "move_pct": -0.35822551333696107,
+ "move_pts": -92.34999999999854,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Mint Markets",
+   "title": "Eternal shares close to record high after receipt of \u2018buy\u2019 rating from Jefferies India despite 51% returns in 6 months"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Sensex rises 300 pts, Nifty above 25,750: Value buying among key factors behind market rebound"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Jio Platforms shares gain 2% on Accenture JV; MOFSL decodes deal impact"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "NIFTY50, SENSEX open in the green; BEL, Power Grid among top index gainers; Suraksha Diagnostic tumbles 11%"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Opening Bell: Sensex Rises 434 Points, Nifty Gains 119 Points; 4 IPOs Open for Subscription Today"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Oil Price Forecast: Hormuz Attacks Fuel WTI and Brent Rebound"
+  },
+  {
+   "label": {
+    "catalyst": "fed",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Spot gold steadies, silver gains as US payrolls report nears: Gold Silver Rates Live Updates"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Kirloskar Oil Engines among 4 stocks showing RSI Trending Up"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "MTAR Technologies among 4 stocks closing below VWAP"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Middle East crude oil exports halved again last week, easing expectations of a global crude supply glut"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "Aether Industries among 4 stocks showing White Marubozu pattern"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": -0.333,
+ "open": 25779.85,
+ "or_high": 25820.0,
+ "or_low": 25723.1,
+ "orb": -1,
+ "p_n": 231,
+ "p_range_morning": 0.468,
+ "p_range_new": 0.407,
+ "range_so_far": 143.34999999999854,
+ "reason": "the morning call was to stand aside; this update is information only",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 867.45,
+    "name": "HDFC Bank",
+    "pct": 1.08
+   },
+   {
+    "last": 1347.6,
+    "name": "Reliance",
+    "pct": -0.11
+   },
+   {
+    "last": 1650.7,
+    "name": "ICICI Bank",
+    "pct": 0.04
+   },
+   {
+    "last": 1162.5,
+    "name": "Infosys",
+    "pct": 0.56
+   },
+   {
+    "last": 2031.0,
+    "name": "Bharti Airtel",
+    "pct": -0.93
+   },
+   {
+    "last": 2527.5,
+    "name": "TCS",
+    "pct": 0.21
+   },
+   {
+    "last": 4121.5,
+    "name": "L&T",
+    "pct": 0.28
+   },
+   {
+    "last": 301.95,
+    "name": "ITC",
+    "pct": -0.51
+   },
+   {
+    "last": 1123.6,
+    "name": "SBI",
+    "pct": -0.87
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 63584.35,
+    "name": "Bank",
+    "pct": -0.32
+   },
+   {
+    "last": 28657.3,
+    "name": "Financials",
+    "pct": 0.08
+   },
+   {
+    "last": 32621.9,
+    "name": "IT",
+    "pct": 0.23
+   },
+   {
+    "last": 28173.35,
+    "name": "Auto",
+    "pct": -0.09
+   },
+   {
+    "last": 29690.3,
+    "name": "Pharma",
+    "pct": 0.26
+   },
+   {
+    "last": 11926.0,
+    "name": "Metal",
+    "pct": 0.25
+   },
+   {
+    "last": 48676.85,
+    "name": "FMCG",
+    "pct": -0.47
+   },
+   {
+    "last": 37252.9,
+    "name": "Energy",
+    "pct": 0.32
+   },
+   {
+    "last": 956.45,
+    "name": "Realty",
+    "pct": -0.23
+   }
+  ]
+ },
+ "status": "STILL NO TRADE",
+ "vix_morning": 15.61,
+ "vix_now": 15.39
+}
