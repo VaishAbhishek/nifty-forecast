@@ -600,3 +600,5 @@
 2026-12-03T09:30:06+05:30 momentum filings: nse_rss ok 202, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
 2026-12-03T09:30:32+05:30 momentum snap 0930: 218 stocks
 2026-12-03T09:30:35+05:30 momentum watch: ENTRY VOLTAS UP: 1237.70 broke the opening range 1237.70. Stop 1210.00, book half at 1293.10 (2R).
+2026-12-03T09:31:31+05:30 momentum dossier 0930: 40 stocks, 0 errors
+2026-12-03T09:32:04+05:30 momentum filings: nse_rss ok 202, nse_api ok 9, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
