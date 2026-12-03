@@ -1,0 +1,15 @@
+{
+ "date": "2026-12-03",
+ "generated": "11:37",
+ "rules_version": "news-1",
+ "run": "1130",
+ "market": {"tone": "Nifty about -0.16 to -0.22% near 25,610-25,630 after gap-up open faded; IT -0.65%, Bank -0.48%; caution before RBI policy 4 Dec, Brent ~$95, rupee 93.09 (media reports)"},
+ "picks": [],
+ "seen": [
+  {"symbol": "UNOMINDA", "direction": "UP", "news_type": "other", "surprise": "none", "priced_in": "no", "agreement": "with", "headline": "+4.7% at all-time high 1,446, range_pos 0.98, above VWAP, fut OI +8.3%; only automated technical write-ups, no cause found", "news_time": "", "reason_skipped": "No cause found; never a momentum pick on an unexplained move, and holding highs so not a fade"},
+  {"symbol": "MAXHEALTH", "direction": "UP", "news_type": "other", "surprise": "none", "priced_in": "no", "agreement": "with", "headline": "+4.0% at 1,090, range_pos 0.88, above VWAP; hospital names firm (FORTIS +5.7%); CLSA note found is not from today; no cause found", "news_time": "", "reason_skipped": "No cause found; sector bid, not news"},
+  {"symbol": "ICICILIFE", "direction": "DOWN", "news_type": "other", "surprise": "none", "priced_in": "no", "agreement": "with", "headline": "-2.4% at 477, range_pos 0.23, below VWAP; HDFCLIFE -1.4%; no cause found", "news_time": "", "reason_skipped": "No cause found; fade candidate only, decline modest"},
+  {"symbol": "VOLTAS", "direction": "UP", "news_type": "other", "surprise": "low", "priced_in": "partly", "agreement": "against", "headline": "Reports of 6-8% AC price hike from 1 Jan 2027 (Upstox, reported)", "news_time": "2026-12-03 11:24", "reason_skipped": "Media report, not confirmed; +2.96% on day but range_pos 0.38 and below VWAP - reaction fading; already covered in 09:30 report"},
+  {"symbol": "NHPC", "direction": "UP", "news_type": "analyst", "surprise": "low", "priced_in": "yes", "agreement": "against", "headline": "CLSA reiterates Outperform after tariff order (Business Standard, reported)", "news_time": "2026-12-03 10:50", "reason_skipped": "Reiteration, low surprise; stock at day low (range_pos 0.0), below VWAP - market rejecting"}
+ ]
+}
