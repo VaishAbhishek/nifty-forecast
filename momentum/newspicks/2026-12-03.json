@@ -1,0 +1,242 @@
+{
+ "date": "2026-12-03",
+ "generated": "09:46",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Relief bounce faded: Nifty +0.06% at 09:45 from +0.42%; Bank Nifty red ahead of RBI Fri; VIX -4.5%"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "BLUESTARCO",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "AC makers' effective price hikes ~5% per Equirus channel checks; Voltas 6-8% from Jan",
+   "news_time": "2026-12-03 09:21",
+   "reason_skipped": "Expected pass-through hikes; faded below VWAP by 09:45"
+  },
+  {
+   "symbol": "VOLTAS",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Voltas to raise room AC prices 6-8% from 1 Jan 2027",
+   "news_time": "2026-12-02 20:21",
+   "reason_skipped": "Moved ~median news-day move; at VWAP, hikes expected"
+  },
+  {
+   "symbol": "HAVELLS",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Read-across from room-AC price hikes (Lloyd 5%)",
+   "news_time": "2026-12-03 09:21",
+   "reason_skipped": "Sector read-across only; below VWAP"
+  },
+  {
+   "symbol": "NHPC",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "CLSA High Conviction Outperform, TP 117; Subansiri provisional tariff 85% of sought",
+   "news_time": "2026-12-03 08:03",
+   "reason_skipped": "Tariff likely traded 30 Nov; at day low, below VWAP"
+  },
+  {
+   "symbol": "CUMMINSIND",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Jefferies Buy, TP 5,450",
+   "news_time": "2026-12-03 08:01",
+   "reason_skipped": "Analyst note, reason/old target unknown; below VWAP"
+  },
+  {
+   "symbol": "MCX",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Morgan Stanley Overweight, TP 4,660 on strong Nov turnover",
+   "news_time": "2026-12-03 08:01",
+   "reason_skipped": "Broker reiteration on known Nov data; low surprise"
+  },
+  {
+   "symbol": "BSE",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "SEBI approves monthly F&O on MSCI BSE India Index",
+   "news_time": "2026-12-02 17:29",
+   "reason_skipped": "Flagged product; below VWAP near low, market rejecting"
+  },
+  {
+   "symbol": "FORTIS",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "medium",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Board 7 Dec to consider fund raising, size undisclosed",
+   "news_time": "2026-12-02 16:56",
+   "reason_skipped": "Market rejecting: +2.6%, above VWAP"
+  },
+  {
+   "symbol": "UPL",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Board 8 Dec to consider preferential equity issue, size undisclosed",
+   "news_time": "2026-12-03 08:59",
+   "reason_skipped": "No size; price mid-range, no reaction"
+  },
+  {
+   "symbol": "ETERNAL",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Opens 'Ether' AI platform to enterprises; Jefferies Buy TP 430",
+   "news_time": "2026-12-02 20:34",
+   "reason_skipped": "No financials"
+  },
+  {
+   "symbol": "RELIANCE",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Jio Platforms-Accenture 50:50 AI JV, $480m initial",
+   "news_time": "2026-12-02 18:00",
+   "reason_skipped": "Immaterial to Reliance value; below VWAP"
+  },
+  {
+   "symbol": "BPCL",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Confirms Aramco talks for Andhra refinery; Moody's flags leverage",
+   "news_time": "2026-12-02 12:59",
+   "reason_skipped": "Stale, traded 2 Dec (-3.85%)"
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "JP Morgan Overweight TP 2,076 on Nov cargo +22%",
+   "news_time": "2026-12-03 08:01",
+   "reason_skipped": "Reiteration on known data; flat"
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "HDFC Sec Add TP 1,750; SEBI extends Tata Steel DPS deadline to 8 Dec",
+   "news_time": "2026-12-03 08:01",
+   "reason_skipped": "Upgrades traded 2 Dec; near low"
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "direction": "NONE",
+   "news_type": "management",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "KMP/SMP change filings; content not found",
+   "news_time": "2026-12-02 19:09",
+   "reason_skipped": "Content unknown; likely succession already known"
+  },
+  {
+   "symbol": "IDFCFIRSTB",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "against",
+   "headline": "Board 4 Dec fund raise, Rs 6-8k cr reported",
+   "news_time": "2026-12-02 15:30",
+   "reason_skipped": "Known before window; dilution flagged earlier"
+  },
+  {
+   "symbol": "LT",
+   "direction": "UP",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "'Major' Bengaluru airport T2 order Rs 5-10k cr",
+   "news_time": "2026-12-02 15:39",
+   "reason_skipped": "~1-2% of order book; traded 2 Dec"
+  },
+  {
+   "symbol": "PAYTM",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Resilient block 1.98% at Rs 1,761.6 done; 60-day lock-up",
+   "news_time": "2026-12-02 18:36",
+   "reason_skipped": "Stale, overhang already traded"
+  },
+  {
+   "symbol": "NTPC",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Technical services pact with South Africa's Eskom",
+   "news_time": "2026-12-02 21:41",
+   "reason_skipped": "Immaterial"
+  },
+  {
+   "symbol": "INDIANB",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "AA+ rating on additional Rs 1,500 cr AT1 bonds",
+   "news_time": "2026-12-02 21:33",
+   "reason_skipped": "Routine"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "direction": "NONE",
+   "news_type": "management",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "VP Financial Control resigns; SEBI extends APL offer DPS to 8 Dec",
+   "news_time": "2026-12-02 20:28",
+   "reason_skipped": "Noise"
+  }
+ ]
+}
