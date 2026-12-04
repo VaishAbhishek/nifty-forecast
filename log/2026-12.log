@@ -888,3 +888,11 @@
 2026-12-04T09:30:32+05:30 momentum snap 0930: 218 stocks
 2026-12-04T09:31:28+05:30 momentum dossier 0930: 37 stocks, 0 errors
 2026-12-04T09:32:04+05:30 momentum filings: nse_rss ok 195, nse_api FAILED, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-04T09:34:04+05:30 momentum filings: nse_rss ok 195, nse_api FAILED, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-04T09:35:35+05:30 momentum watch: CANCELLED APLAPOLLO DOWN: 1578.50 broke the other side of the range (1577.00) first. No trade.
+2026-12-04T09:36:03+05:30 momentum filings: nse_rss ok 195, nse_api FAILED, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-04T09:38:05+05:30 momentum filings: nse_rss ok 195, nse_api FAILED, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-04T09:40:02+05:30 momentum filings: nse_rss ok 195, nse_api FAILED, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-04T09:42:03+05:30 momentum filings: nse_rss ok 196, nse_api FAILED, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-04T09:44:05+05:30 momentum filings: nse_rss ok 196, nse_api FAILED, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-04T09:45:03+05:30 momentum snap 0945: 218 stocks
