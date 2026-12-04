@@ -62,14 +62,14 @@
  "momentum_dossier": {
   "checks": [
    {
-    "detail": "1030: 36 stocks, 0 errors",
+    "detail": "1130: 36 stocks, 0 errors",
     "name": "stocks",
     "ok": true
    }
   ],
   "code": "619c492dfc",
   "ok": true,
-  "ts": "2026-12-04T10:31:27+05:30"
+  "ts": "2026-12-04T11:31:28+05:30"
  },
  "momentum_eod": {
   "checks": [
@@ -136,7 +136,7 @@
   "matched": 9,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-04T11:30:02+05:30"
+  "ts": "2026-12-04T11:32:04+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
