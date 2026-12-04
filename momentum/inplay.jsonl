@@ -104,3 +104,13 @@
 {"atr": 83.76, "date": "2026-12-03", "direction": "DOWN", "or_high": 3463.2, "or_low": 3429.5, "relvol": 3.7, "rules_version": 3, "symbol": "TRENT", "trade": {"entry": 3429.5, "entry_i": 0, "exit_i": 369, "r": -0.46, "status": "closed"}}
 {"atr": 17.94, "date": "2026-12-03", "direction": "DOWN", "or_high": 565.55, "or_low": 549.6, "relvol": 3.4, "rules_version": 3, "symbol": "UPL", "trade": {"entry": 549.6, "entry_i": 74, "exit_i": 171, "r": -1.0, "status": "stopped"}}
 {"atr": 134.26, "date": "2026-12-03", "direction": "UP", "or_high": 3428.5, "or_low": 3336.8, "relvol": 3.4, "rules_version": 3, "symbol": "ENRIN", "trade": {"entry": 3428.5, "entry_i": 0, "exit_i": 369, "r": -0.11, "status": "closed"}}
+{"atr": 7.09, "date": "2026-12-04", "direction": "DOWN", "or_high": 194.45, "or_low": 191.44, "relvol": 5.9, "rules_version": 3, "symbol": "CROMPTON", "trade": null}
+{"atr": 113.77, "date": "2026-12-04", "direction": "DOWN", "or_high": 1577.0, "or_low": 1552.0, "relvol": 5.6, "rules_version": 3, "symbol": "APLAPOLLO", "trade": null}
+{"atr": 135.76, "date": "2026-12-04", "direction": "DOWN", "or_high": 3739.0, "or_low": 3680.0, "relvol": 5.1, "rules_version": 3, "symbol": "KEI", "trade": null}
+{"atr": 13.86, "date": "2026-12-04", "direction": "DOWN", "or_high": 337.75, "or_low": 332.15, "relvol": 4.5, "rules_version": 3, "symbol": "KARURVYSYA", "trade": null}
+{"atr": 118.35, "date": "2026-12-04", "direction": "UP", "or_high": 3873.4, "or_low": 3760.1, "relvol": 4.0, "rules_version": 3, "symbol": "TATAELXSI", "trade": null}
+{"atr": 422.17, "date": "2026-12-04", "direction": "DOWN", "or_high": 13139.0, "or_low": 12682.0, "relvol": 3.4, "rules_version": 3, "symbol": "DIXON", "trade": null}
+{"atr": 9.75, "date": "2026-12-04", "direction": "DOWN", "or_high": 224.8, "or_low": 218.44, "relvol": 3.3, "rules_version": 3, "symbol": "CUB", "trade": null}
+{"atr": 2.37, "date": "2026-12-04", "direction": "DOWN", "or_high": 86.61, "or_low": 85.13, "relvol": 3.2, "rules_version": 3, "symbol": "IDFCFIRSTB", "trade": null}
+{"atr": 139.09, "date": "2026-12-04", "direction": "DOWN", "or_high": 5655.5, "or_low": 5560.0, "relvol": 3.2, "rules_version": 3, "symbol": "INDIGO", "trade": null}
+{"atr": 139.45, "date": "2026-12-04", "direction": "DOWN", "or_high": 2951.0, "or_low": 2837.0, "relvol": 3.1, "rules_version": 3, "symbol": "KAYNES", "trade": null}
