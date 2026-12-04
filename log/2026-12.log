@@ -882,3 +882,7 @@
 2026-12-04T09:21:34+05:30 momentum watch: ENTRY CUB DOWN: 218.33 broke the opening range 218.44. Stop 224.80, book half at 205.72 (2R).
 2026-12-04T09:22:02+05:30 momentum filings: nse_rss ok 194, nse_api FAILED, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
 2026-12-04T09:24:05+05:30 momentum filings: nse_rss ok 195, nse_api FAILED, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-04T09:26:03+05:30 momentum filings: nse_rss ok 195, nse_api FAILED, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-04T09:28:05+05:30 momentum filings: nse_rss ok 195, nse_api FAILED, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-04T09:30:03+05:30 momentum filings: nse_rss ok 195, nse_api FAILED, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-04T09:30:32+05:30 momentum snap 0930: 218 stocks
