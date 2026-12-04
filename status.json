@@ -117,7 +117,7 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "785 items",
+    "detail": "796 items",
     "name": "nse_rss",
     "ok": true
    },
@@ -134,9 +134,9 @@
   ],
   "code": "619c492dfc",
   "matched": 21,
-  "new": 1,
+  "new": 0,
   "ok": true,
-  "ts": "2026-12-04T13:32:03+05:30"
+  "ts": "2026-12-04T13:58:03+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
@@ -234,7 +234,7 @@
   ],
   "code": "619c492dfc",
   "ok": true,
-  "ts": "2026-12-04T13:30:02+05:30"
+  "ts": "2026-12-04T13:55:02+05:30"
  },
  "morning": {
   "checks": [
