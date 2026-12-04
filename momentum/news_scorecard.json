@@ -145,26 +145,26 @@
  },
  "rules": "news-1",
  "seen": {
-  "alpha_1d": -0.07,
-  "hit_1d": 42.0,
-  "hit_hi": 51.0,
-  "hit_lo": 34.0,
-  "n": 85,
-  "n_3d": 13,
+  "alpha_1d": -0.04,
+  "hit_1d": 46.0,
+  "hit_hi": 54.0,
+  "hit_lo": 38.0,
+  "n": 111,
+  "n_3d": 34,
   "n_5d": 0,
-  "ret_1d": -0.07,
-  "ret_3d": 1.39,
+  "ret_1d": -0.06,
+  "ret_3d": 0.17,
   "ret_5d": null,
   "size_hit": null,
   "trade_r": null
  },
- "sessions": 4,
+ "sessions": 5,
  "speed_filings": {
-  "continued_pct": 49.0,
-  "market_hours_n": 37,
+  "continued_pct": 45.0,
+  "market_hours_n": 45,
   "median_lag_min": 1.9,
-  "median_share_gone": 0.14,
-  "n": 106
+  "median_share_gone": 0.12,
+  "n": 125
  },
  "speed_picks": {
   "median_report_lag_min": 887.0,
@@ -172,5 +172,5 @@
   "move_before_report": 3.35,
   "n": 1
  },
- "updated": "2026-12-03T16:06:08+05:30"
+ "updated": "2026-12-04T16:06:15+05:30"
 }

@@ -1,16 +1,16 @@
 # News picks scorecard (news-1)
 
-Sessions: 4. Moves are measured in the pick's direction from the minute the report was published. Seen-not-picked items with a direction are the control group: if they do as well as the picks, the judgement adds nothing. Do not judge a group before about 30 entries.
+Sessions: 5. Moves are measured in the pick's direction from the minute the report was published. Seen-not-picked items with a direction are the control group: if they do as well as the picks, the judgement adds nothing. Do not judge a group before about 30 entries.
 
 | Group | n | Right on day 1 (90% range) | Day 1 | Day 1 vs Nifty | Day 3 | Day 5 | Size reached |
 |---|---|---|---|---|---|---|---|
 | Picks | 1 | 0% (0-73) | -0.12% | -0.07% | - | - | 0% |
-| Seen, not picked | 85 | 42% (34-51) | -0.07% | -0.07% | +1.39% | - | - |
+| Seen, not picked | 111 | 46% (38-54) | -0.06% | -0.04% | +0.17% | - | - |
 
 ## Speed
 
 News picks with a news time: 1. Average move in the pick's direction from the news to the report: +3.35%; from the report to the close: -0.12%. Median minutes from news to report: 887.
-Material filings measured: 106 (37 in market hours). Median minutes from filing to our capture (market hours): 2. Median share of the day's move already done when we saw it: 0.14. The move kept going after we saw it: 49% of the time.
+Material filings measured: 125 (45 in market hours). Median minutes from filing to our capture (market hours): 2. Median share of the day's move already done when we saw it: 0.12. The move kept going after we saw it: 45% of the time.
 
 ## By run
 
