@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-04",
+ "generated": "11:33",
+ "rules_version": "news-1",
+ "run": "1130",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "FEDERALBNK",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "high",
+   "priced_in": "partly",
+   "agreement": "price yes",
+   "headline": "RBI hikes repo 50bp to 6.00% vs 25bp expected; GDP forecast raised to 7.5%",
+   "news_time": "2026-12-04 10:04",
+   "reason_skipped": "Sector reaction to RBI (Pvt Bank +1.9%); no stock-specific cause; +1.19%, vs_vwap +0.54, range_pos 0.76, move 0.39 ATR; no specific edge beyond 10:30 view."
+  },
+  {
+   "symbol": "BANKBARODA",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "high",
+   "priced_in": "partly",
+   "agreement": "price yes",
+   "headline": "RBI hikes repo 50bp to 6.00% vs 25bp expected; GDP forecast raised to 7.5%",
+   "news_time": "2026-12-04 10:04",
+   "reason_skipped": "PSU bank reaction to RBI; +2.64%, range_pos 0.94, above VWAP; macro-driven, no stock-specific edge; Governor presser pending."
+  },
+  {
+   "symbol": "INDIANB",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "high",
+   "priced_in": "partly",
+   "agreement": "price yes",
+   "headline": "RBI hikes repo 50bp to 6.00% vs 25bp expected; GDP forecast raised to 7.5%",
+   "news_time": "2026-12-04 10:04",
+   "reason_skipped": "PSU bank reaction to RBI; +2.48%, range_pos 0.89; no stock-specific cause found."
+  },
+  {
+   "symbol": "RBLBANK",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "high",
+   "priced_in": "partly",
+   "agreement": "price yes",
+   "headline": "RBI hikes repo 50bp to 6.00% vs 25bp expected; GDP forecast raised to 7.5%",
+   "news_time": "2026-12-04 10:04",
+   "reason_skipped": "Sector reaction to RBI; +2.82%, range_pos 0.89; no stock-specific cause found."
+  },
+  {
+   "symbol": "AUBANK",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "high",
+   "priced_in": "yes",
+   "agreement": "weak",
+   "headline": "RBI hikes repo 50bp to 6.00% vs 25bp expected; GDP forecast raised to 7.5%",
+   "news_time": "2026-12-04 10:04",
+   "reason_skipped": "Rebound from pre-policy dip; day -0.35%, at VWAP (+0.13); no cause beyond sector."
+  },
+  {
+   "symbol": "ABCAPITAL",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "high",
+   "priced_in": "partly",
+   "agreement": "price yes",
+   "headline": "RBI hikes repo 50bp to 6.00% vs 25bp expected; GDP forecast raised to 7.5%",
+   "news_time": "2026-12-04 10:04",
+   "reason_skipped": "+2.16%, range_pos 0.93, vs_vwap +1.89; financials bid after RBI; no stock-specific cause found."
+  },
+  {
+   "symbol": "PNBHOUSING",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "high",
+   "priced_in": "yes",
+   "agreement": "contrary to news",
+   "headline": "RBI hikes repo 50bp to 6.00% vs 25bp expected; GDP forecast raised to 7.5%",
+   "news_time": "2026-12-04 10:04",
+   "reason_skipped": "+4.81% (1.55 ATR) on a hike negative for HFCs; only a generic sector blog (Univest) mentions it; no stock-specific cause; stretched fade candidate, not a pick."
+  },
+  {
+   "symbol": "PRESTIGE",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "high",
+   "priced_in": "yes",
+   "agreement": "contrary to news",
+   "headline": "RBI hikes repo 50bp to 6.00% vs 25bp expected; GDP forecast raised to 7.5%",
+   "news_time": "2026-12-04 10:04",
+   "reason_skipped": "Realty short-cover from -3.1% sector low; +1.58%, range_pos 0.98, fut OI +5.6%; no stock-specific cause found; rebound against news."
+  },
+  {
+   "symbol": "CHOLAFIN",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "high",
+   "priced_in": "partly",
+   "agreement": "weak",
+   "headline": "RBI hikes repo 50bp to 6.00% vs 25bp expected; GDP forecast raised to 7.5%",
+   "news_time": "2026-12-04 10:04",
+   "reason_skipped": "Recovered to -1.17%, above VWAP (+0.51), range_pos 0.62; reaction fading; no stock-specific cause."
+  },
+  {
+   "symbol": "TECHM",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no",
+   "headline": "Tech Mahindra plan of merger of wholly owned subsidiaries",
+   "news_time": "2026-12-04 10:26",
+   "reason_skipped": "Merger of wholly owned subsidiaries (immaterial); stock was +2.85% before the filing on an IT sector rally; vs_vwap +0.19."
+  }
+ ]
+}
