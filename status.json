@@ -117,7 +117,7 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "191 items",
+    "detail": "194 items",
     "name": "nse_rss",
     "ok": true
    },
@@ -136,7 +136,7 @@
   "matched": 1,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-04T09:10:06+05:30"
+  "ts": "2026-12-04T09:20:06+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
@@ -239,17 +239,17 @@
  "morning": {
   "checks": [
    {
-    "detail": "781 days to 2026-12-02",
+    "detail": "781 days to 2026-12-03",
     "name": "upstox_history",
     "ok": true
    },
    {
-    "detail": "25779.85 via quote",
+    "detail": "25677.65 via quote",
     "name": "open_price",
     "ok": true
    },
    {
-    "detail": "16.1",
+    "detail": "15.31",
     "name": "vix",
     "ok": true
    },
@@ -259,7 +259,7 @@
     "ok": true
    },
    {
-    "detail": "{'expiry': '2026-12-08', 'atm_strike': 25800.0, 'straddle': 344.8, 'pcr': 0.68, 'sessions_left': 4, 'implied_day_move': ",
+    "detail": "{'expiry': '2026-12-08', 'atm_strike': 25700.0, 'straddle': 362.7, 'pcr': 0.76, 'sessions_left': 3, 'implied_day_move': ",
     "name": "options",
     "ok": true
    },
@@ -269,14 +269,14 @@
     "ok": true
    },
    {
-    "detail": "43 headlines, 19 drivers, 8 sources",
+    "detail": "37 headlines, 15 drivers, 7 sources",
     "name": "news",
     "ok": true
    },
    {
-    "detail": "TimeoutError for https://api.openai.com/v1/chat/completions: The read operation timed out",
+    "detail": "openai/gpt-5-mini",
     "name": "llm",
-    "ok": false
+    "ok": true
    },
    {
     "detail": "",
@@ -290,62 +290,62 @@
     "error": null,
     "items": 50,
     "name": "ET Markets",
-    "newest_h": 0.3,
+    "newest_h": 0.6,
     "ok": true
    },
    {
     "error": null,
     "items": 50,
     "name": "ET Stocks",
-    "newest_h": 0.3,
+    "newest_h": 0.6,
     "ok": true
    },
    {
     "error": null,
     "items": 100,
     "name": "Moneycontrol (via Google News)",
-    "newest_h": 0.6,
+    "newest_h": 0.2,
     "ok": true
    },
    {
     "error": null,
     "items": 35,
     "name": "Mint Markets",
-    "newest_h": 0.5,
+    "newest_h": 0.4,
     "ok": true
    },
    {
-    "error": null,
-    "items": 35,
+    "error": "HTTP 403 for https://www.business-standard.com/rss/markets-106.rss: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't h",
+    "items": 0,
     "name": "Business Standard Markets",
-    "newest_h": 1.1,
-    "ok": true
+    "newest_h": null,
+    "ok": false
    },
    {
     "error": null,
     "items": 100,
     "name": "Google News: Nifty",
-    "newest_h": 0.0,
+    "newest_h": 0.1,
     "ok": true
    },
    {
     "error": null,
     "items": 21,
     "name": "Google News: FII DII",
-    "newest_h": 1.0,
+    "newest_h": 2.4,
     "ok": true
    },
    {
     "error": null,
     "items": 100,
     "name": "Google News: global cues",
-    "newest_h": 0.8,
+    "newest_h": 0.2,
     "ok": true
    }
   ],
   "ok": true,
-  "seconds": 93.4,
-  "ts": "2026-12-03T09:17:35+05:30",
+  "seconds": 69.0,
+  "ts": "2026-12-04T09:17:10+05:30",
   "verdict": "NO_TRADE"
  },
  "recheck": {
