@@ -1,0 +1,290 @@
+{
+ "f30_high": 25699.6,
+ "f30_low": 25567.3,
+ "f30_range": 132.29999999999927,
+ "last": 25594.05,
+ "levels": {
+  "dist20_pct": 1.56,
+  "hi20": 26150.55,
+  "hi5": 26150.55,
+  "lo20": 24296.3,
+  "lo5": 25480.75,
+  "pdc": 25648.5,
+  "pdh": 25820.0,
+  "pdl": 25480.75,
+  "pivot": 25649.75,
+  "r1": 25818.75,
+  "r2": 25989.0,
+  "s1": 25479.5,
+  "s2": 25310.5
+ },
+ "move_pct": -0.32557496499875255,
+ "move_pts": -83.60000000000218,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Technical Forecast : - Nifty ends flat amid volatility by Prabhudas Liladhar Ltd"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Iranian Oil Is Trickling Through the U.S. Blockade of Hormuz"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex climbs 164 points to 83,532 in early trade, Nifty up 24 points to 25,672"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Jio Platforms shares may rally up to 28% as global brokerages bet on tariff hikes, broadband growth"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: Nifty",
+   "title": "Integris Medtech IPO review: Brokerages mixed on investment outlook"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Max Healthcare among 6 stocks showing White Marubozu Pattern"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Quote on Nifty 03rd December 2026 from Vatsal Bhuva, Technical Analyst at LKP Securities"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "The broader market outperformed the benchmark, with the Nifty Midcap 100 - ICICI Direct"
+  },
+  {
+   "label": {
+    "catalyst": "rbi",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Rupee opens flat at 92.95 as market awaits RBI rate decision"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Vedanta Aluminium Metal among 3 stocks closing below VWAP"
+  },
+  {
+   "label": {
+    "catalyst": "rbi",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "10-year yield climbs to 7.36% ahead of RBI policy decision"
+  },
+  {
+   "label": {
+    "catalyst": "rbi",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Rupee flat at 92.95 against dollar ahead of RBI monetary policy decision"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "F&O Quote - Live FNO BSE/NSE Quote, Nifty Quotes, Indian Stock Market BSE/NSE Price Increase, Chart, Open Interest Analysis"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "Brainbees Solutions among 5 stocks showing RSI Trending Up"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": -0.25,
+ "open": 25677.65,
+ "or_high": 25699.6,
+ "or_low": 25567.3,
+ "orb": 0,
+ "p_n": 231,
+ "p_range_morning": 0.466,
+ "p_range_new": 0.342,
+ "range_so_far": 132.29999999999927,
+ "reason": "the morning call was to stand aside; this update is information only",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 853.3,
+    "name": "HDFC Bank",
+    "pct": -1.01
+   },
+   {
+    "last": 1330.9,
+    "name": "Reliance",
+    "pct": -0.36
+   },
+   {
+    "last": 1640.4,
+    "name": "ICICI Bank",
+    "pct": -0.16
+   },
+   {
+    "last": 1174.0,
+    "name": "Infosys",
+    "pct": 1.93
+   },
+   {
+    "last": 2062.4,
+    "name": "Bharti Airtel",
+    "pct": 0.41
+   },
+   {
+    "last": 2547.5,
+    "name": "TCS",
+    "pct": 1.9
+   },
+   {
+    "last": 4125.0,
+    "name": "L&T",
+    "pct": -0.12
+   },
+   {
+    "last": 299.9,
+    "name": "ITC",
+    "pct": 0.3
+   },
+   {
+    "last": 1115.5,
+    "name": "SBI",
+    "pct": -0.04
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 63100.2,
+    "name": "Bank",
+    "pct": -0.28
+   },
+   {
+    "last": 28519.9,
+    "name": "Financials",
+    "pct": -0.33
+   },
+   {
+    "last": 32953.5,
+    "name": "IT",
+    "pct": 2.03
+   },
+   {
+    "last": 28042.55,
+    "name": "Auto",
+    "pct": -0.31
+   },
+   {
+    "last": 30009.1,
+    "name": "Pharma",
+    "pct": 0.4
+   },
+   {
+    "last": 11784.1,
+    "name": "Metal",
+    "pct": -0.34
+   },
+   {
+    "last": 49036.8,
+    "name": "FMCG",
+    "pct": 0.48
+   },
+   {
+    "last": 37019.35,
+    "name": "Energy",
+    "pct": -0.64
+   },
+   {
+    "last": 944.1,
+    "name": "Realty",
+    "pct": -1.02
+   }
+  ]
+ },
+ "status": "STILL NO TRADE",
+ "vix_morning": 15.69,
+ "vix_now": 15.71
+}
