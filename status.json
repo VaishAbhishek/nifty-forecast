@@ -62,14 +62,14 @@
  "momentum_dossier": {
   "checks": [
    {
-    "detail": "1230: 33 stocks, 0 errors",
+    "detail": "1330: 33 stocks, 0 errors",
     "name": "stocks",
     "ok": true
    }
   ],
   "code": "619c492dfc",
   "ok": true,
-  "ts": "2026-12-07T12:31:26+05:30"
+  "ts": "2026-12-07T13:31:26+05:30"
  },
  "momentum_eod": {
   "checks": [
@@ -117,7 +117,7 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "410 items",
+    "detail": "411 items",
     "name": "nse_rss",
     "ok": true
    },
@@ -136,7 +136,7 @@
   "matched": 22,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-07T13:30:02+05:30"
+  "ts": "2026-12-07T13:32:04+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
