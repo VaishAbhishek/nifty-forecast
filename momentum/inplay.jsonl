@@ -114,3 +114,10 @@
 {"atr": 2.37, "date": "2026-12-04", "direction": "DOWN", "or_high": 86.61, "or_low": 85.13, "relvol": 3.2, "rules_version": 3, "symbol": "IDFCFIRSTB", "trade": {"entry": 85.13, "entry_i": 27, "exit_i": 55, "r": -1.0, "status": "stopped"}}
 {"atr": 139.09, "date": "2026-12-04", "direction": "DOWN", "or_high": 5655.5, "or_low": 5560.0, "relvol": 3.2, "rules_version": 3, "symbol": "INDIGO", "trade": {"entry": 5560.0, "entry_i": 0, "exit_i": 369, "r": -0.04, "status": "closed"}}
 {"atr": 139.45, "date": "2026-12-04", "direction": "DOWN", "or_high": 2951.0, "or_low": 2837.0, "relvol": 3.1, "rules_version": 3, "symbol": "KAYNES", "trade": {"entry": 2837.0, "entry_i": 0, "exit_i": 369, "r": 0.79, "status": "closed"}}
+{"atr": 4.1, "date": "2026-12-07", "direction": "DOWN", "or_high": 198.5, "or_low": 193.31, "relvol": 7.6, "rules_version": 3, "symbol": "GAIL", "trade": null}
+{"atr": 124.93, "date": "2026-12-07", "direction": "UP", "or_high": 3959.0, "or_low": 3812.0, "relvol": 7.3, "rules_version": 3, "symbol": "TATAELXSI", "trade": null}
+{"atr": 11.99, "date": "2026-12-07", "direction": "UP", "or_high": 416.4, "or_low": 407.6, "relvol": 5.4, "rules_version": 3, "symbol": "RBLBANK", "trade": null}
+{"atr": 10.62, "date": "2026-12-07", "direction": "UP", "or_high": 278.0, "or_low": 268.65, "relvol": 3.8, "rules_version": 3, "symbol": "MANAPPURAM", "trade": null}
+{"atr": 16.14, "date": "2026-12-07", "direction": "UP", "or_high": 530.8, "or_low": 511.0, "relvol": 3.7, "rules_version": 3, "symbol": "KPITTECH", "trade": null}
+{"atr": 6.6, "date": "2026-12-07", "direction": "DOWN", "or_high": 343.6, "or_low": 338.0, "relvol": 3.7, "rules_version": 3, "symbol": "PETRONET", "trade": null}
+{"atr": 10.99, "date": "2026-12-07", "direction": "UP", "or_high": 218.35, "or_low": 213.43, "relvol": 3.1, "rules_version": 3, "symbol": "CUB", "trade": null}
