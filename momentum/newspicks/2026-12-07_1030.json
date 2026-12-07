@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-07",
+ "generated": "10:33",
+ "rules_version": "news-1",
+ "run": "1030",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "COROMANDEL",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "no cause",
+   "headline": "Unusual move +1.85% in 30 min to 1994 at 10:00 on 5.4x volume pace; no filing, no news, broker note, block deal or policy trigger found (only PARADEEP +2.4% among fertiliser peers)",
+   "news_time": "",
+   "reason_skipped": "No cause found; at 10:30 last 1981.6 is below VWAP 1987.3 and off the 2003 high (range_pos 0.58), move fading; not a momentum pick, fade not confirmed"
+  },
+  {
+   "symbol": "TECHM",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "n/a",
+   "headline": "Tech Mahindra investor presentation filed",
+   "news_time": "2026-12-07 09:43",
+   "reason_skipped": "Immaterial filing; stock's gain is part of IT-wide rally (rotation after Nasdaq -2.4% Friday)"
+  }
+ ]
+}
