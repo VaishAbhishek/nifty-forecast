@@ -1,0 +1,417 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-07T21:06:28+05:30",
+ "events": [
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "all day",
+   "detail": "Tue 8 Dec is a normal NSE trading day; only December holiday is 25 Dec (confirmed).",
+   "source": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+  },
+  {
+   "symbol": null,
+   "type": "results",
+   "time": "n/a",
+   "detail": "No F&O company results found for 8-11 Dec (off-season). Not fully verified: Trendlyne/NSE calendars returned no data.",
+   "source": "https://alfafinder.com/market/board-meetings"
+  },
+  {
+   "symbol": "UPL",
+   "type": "board_meeting",
+   "time": "unknown; analyst call 16:00 IST",
+   "detail": "Board considers equity raise via preferential/private placement/share swap (confirmed, filed 3 Dec). CNBC-TV18: possibly PE preferential issue tied to revising the two-company restructuring that minorities objected to.",
+   "source": "https://www.tradingview.com/news/reuters.com,2026-12-03:newsml_RSC7378Fa:0-reg-upl-limited-intimation-of-board-meeting-held-on-dec-8-2026/"
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "type": "other",
+   "time": "by 8 Dec",
+   "detail": "SEBI-extended deadline for Tata Steel's detailed public statement of the 26% open offer at Rs 2,301.40 (max Rs 16,756 cr). Not published as of ~21:00 IST 7 Dec.",
+   "source": "https://www.tradingview.com/news/moodys:3233db6903e76:0-sebi-grants-tata-steel-extension-till-december-8-for-detailed-public-statement-on-apl-apollo-tubes-open-offer/"
+  },
+  {
+   "symbol": "AUBANK",
+   "type": "other",
+   "time": "open from 7 Dec evening",
+   "detail": "QIP live: up to Rs 6,000 cr. Floor reported as Rs 992.25 (multibagg 17:07, PSU Connect) vs Rs 950 (Business Standard 19:49) - unreconciled. Lead managers Motilal Oswal, Jefferies, JPMorgan.",
+   "source": "https://www.business-standard.com/markets/news/au-small-finance-bank-launches-6-000-crore-qip-to-strengthen-capital-base-126120701236_1.html"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "Tue 8 Dec 15:30",
+   "detail": "Nifty weekly expiry (aggregator-confirmed). Sensex weekly Thu 10 Dec. Monthly stock F&O Tue 29 Dec.",
+   "source": "https://www.quantsapp.com/expiry-today"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "Tue 8 Dec ~09:00 IST",
+   "detail": "RBA decision; hold at 4.85% ~fully priced. Also 8 Dec: China Nov trade, German IP, US Oct trade balance.",
+   "source": "https://www.newsquawk.com/content/research_sheets/production/original/000/042/823/Week_in_Focus__December_7_11th_2026___Highlights_Include__FOMC__US_CPI__RBA__RBNZ__SNB__BoC_and_UK_GDP__1_.pdf"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "Thu 10 Dec 00:30 IST",
+   "detail": "FOMC decision (8-9 Dec): 25bp HIKE to 4.00-4.25% expected (Reuters poll 93/93; FedWatch ~95%). Presser ~01:00 IST. BoC Wed 9 Dec ~20:15 IST (25bp hike 92% priced); RBNZ 9 Dec hike 88% priced; SNB Thu 10 Dec ~14:00 IST hold.",
+   "source": "https://thursdaytimes.com/2026/12/07/news/economy/fed-expected-raise-rates-quarter-point-9-december/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "Thu 10 Dec 19:00 IST",
+   "detail": "US Nov CPI: consensus headline 0.0% m/m, 3.7% y/y; core 0.2% m/m, 2.9% y/y.",
+   "source": "https://in.investing.com/news/stock-market-news/investingcoms-stocks-to-watch-in-the-week-ahead-december-711-2026-5742014"
+  },
+  {
+   "symbol": "PATANJALI",
+   "type": "ex_date",
+   "time": "Fri 11 Dec",
+   "detail": "Ex/record date for Rs 1.25 second interim dividend (confirmed). No other F&O ex-dates 8-11 Dec found.",
+   "source": "https://www.kotakneo.com/news/market-news/upcoming-dividend-stock-split-bonus-issue-record-dates-next-week-dec-7-11-jojo-ckk-retail-patanjali-foods/"
+  },
+  {
+   "symbol": null,
+   "type": "monthly_data",
+   "time": "Sat 12 Dec (usually 16:00 IST)",
+   "detail": "India Nov CPI (prior Oct 6.09%); market reacts Mon 14 Dec. IIP on 28 Dec; PLFS monthly 15 Dec.",
+   "source": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf"
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "type": "index_change",
+   "time": "effective Mon 21 Dec",
+   "detail": "Sensex: SHRIRAMFIN in, TRENT out; Sensex 50: DIVISLAB in, WIPRO out; BSE 100 adds MCX, VMM, LAURUSLABS, BHEL, GVT&D, drops PNB, GODREJCP, SRF, SHREECEM, HAVELLS (confirmed, 20 Nov). No NSE Nifty 50 Dec change found.",
+   "source": "https://www.kotakneo.com/news/market-news/bse-sensex-reshuffle-shriram-finance-replaces-trent-21-december/"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "7 Dec evening",
+   "detail": "Unverified report (Business Upturn headline only): government weighing a cut in STT on cash-delivery trades. Rumour.",
+   "source": "https://businessupturn.com/finance/stock-market/stocks-to-watch-lg-electronics-india-fortis-healthcare-wockhardt-au-small-finance-bank-chemplast-sanmar-in-focus/"
+  }
+ ],
+ "expectations": [
+  {
+   "symbol": "FORTIS",
+   "reports": "not results - 7 Dec board approved acquisition + promoter fund-raise (Q2 FY27 was 5 Nov)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Kotak Neo",
+     "url": "https://www.kotakneo.com/news/stocks/fortis-healthcare-announces-rs-2182-crore-gleneagles-india-acquisition-and-rs-2000-crore-fundraising/",
+     "published": "2026-12-07 17:04 IST"
+    },
+    {
+     "name": "Univest analyst review",
+     "url": "https://univest.in/blogs/fortis-healthcare-analyst-review",
+     "published": "2026-12-02"
+    }
+   ],
+   "watch": "Pricing vs Rs 839/850 issue prices, ~6.4% dilution, minority vote on related-party deal, debt cut Rs 1,325 cr.",
+   "valuation": "TTM P/E ~58x, EV/EBITDA ~30x (MarketsMojo 6 Nov); 5-yr avg not found.",
+   "analysts": "ICICI Sec Buy TP 1,075; PL Buy; count and average target not found.",
+   "holdings": "Sep-26 qtr: promoter flat 31.17%; FII -2.00pp to 23.20%; MF +1.13pp to 26.94%.",
+   "past_reactions": "Q2 FY27 (6 Nov) -6.6%; earlier three not found."
+  },
+  {
+   "symbol": "UPL",
+   "reports": "NEXT board meeting on equity raise (no results)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Kalkine",
+     "url": "https://www.kalkine.co.in/article/announcements/upl-nseupl-what-is-behind-the-board-meeting-called-for-8-december-2026",
+     "published": "2026-12-03"
+    },
+    {
+     "name": "CNBC-TV18 via TradingView",
+     "url": "https://www.tradingview.com/news/cnbctv:5576e3c27094b:0/",
+     "published": "2026-12-03"
+    }
+   ],
+   "watch": "Raise size, price vs Rs 556, allottees, any revision of restructuring/promoter stakes, debt reduction.",
+   "valuation": "TTM P/E 26.2 (Trendlyne 7 Dec); 5-yr avg and peers not found.",
+   "analysts": "Trendlyne: Buy consensus, 17 analysts; breakdown and average target not found.",
+   "holdings": "Sep-26 qtr: promoter flat 33.51%; FII -0.03pp to 42.36%; MF -0.29pp to 8.28%.",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "AUBANK",
+   "reports": "not results - QIP launched 7 Dec evening",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "multibagg",
+     "url": "https://www.multibagg.ai/market-pulse/articles/au-small-finance-bank-qip-cmxd73ybt00002nqrihvg0rie",
+     "published": "2026-12-07 17:07 IST"
+    }
+   ],
+   "watch": "Final QIP price vs floor, discount, dilution ~5.6-8.4%, long-only demand.",
+   "valuation": "not found",
+   "analysts": "not found",
+   "holdings": "Sep-26 qtr: promoter -0.07pp to 22.67%; FII +0.08pp to 36.06%; MF +0.43pp to 24.85%.",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "reports": "no results - open-offer DPS due 8 Dec",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Univest brokerage targets",
+     "url": "https://univest.in/blogs/apl-apollo-share-price-jumps-5-percent-tata-steel-revised-deal-open-offer-brokerage-targets-2-december-2026",
+     "published": "2026-12-02"
+    }
+   ],
+   "watch": "DPS timetable, tender acceptance math, gap to Rs 2,301.40 offer.",
+   "valuation": "not found",
+   "analysts": "Nuvama Buy 2,015; Centrum Buy 1,875; Equirus Add 1,791; Axis Add 1,760; avg ~1,860, all below offer.",
+   "holdings": "Sep-26 qtr: promoter -0.07pp to 28.18%; FII -0.97pp to 34.15%; MF +2.69pp to 16.83%.",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "GRASIM",
+   "reports": "not results - new insulator subsidiary 7 Dec evening",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Business Upturn",
+     "url": "https://businessupturn.com/business/corporates/grasim-forms-wholly-owned-subsidiary-aditya-birla-insulators-for-its-t-d-insulator-business/",
+     "published": "2026-12-07 19:28 IST"
+    }
+   ],
+   "watch": "Whether insulator business transfer/carve-out follows; paints losses; holdco discount.",
+   "valuation": "not found",
+   "analysts": "Choice Buy TP 3,740; ICICI Sec Buy TP 4,000; count not found.",
+   "holdings": "Sep-26 qtr: promoter +1.46pp to 45.20%; FII -0.13pp to 14.50%; MF -0.88pp to 5.50%.",
+   "past_reactions": "Q2 FY27 (13 Nov) about -2.6% intraday; earlier not found."
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "reports": "not results - romiplostim biosimilar rights deal 7 Dec 12:00",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Angel One",
+     "url": "https://angelone.in/news/stocks/zydus-lifesciences-share-price-surges-nearly-2-to-acquire-global-rights-to-richter-s-romiplostim-biosimilar",
+     "published": "2026-12-07 15:41 IST"
+    }
+   ],
+   "watch": "Undisclosed deal economics, biosimilar filing timeline.",
+   "valuation": "not found",
+   "analysts": "Choice Buy TP 1,400; count not found.",
+   "holdings": "Sep-26 qtr: promoter flat 75.01%; FII +0.16pp to 7.05%; MF +1.76pp to 6.88%.",
+   "past_reactions": "Q2 FY27 >-4% from 52-week high; earlier not found."
+  }
+ ],
+ "official": [
+  {
+   "symbol": "UNIONBANK",
+   "kind": "rating",
+   "headline": "Fitch assigns BBB- to new USD 2 bn MTN programme (new-instrument rating, not an upgrade); S&P earlier BBB/Stable on same",
+   "published": "2026-12-07 16:22 IST (filing)",
+   "url": "https://blog.perivis.com/2026/12/07/union-bank-of-india-credit-rating-update/",
+   "direction_hint": "NONE",
+   "size": "USD 2 bn MTN"
+  },
+  {
+   "symbol": "PNB",
+   "kind": "rating",
+   "headline": "CARE rating intimation - content not retrieved; likely routine reaffirmation (unverified)",
+   "published": "2026-12-07 19:41 IST",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/pnb2_07122026193607_Intimation_Rating_CARE_07122026_DS.pdf",
+   "direction_hint": "NONE",
+   "size": "not found"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "kind": "cci",
+   "headline": "European Commission clears USD 11.75 bn Organon acquisition (reported; after Indian close Fri 4 Dec, traded Mon)",
+   "published": "2026-12-04 US time",
+   "url": "https://www.marketscreener.com/news/organon-s-proposed-acquisition-by-sun-pharmaceutical-industries-cleared-by-european-commission-ce7851d2db80ff23",
+   "direction_hint": "UP",
+   "size": "USD 11.75 bn deal"
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "kind": "usfda",
+   "headline": "USFDA inspection of Ahmedabad SEZ transdermal plant (30 Nov-4 Dec) closed with nil observations (already traded)",
+   "published": "2026-12-04",
+   "url": "https://6ix.com/news/zydus-lifesciences-limited-has-informed-the-exchange-regarding-a-press-release-dated-december-04-2026-titled-usfda-inspection-concludes-at-zydus-transdermal-manufacturing-plant-at-sez-ahmedabad-with-nil-observations",
+   "direction_hint": "UP",
+   "size": "nil observations"
+  },
+  {
+   "symbol": "IDFCFIRSTB",
+   "kind": "insider",
+   "headline": "Preferential shares+warrants up to Rs 7,500 cr at Rs 84.09 to ADIA, CPP, Warburg, LIC, SBI Pension (board 4 Dec; already traded; stock fell ~4% intraday 7 Dec)",
+   "published": "2026-12-04",
+   "url": "https://www.business-standard.com/markets/news/stock-to-watch-coal-india-sun-pharma-zydus-lifesciences-spicejet-126120700081_1.html",
+   "direction_hint": "NONE",
+   "size": "Rs 7,500 cr"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "FORTIS",
+   "category": "deal+fundraise",
+   "headline": "Buys 99.2% of Gleneagles Healthcare India from promoter IHH via share swap; Rs 2,000 cr cash preferential to IHH",
+   "published": "2026-12-07 16:06-16:23 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/FORTIS_07122026160326_FINAL.pdf",
+   "substance": "Rs 2,182 cr swap (2.57 cr sh @850), EV ~Rs 2,333 cr, 6 hospitals/900 beds, FY27 EBITDA Rs 133 cr (~17.5x). Rs 2,000 cr @839; IHH 31.2%->35.4%; ~6.4% dilution.",
+   "expected_vs_actual": "Fund-raise flagged 3 Dec (+8.3% that day). New: Gleneagles swap, prices 839/850 slightly below ~Rs 875 BSE close.",
+   "context": "Up-trend, run-up +6.3% in 10d, short covering 5d; options price ~2.0% day move, usual news move 1.2%.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Hold above 860 on volume = accepted; slip toward 839-850 issue price = dilution sold.",
+   "linked": [
+    "APOLLOHOSP",
+    "MAXHEALTH"
+   ]
+  },
+  {
+   "symbol": "AUBANK",
+   "category": "fundraise",
+   "headline": "QIP of up to Rs 6,000 cr opened 7 Dec",
+   "published": "2026-12-07 17:06 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/AUBANK_07122026170327_20261207_Outcome.pdf",
+   "substance": "Up to Rs 6,000 cr (base 4,000-5,000 + greenshoe); floor Rs 992.25 per multibagg/PSU Connect vs Rs 950 per Business Standard; dilution ~5.6-8.4%.",
+   "expected_vs_actual": "Enabling approval up to Rs 7,500 cr existed; launch timing new. No consensus applicable.",
+   "context": "Mixed trend, below 200d; 5d short build-up; options ~1.8% day move; news next-day avg -0.4%.",
+   "surprise": "medium",
+   "direction_hint": "DOWN",
+   "watch_at_open": "Trades toward/below issue price on heavy volume confirms DOWN; strength above 990 rejects.",
+   "linked": [
+    "UJJIVANSFB",
+    "BANDHANBNK"
+   ]
+  },
+  {
+   "symbol": "GRASIM",
+   "category": "deal",
+   "headline": "Incorporates Aditya Birla Insulators Ltd as wholly owned subsidiary",
+   "published": "2026-12-07 19:05 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/GRASIM_07122026190517_SEintimationsigned07122026.pdf",
+   "substance": "Rs 5 lakh capital, to house T&D insulator business (Q2 FY27 revenue Rs 158 cr, EBITDA Rs 20 cr); no transfer or consideration disclosed.",
+   "expected_vs_actual": "Not expected; immaterial size vs Grasim.",
+   "context": "Mixed, at 200d; -2.7% into news, short build-up, weak buy volume (0.46); options ~1.3%.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore unless move >1.3% with volume.",
+   "linked": []
+  },
+  {
+   "symbol": "UNIONBANK",
+   "category": "rating",
+   "headline": "Fitch BBB- on new USD 2 bn MTN programme",
+   "published": "2026-12-07 16:22 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/UNIONBANK_07122026162419_Disclosure_07122026.pdf",
+   "substance": "New-instrument rating BBB- (Fitch); S&P BBB/Stable on same programme. Not an upgrade.",
+   "expected_vs_actual": "Routine; enables offshore funding.",
+   "context": "Up-trend, short build-up 5d; options ~2.0%.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No action expected.",
+   "linked": []
+  },
+  {
+   "symbol": "PNB",
+   "category": "rating",
+   "headline": "CARE rating intimation",
+   "published": "2026-12-07 19:41 IST",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/pnb2_07122026193607_Intimation_Rating_CARE_07122026_DS.pdf",
+   "substance": "Content not retrieved; likely routine reaffirmation (unverified).",
+   "expected_vs_actual": "not found",
+   "context": "Up-trend, +2.3% today, short covering; options ~2.2%.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Check filing; ignore if reaffirmation.",
+   "linked": []
+  },
+  {
+   "symbol": "UNITDSPR",
+   "category": "management",
+   "headline": "Preeti Arora resigns as non-executive director",
+   "published": "2026-12-07 19:39 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/MCDOWELL_07122026193937_SEDisclosure_07Dec2026_sd.pdf",
+   "substance": "Board-level resignation; reason and whether Diageo nominee not checked.",
+   "expected_vs_actual": "not found",
+   "context": "Up-trend, long build-up; options ~1.5%.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Only matters if reason or Diageo link emerges.",
+   "linked": []
+  },
+  {
+   "symbol": "MANAPPURAM",
+   "category": "management",
+   "headline": "Head of vigilance (senior management) resigns",
+   "published": "2026-12-07 16:25 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/MANAPPURAM_07122026162354_Reg_30_Vigilance_Head_Resignation_Final.pdf",
+   "substance": "Senior-management exit; details not retrieved.",
+   "expected_vs_actual": "not found",
+   "context": "Down-trend, 14% below 200d, weak buy volume (0.31), long build-up; options ~2.3%.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Weak open below 259 support would show governance worry.",
+   "linked": []
+  },
+  {
+   "symbol": "EICHERMOT",
+   "category": "management",
+   "headline": "Senior management appointment (Frederic ...)",
+   "published": "2026-12-07 15:54 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/EICHERMOT_07122026155450_EMLSEBIFilingAppointmentofFredericSigned07122026.pdf",
+   "substance": "SMP appointment; details not retrieved.",
+   "expected_vs_actual": "not found",
+   "context": "Up-trend; options ~1.5%.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No action expected.",
+   "linked": []
+  }
+ ],
+ "regime": "7 Dec: Nifty +0.87% to 25,921; IT +4.6% led (rebound), pharma +1.7%, metals +1.5%, PSU banks +1.1%; realty -2.0% after RBI 50bp hike; smallcaps beat; FII +684 cr, DII +3,345 cr; Dec FPI ~+12.7k cr; FII index futures 24:76 long:short; VIX 15.2.",
+ "global": "US mid-session 7 Dec: S&P -0.7%, Nasdaq -1.2%, SOX -5%, Nvidia -6.9% (10-Q delay, controls issue), Tesla -11%; Brent ~$93 (+1.8%); FOMC hike 25bp expected 10 Dec 00:30 IST; GIFT Nifty level not verified.",
+ "notes": "1) India IT rallied 4.6% against a deepening US chip/AI sell-off - check IT for giveback at open. 2) AUBANK QIP floor conflict (992.25 vs 950) and close conflict (963 dossier vs 971.80 BS) - verify NSE filing. 3) FORTIS dossier close 860.5 vs BSE 875.35 reported - refresh. 4) APLAPOLLO DPS and UPL board outcome due today. 5) PNB/UNITDSPR/MANAPPURAM/EICHERMOT filing contents not retrieved (NSE PDFs blocked). 6) No F&O results due; no consensus recorded."
+}
