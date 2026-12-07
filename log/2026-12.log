@@ -1292,3 +1292,7 @@
 2026-12-07T09:21:35+05:30 momentum watch: ENTRY RBLBANK UP: 417.35 broke the opening range 416.40. Stop 407.60, book half at 434.00 (2R).
 2026-12-07T09:22:03+05:30 momentum filings: nse_rss ok 12, nse_api ok 9, bse_api FAILED; 6 F&O matched, 0 new, 0 alerted
 2026-12-07T09:24:04+05:30 momentum filings: nse_rss ok 12, nse_api ok 9, bse_api FAILED; 6 F&O matched, 0 new, 0 alerted
+2026-12-07T09:26:03+05:30 momentum filings: nse_rss ok 12, nse_api ok 9, bse_api FAILED; 6 F&O matched, 0 new, 0 alerted
+2026-12-07T09:28:05+05:30 momentum filings: nse_rss ok 12, nse_api ok 9, bse_api FAILED; 6 F&O matched, 0 new, 0 alerted
+2026-12-07T09:30:02+05:30 momentum filings: nse_rss ok 12, nse_api ok 9, bse_api FAILED; 6 F&O matched, 0 new, 0 alerted
+2026-12-07T09:30:32+05:30 momentum snap 0930: 218 stocks
