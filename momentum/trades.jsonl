@@ -10,3 +10,4 @@
 {"date": "2026-12-03", "direction": "UP", "entry": 3428.5, "fresh": false, "news": false, "r": -0.17, "relvol": 3.4, "result": "15:00 exit", "risk": 91.7, "rules_version": 3, "stop": 3336.8, "symbol": "ENRIN", "theme": "Capital Goods"}
 {"date": "2026-12-04", "direction": "DOWN", "entry": 1552.0, "fresh": false, "news": false, "r": null, "relvol": 5.6, "result": "cancelled", "risk": 25.0, "rules_version": 3, "stop": 1577.0, "symbol": "APLAPOLLO", "theme": "Capital Goods"}
 {"date": "2026-12-04", "direction": "DOWN", "entry": 218.44, "fresh": false, "news": false, "r": 1.05, "relvol": 3.3, "result": "15:00 exit", "risk": 6.36, "rules_version": 3, "stop": 224.8, "symbol": "CUB", "theme": "Financial Services"}
+{"date": "2026-12-07", "direction": "UP", "entry": 416.4, "fresh": false, "news": false, "r": 0.08, "relvol": 5.4, "result": "15:00 exit", "risk": 8.8, "rules_version": 3, "stop": 407.6, "symbol": "RBLBANK", "theme": "Financial Services"}

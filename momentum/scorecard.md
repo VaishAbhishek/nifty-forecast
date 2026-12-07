@@ -83,11 +83,11 @@ Rules v2 (from 23 Nov 2026): the top 10 stocks at three times their usual volume
 break of the first five minutes' range in the direction of the first move, stop at the other side of the range, exit at
 the close. Rules v1 signals (stop 10% of ATR inside the range) are kept but were mostly cancelled before entry.
 
-116 signals, 81 trades, average -0.15 R, total -12.4 R.
+123 signals, 88 trades, average -0.14 R, total -12.0 R.
 
 ## 09:20 engine trades (rules v3)
 
-12 trades, 10 with a result, 5 won, total +1.4 R, average +0.14 R. Do not read much into fewer than about 30 trades.
+13 trades, 11 with a result, 6 won, total +1.5 R, average +0.14 R. Do not read much into fewer than about 30 trades.
 
 | Date | Stock | Dir | Entry | Stop | Result | R |
 |---|---|---|---|---|---|---|
@@ -103,6 +103,7 @@ the close. Rules v1 signals (stop 10% of ATR inside the range) are kept but were
 | 2026-12-03 | ENRIN | UP | 3428.5 | 3336.8 | 15:00 exit | -0.17 |
 | 2026-12-04 | APLAPOLLO | DOWN | 1552.0 | 1577.0 | cancelled | - |
 | 2026-12-04 | CUB | DOWN | 218.44 | 224.8 | 15:00 exit | +1.05 |
+| 2026-12-07 | RBLBANK | UP | 416.4 | 407.6 | 15:00 exit | +0.08 |
 
 ## What the record says about each kind of evidence
 

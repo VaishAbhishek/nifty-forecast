@@ -3,22 +3,22 @@
   "avg_alpha": null,
   "avg_alpha_10d": null,
   "avg_alpha_5d": null,
-  "avg_r": -0.15,
+  "avg_r": -0.14,
   "avg_ret": null,
   "avg_ret_10d": null,
   "avg_ret_5d": null,
   "hit": 0.0,
   "hit_10d": null,
-  "n": 116,
+  "n": 123,
   "n_10d": 0,
   "n_5d": 0,
-  "needs_for_95": 68,
+  "needs_for_95": 72,
   "opt_avg_ret": null,
   "opt_trades": 0,
   "opt_win": null,
   "right": 0,
-  "total_r": -12.36,
-  "trades": 81
+  "total_r": -11.96,
+  "trades": 88
  },
  "learned": {
   "model": null,
@@ -756,5 +756,5 @@
  },
  "rules_version": 3,
  "sessions": 4,
- "updated": "2026-12-04T16:05:01+05:30"
+ "updated": "2026-12-07T16:05:01+05:30"
 }
