@@ -2,14 +2,14 @@
  "momentum_check30": {
   "checks": [
    {
-    "detail": "218 stocks, 218 with a volume baseline, 10 in play",
+    "detail": "218 stocks, 218 with a volume baseline, 9 in play",
     "name": "quotes",
     "ok": true
    }
   ],
   "code": "619c492dfc",
   "ok": true,
-  "ts": "2026-12-04T09:47:02+05:30"
+  "ts": "2026-12-07T09:47:06+05:30"
  },
  "momentum_check5": {
   "checks": [
@@ -117,7 +117,7 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "81 items",
+    "detail": "124 items",
     "name": "nse_rss",
     "ok": true
    },
@@ -134,9 +134,9 @@
   ],
   "code": "619c492dfc",
   "matched": 7,
-  "new": 1,
+  "new": 0,
   "ok": true,
-  "ts": "2026-12-07T09:44:05+05:30"
+  "ts": "2026-12-07T09:50:06+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
@@ -234,7 +234,7 @@
   ],
   "code": "619c492dfc",
   "ok": true,
-  "ts": "2026-12-07T09:45:02+05:30"
+  "ts": "2026-12-07T09:50:06+05:30"
  },
  "morning": {
   "checks": [
@@ -356,7 +356,7 @@
     "ok": true
    },
    {
-    "detail": "{'p_range': 0.342, 'n': 231}",
+    "detail": "{'p_range': 0.199, 'n': 231}",
     "name": "first30_model",
     "ok": true
    },
@@ -369,7 +369,7 @@
   "code": "619c492dfc",
   "ok": true,
   "status": "STILL NO TRADE",
-  "ts": "2026-12-04T09:46:30+05:30"
+  "ts": "2026-12-07T09:46:18+05:30"
  },
  "score": {
   "checks": [

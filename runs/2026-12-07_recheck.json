@@ -1,0 +1,213 @@
+{
+ "f30_high": 25792.35,
+ "f30_low": 25688.4,
+ "f30_range": 103.94999999999709,
+ "last": 25790.9,
+ "levels": {
+  "dist20_pct": 1.59,
+  "hi20": 26150.55,
+  "hi5": 26150.55,
+  "lo20": 24388.05,
+  "lo5": 25457.15,
+  "pdc": 25698.9,
+  "pdh": 25802.65,
+  "pdl": 25457.15,
+  "pivot": 25652.9,
+  "r1": 25848.65,
+  "r2": 25998.4,
+  "s1": 25503.15,
+  "s2": 25307.4
+ },
+ "move_pct": 0.24876685492616676,
+ "move_pts": 64.0,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Stock Market Today: Sensex and Nifty Likely to Open Higher; GIFT Nifty Gains 60 Points, Adani and IOCL in Focus"
+  },
+  {
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex Rises 171 Points, Nifty 50 Gains 45 Points Amid Mixed Global Cues"
+  },
+  {
+   "label": {
+    "catalyst": "fed",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Sensex, Nifty open flat with modest gains as investors track global cues, Fed policy decision"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Stock Market Today: Sensex Gains 200 Points, Nifty 50 Above 25,750 Led By Banks, IT Stocks; TCS, Infosys, HCL Tech Lead"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Positive Breakout: These 7 stocks close above their 200 DMA"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Oil rises on Mideast supply concerns amid shipping incidents, Houthi-Saudi tensions"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "F&O Quote - Live FNO BSE/NSE Quote, Nifty Quotes, Indian Stock Market BSE/NSE Price Increase, Chart, Open Interest Analysis"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": -0.4,
+ "open": 25726.9,
+ "or_high": 25789.2,
+ "or_low": 25688.4,
+ "orb": 1,
+ "p_n": 231,
+ "p_range_morning": 0.454,
+ "p_range_new": 0.199,
+ "range_so_far": 103.94999999999709,
+ "reason": "the morning call was to stand aside; this update is information only",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 864.85,
+    "name": "HDFC Bank",
+    "pct": 0.32
+   },
+   {
+    "last": 1329.6,
+    "name": "Reliance",
+    "pct": -0.89
+   },
+   {
+    "last": 1657.0,
+    "name": "ICICI Bank",
+    "pct": -0.36
+   },
+   {
+    "last": 1212.1,
+    "name": "Infosys",
+    "pct": 3.48
+   },
+   {
+    "last": 2033.1,
+    "name": "Bharti Airtel",
+    "pct": -0.78
+   },
+   {
+    "last": 2614.1,
+    "name": "TCS",
+    "pct": 2.67
+   },
+   {
+    "last": 4123.7,
+    "name": "L&T",
+    "pct": 0.32
+   },
+   {
+    "last": 302.85,
+    "name": "ITC",
+    "pct": 0.23
+   },
+   {
+    "last": 1125.0,
+    "name": "SBI",
+    "pct": -0.17
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 64053.55,
+    "name": "Bank",
+    "pct": -0.1
+   },
+   {
+    "last": 28678.9,
+    "name": "Financials",
+    "pct": -0.19
+   },
+   {
+    "last": 33981.8,
+    "name": "IT",
+    "pct": 3.21
+   },
+   {
+    "last": 28057.85,
+    "name": "Auto",
+    "pct": 0.37
+   },
+   {
+    "last": 30104.35,
+    "name": "Pharma",
+    "pct": 0.88
+   },
+   {
+    "last": 11888.85,
+    "name": "Metal",
+    "pct": 0.74
+   },
+   {
+    "last": 49490.7,
+    "name": "FMCG",
+    "pct": 0.57
+   },
+   {
+    "last": 37030.4,
+    "name": "Energy",
+    "pct": 0.01
+   },
+   {
+    "last": 941.1,
+    "name": "Realty",
+    "pct": -1.44
+   }
+  ]
+ },
+ "status": "STILL NO TRADE",
+ "vix_morning": 15.46,
+ "vix_now": 15.13
+}
