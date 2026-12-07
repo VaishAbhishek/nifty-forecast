@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-07",
+ "generated": "09:46",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Mildly positive: Nifty flat-up despite US tech rout; IT +2.7% leads, pharma/metals up; realty, private banks, Reliance weak"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "DRREDDY",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "USFDA nod for denosumab biosimilars Sybdensi/Fidoncy; DRL exclusive US seller",
+   "news_time": "2026-12-05 09:03",
+   "reason_skipped": "11th-12th US entrant in shrinking market; low materiality; move > implied"
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "USFDA inspection of Ahmedabad transdermal site closed with nil observations",
+   "news_time": "2026-12-04 16:02",
+   "reason_skipped": "Market rejecting: below VWAP near day low"
+  },
+  {
+   "symbol": "ANGELONE",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Nov update: orders +5.4% MoM, option-premium ADTO +14.8% MoM",
+   "news_time": "2026-12-07 07:07",
+   "reason_skipped": "Monthly data; stock below open and VWAP"
+  },
+  {
+   "symbol": "INDIGO",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "SpiceJet suspends flights 5-10 Dec, going-concern doubt",
+   "news_time": "2026-12-06 19:11",
+   "reason_skipped": "Incremental; stock trading below open"
+  },
+  {
+   "symbol": "IDEA",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "DoT 3-month spectrum extension in 4 circles",
+   "news_time": "2026-12-04 16:57",
+   "reason_skipped": "Expected housekeeping; no reaction"
+  },
+  {
+   "symbol": "IOC",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Board approves Rs 16,649 cr green ammonia/refining/petchem projects",
+   "news_time": "2026-12-05 17:10",
+   "reason_skipped": "Routine capex, small vs plan"
+  },
+  {
+   "symbol": "ADANIPORTS",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Karanja Terminal bought for Rs 682 cr; Kotak target 2,200",
+   "news_time": "2026-12-05 23:58",
+   "reason_skipped": "Tiny deal; stock below VWAP near low"
+  },
+  {
+   "symbol": "GLENMARK",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "$6.6m US price-fixing settlement; Sucralfate US launch ($64m mkt)",
+   "news_time": "2026-12-05 19:05",
+   "reason_skipped": "Immaterial"
+  },
+  {
+   "symbol": "COALINDIA",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs 3,508 cr guarantee for Talcher Fertilisers; Mozambique unit closure",
+   "news_time": "2026-12-05 12:16",
+   "reason_skipped": "Contingent liability small vs cash"
+  },
+  {
+   "symbol": "ICICIBANK",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Morgan Stanley target raised to 2,080 (reported)",
+   "news_time": "2026-12-07 08:14",
+   "reason_skipped": "Unconfirmed roundup; stock below open"
+  },
+  {
+   "symbol": "AXISBANK",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Morgan Stanley target raised to 1,865 (reported)",
+   "news_time": "2026-12-07 08:14",
+   "reason_skipped": "Unconfirmed roundup; banks lagging"
+  },
+  {
+   "symbol": "HDFCBANK",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Morgan Stanley target raised to 1,110 (reported)",
+   "news_time": "2026-12-07 08:14",
+   "reason_skipped": "Unconfirmed roundup; banks lagging"
+  },
+  {
+   "symbol": "SONACOMS",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "BofA target 1,060, Nomura 1,083 (reported)",
+   "news_time": "2026-12-07 08:14",
+   "reason_skipped": "Target raises only; normal volume"
+  },
+  {
+   "symbol": "SYRMA",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Nomura initiates Buy, target 1,940 (reported)",
+   "news_time": "2026-12-07 08:14",
+   "reason_skipped": "Market rejecting: below open"
+  },
+  {
+   "symbol": "ATHERENERG",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Nomura target raised to 2,307 (reported)",
+   "news_time": "2026-12-07 08:14",
+   "reason_skipped": "No reaction"
+  },
+  {
+   "symbol": "ACUTAAS",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "B&K initiates Buy, target 6,336; Baba Fine Chem 55% sub",
+   "news_time": "2026-12-07 08:14",
+   "reason_skipped": "Gap fading below VWAP"
+  },
+  {
+   "symbol": "ETERNAL",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "JPMorgan Overweight 420; CLSA 2027 pick",
+   "news_time": "2026-12-07 08:14",
+   "reason_skipped": "Reiteration, not new; normal volume"
+  },
+  {
+   "symbol": "FORTIS",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Board meets today on fund raise (QIP/pref/rights/NCD)",
+   "news_time": "2026-12-07 09:00",
+   "reason_skipped": "Outcome due in market hours; event risk"
+  },
+  {
+   "symbol": "UPL",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Board 8 Dec on equity raise (reported)",
+   "news_time": "2026-12-04 18:00",
+   "reason_skipped": "Size unknown; event pending"
+  },
+  {
+   "symbol": "ADANIENT",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs 1,000 cr NCD public issue at up to 9.25%",
+   "news_time": "2026-12-07 08:53",
+   "reason_skipped": "Routine debt raise"
+  },
+  {
+   "symbol": "JSWENERGY",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Installed capacity 15.3 GW, +1.9 GW since April",
+   "news_time": "2026-12-07 08:51",
+   "reason_skipped": "Expected commissioning update"
+  },
+  {
+   "symbol": "HDFCAMC",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "AIF first close above Rs 1,800 cr, Temasek anchor",
+   "news_time": "2026-12-05 12:00",
+   "reason_skipped": "Immaterial to AMC earnings"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "direction": "DOWN",
+   "news_type": "management",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "API business CEO exited 30 Nov",
+   "news_time": "2026-12-05 12:00",
+   "reason_skipped": "Stale and minor; stock rising with pharma"
+  },
+  {
+   "symbol": "PNB",
+   "direction": "NONE",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Raised lending rates 50bp after RBI hike",
+   "news_time": "2026-12-05 12:00",
+   "reason_skipped": "Follows Friday's RBI move, already traded"
+  },
+  {
+   "symbol": "KAYNES",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "India Ratings affirmed A-/Stable then withdrew at company request",
+   "news_time": "2026-12-05 15:16",
+   "reason_skipped": "Neutral"
+  },
+  {
+   "symbol": "INFY",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "IT rotation after US AI sell-off; no company news",
+   "news_time": "2026-12-04 20:00",
+   "reason_skipped": "No stock-specific news (rule R1)"
+  },
+  {
+   "symbol": "KPITTECH",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "+4% on 8x volume, no news found",
+   "news_time": "2026-12-07 09:15",
+   "reason_skipped": "No news found"
+  },
+  {
+   "symbol": "LTM",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "+4.7% with IT rally, no stock news found",
+   "news_time": "2026-12-07 09:15",
+   "reason_skipped": "No news found"
+  }
+ ]
+}
