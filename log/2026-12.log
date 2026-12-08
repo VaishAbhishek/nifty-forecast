@@ -1747,3 +1747,5 @@
 2026-12-08T14:28:05+05:30 momentum filings: nse_rss ok 780, nse_api ok 130, bse_api FAILED; 30 F&O matched, 0 new, 0 alerted
 2026-12-08T14:30:03+05:30 momentum filings: nse_rss ok 781, nse_api ok 131, bse_api FAILED; 30 F&O matched, 0 new, 0 alerted
 2026-12-08T14:30:32+05:30 momentum snap 1430: 218 stocks
+2026-12-08T14:31:25+05:30 momentum dossier 1430: 31 stocks, 0 errors
+2026-12-08T14:32:04+05:30 momentum filings: nse_rss ok 783, nse_api ok 132, bse_api FAILED; 30 F&O matched, 0 new, 0 alerted
