@@ -1,0 +1,384 @@
+{
+ "date": "2026-12-09",
+ "generated": "2026-12-08T21:06:07+05:30",
+ "events": [
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "all day",
+   "detail": "Wed 9 Dec normal NSE trading day (only Dec holiday 25 Dec). New closing auction 15:30-15:40; stock F&O trades to 15:45 (from 7 Dec).",
+   "source": "https://newsonair.gov.in/revised-cas-timings-fo-settlement-rules-to-take-effect-from-tomorrow/"
+  },
+  {
+   "symbol": null,
+   "type": "results",
+   "time": "n/a",
+   "detail": "No F&O company results or board meetings found for 9 Dec (off-season); calendars not fully verifiable.",
+   "source": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "Thu 10 Dec",
+   "detail": "No NSE expiry on 9 Dec. Sensex weekly Thu 10 Dec; Nifty weekly next 15 Dec; monthly stock/index 29 Dec.",
+   "source": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "Wed 9 Dec 07:00 IST",
+   "detail": "China Nov CPI/PPI.",
+   "source": "https://www.stats.gov.cn/english/PressRelease/ReleaseCalendar/202512/t20251226_1962154.html"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "Wed 9 Dec 20:15 IST",
+   "detail": "Bank of Canada decision; 25bp hike to 2.75% expected (Wells Fargo). US existing home sales 20:30 IST (~3.6-3.7M).",
+   "source": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "Thu 10 Dec 00:30 IST",
+   "detail": "FOMC decision: 25bp hike priced 94.6-97%; dots/SEP; presser ~01:00 IST. Broadcom & Adobe results ~02:30 IST Thu (AI/IT tone). Nvidia 10-Q due Wed.",
+   "source": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "Thu 10 Dec 19:00 IST",
+   "detail": "US Nov CPI: headline m/m -0.2% to 0.0%, core +0.2-0.3%; y/y 3.7% / core 2.9% (RBC).",
+   "source": "https://fattail.ai/fattail-week-ahead-dec-7-11-2026/"
+  },
+  {
+   "symbol": null,
+   "type": "monthly_data",
+   "time": "Sat 12 Dec",
+   "detail": "India Nov CPI (prior Oct 6.09%); RBI recently hiked repo 50bp to 6%.",
+   "source": "https://www.newsminimalist.com/articles/indian-markets-brace-for-fed-decision-cpi-data-and-sebi-trading-rules-c80c3630"
+  },
+  {
+   "symbol": "PATANJALI",
+   "type": "ex_date",
+   "time": "Fri 11 Dec",
+   "detail": "Ex/record date Rs 1.25 second interim dividend.",
+   "source": "https://upstox.com/news/market-news/stocks/upcoming-dividends-stock-splits-buyback-this-week-steel-city-securities-patanjali-foods-among-others-in-focus/article-204532/"
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "type": "index_change",
+   "time": "effective Mon 21 Dec (flows ~18 Dec close)",
+   "detail": "Sensex: SHRIRAMFIN in, TRENT out; Sensex50: DIVISLAB in, WIPRO out; BSE100 in MCX,VEDL,LAURUSLABS,BHEL,GVT&D; out PNB,GODREJCP,SRF,SHREECEM,HAVELLS.",
+   "source": "https://www.angelone.in/news/market-updates/bse-sensex-reshuffle-effective-december-21-2026-trent-out-shriram-finance-in"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "9-11 Dec",
+   "detail": "InCred Holdings IPO (non-F&O NBFC) Rs 1,494 cr, band Rs 123-130, subscription 9-11 Dec.",
+   "source": "https://groww.in/blog/incred-holdings-ipo-to-open-on-december-9-2026"
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "type": "other",
+   "time": "15-29 Jan 2027",
+   "detail": "Tata Steel open offer tendering window, 26% at Rs 2,301.40 (DPS published 8 Dec).",
+   "source": "https://upstox.com/news/market-news/stocks/tata-steel-open-offer-to-acquire-26-stake-in-apl-apollo-tubes-to-open-on-jan-15-check-details/article-204663/"
+  }
+ ],
+ "expectations": [
+  {
+   "symbol": "UPL",
+   "reports": "not results - board outcome 8 Dec 14:39 IST (market hours)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "BusinessToday (agenda only, no expected outcome)",
+     "url": "https://www.businesstoday.in/",
+     "published": "2026-12-03 09:19"
+    },
+    {
+     "name": "StockWatch",
+     "url": "https://www.stockwatch.live/in/reports/upl-withdraws-its-composite-scheme-and-buys-out-upswing-via-a-4692-crore-share-swap-plus-150-million-cash-f1ab6e37-a2c3-4dd2-bb2d-5381453b38d1",
+     "published": "2026-12-08 16:15"
+    }
+   ],
+   "watch": "Day-2 follow-through above Rs 565-577 as minority overhang clears vs 7.9% dilution; swap priced Rs 647.",
+   "valuation": "not found",
+   "analysts": "15 analysts, consensus Buy, avg target Rs 647.5 (~15% above Rs 565 close) - TradingView, no split",
+   "holdings": "not found; promoter falls 33.51% -> ~30.9% post deal",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "AUBANK",
+   "reports": "not results - QIP open since 7 Dec",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/markets/news/au-small-finance-bank-launches-6-000-crore-qip-to-strengthen-capital-base-126120701236_1.html",
+     "published": "2026-12-07 19:49"
+    }
+   ],
+   "watch": "QIP closure/final price (indicative Rs 950 = ~4.3% below Rs 992.25 floor); greenshoe use; stock gravitates to issue price.",
+   "valuation": "not found",
+   "analysts": "32 analysts Buy, avg target Rs 1,077 (+11% vs Rs 971)",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "reports": "not results - open offer DPS published 8 Dec",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Upstox",
+     "url": "https://upstox.com/news/market-news/stocks/tata-steel-open-offer-to-acquire-26-stake-in-apl-apollo-tubes-to-open-on-jan-15-check-details/article-204663/",
+     "published": "2026-12-08 14:53"
+    }
+   ],
+   "watch": "Offer Rs 2,301 vs ~Rs 1,568 price: market pricing low pro-rata acceptance/approval risk; GST order size unknown.",
+   "valuation": "not found",
+   "analysts": "20 analysts Buy, avg target Rs 1,946 (+24%)",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "BHARATFORG",
+   "reports": "not results - AMCA L1 (intraday) + Harbinger exit (evening)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/companies/news/bharat-forge-consortium-bags-15-000-cr-amca-prototype-bid-126120800439_1.html",
+     "published": "2026-12-08 12:35"
+    }
+   ],
+   "watch": "Hold above Rs 1,926-1,967 after +6.8% day; already above avg target Rs 1,900.",
+   "valuation": "not found",
+   "analysts": "22 analysts Neutral, avg target Rs 1,900 (below Rs 1,967 close)",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  }
+ ],
+ "official": [
+  {
+   "symbol": "UNIONBANK",
+   "kind": "rating",
+   "headline": "CRISIL reaffirms AT-1 AA+/Stable and Tier-2 AAA/Stable; one each withdrawn after redemption",
+   "published": "2026-12-08 18:25 IST (filing)",
+   "url": "https://blog.perivis.com/2026/12/08/union-bank-of-india-credit-rating-update-2/",
+   "direction_hint": "NONE",
+   "size": "4 AT-1 + 1 Tier-2 bonds; amounts not found"
+  },
+  {
+   "symbol": "BHARATFORG",
+   "kind": "tender",
+   "headline": "BFL 50%/BEML 30%/Data Patterns 20% consortium L1 for AMCA prototype programme; L&T-BEL-Dynamatic and Tata Advanced lost; HAL not qualified (reported, BEML CMD)",
+   "published": "2026-12-08 12:35 IST",
+   "url": "https://www.business-standard.com/companies/news/bharat-forge-consortium-bags-15-000-cr-amca-prototype-bid-126120800439_1.html",
+   "direction_hint": "UP",
+   "size": "~Rs 15,000 cr total programme outlay; traded intraday (BFL +6.8%, BEL ~-3%)"
+  },
+  {
+   "symbol": "ADANIPOWER",
+   "kind": "insider",
+   "headline": "Block deal 73.4 cr shares at Rs 187; seller reported global fund (GQG 3.94%), buyers domestic MFs (unconfirmed)",
+   "published": "2026-12-08 10:56 IST",
+   "url": "https://www.businesstoday.in/markets/stocks/story/block-deal-effect-adani-power-tops-volumes-on-bse-stock-slips-7-571785-2026-12-08",
+   "direction_hint": "NONE",
+   "size": "Rs 13,650 cr; stock -7% intraday, already traded"
+  },
+  {
+   "symbol": "LT",
+   "kind": "tender",
+   "headline": "Two 'significant' Mumbai residential orders (Thane 8 towers, eastern suburbs 2 towers)",
+   "published": "2026-12-08 09:46 IST (16:28 filing likely XBRL copy)",
+   "url": "https://www.multibagg.ai/market-pulse/articles/l-t-mumbai-residential-orders-announcement-cmxe6tin000042xpc5z4ory0o",
+   "direction_hint": "NONE",
+   "size": "Rs 1,000-2,500 cr band"
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "kind": "court",
+   "headline": "GST order intimation",
+   "published": "2026-12-08 18:14 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/APLAPOLLO_08122026181343_GST_Order_Intimation.pdf",
+   "direction_hint": "NONE",
+   "size": "not found (past GST demands all < Rs 5 cr)"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "UPL",
+   "category": "deal+fundraise",
+   "headline": "Scheme withdrawn; 7.25 cr shares to Upswing (TPG) at Rs 647 in swap for 16.69% CPH + 5% UPL SAS; $150m cash for 5.52% CPH",
+   "published": "2026-12-08 14:39 IST media; XBRL 15:48-18:27",
+   "url": "https://www.stockwatch.live/in/reports/upl-withdraws-its-composite-scheme-and-buys-out-upswing-via-a-4692-crore-share-swap-plus-150-million-cash-f1ab6e37-a2c3-4dd2-bb2d-5381453b38d1",
+   "substance": "~Rs 4,692 cr swap (7.91% dilution) + Rs 1,393 cr cash; listing plan dropped; promoter 33.51%->~30.9%; net debt/EBITDA 1.5x->1.6x; close Apr 2027.",
+   "expected_vs_actual": "Pre-event: only agenda (equity raise). Swap at Rs 647 (~15% above close) and scheme withdrawal positive vs minority objection.",
+   "context": "Mixed trend, 6.6% below 200-DMA, short build-up 5d, options price ~2.2%; closed ~Rs 565 (+1.6%, 3x vol) - mostly traded.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Holds above Rs 565 and breaks Rs 577 resistance = shorts covering; fade below 556 rejects.",
+   "linked": [
+    "PIIND",
+    "COROMANDEL"
+   ]
+  },
+  {
+   "symbol": "GODREJCP",
+   "category": "management",
+   "headline": "Suman Hegde CFO from 11 Jan 2027; Ashwin Moorthy (Global Head Categories, India Marketing) resigns eff 8 Mar 2027",
+   "published": "2026-12-08 18:42-18:49 IST",
+   "url": "https://businessupturn.com/business/godrej-consumer-products-appoints-suman-hegde-as-cfo-ashwin-moorthy-resigns-from-senior-position/",
+   "substance": "CFO slot filled (interim Kedia back to strategy/IR); senior marketing exit after 2026 CEO change. No financial terms.",
+   "expected_vs_actual": "No expectation recorded; 'Outcome of board meeting' was not results.",
+   "context": "Up-trend 20d but 6.9% below 200-DMA; short build-up; closed ~Rs 899 (-2.8%) near Rs 907 support; options ~1.6%.",
+   "surprise": "low",
+   "direction_hint": "DOWN",
+   "watch_at_open": "Break below Rs 898-907 support confirms; reclaim 925 rejects.",
+   "linked": [
+    "DABUR",
+    "MARICO",
+    "HINDUNILVR"
+   ]
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "category": "open_offer+gst",
+   "headline": "Tata Steel DPS: 26% at Rs 2,301.40, tendering 15-29 Jan 2027; GST order filed 18:14",
+   "published": "2026-12-08 17:47 IST",
+   "url": "https://multibagg.ai/market-pulse/articles/tata-steel-apl-apollo-offer-announcement-cmxenzo3j000928ntl57rjun7",
+   "substance": "Max Rs 16,756 cr; financed by ICICI Rs 10,000 cr + HDFC Rs 9,000 cr lines; escrow Rs 167.6 cr cash + Rs 1,760 cr BGs. GST demand not found.",
+   "expected_vs_actual": "DPS expected by 8 Dec (yesterday's prep) - delivered on time, terms as announced.",
+   "context": "Down 28.6% in 20d, 21.9% below 200-DMA, long unwinding; support Rs 1,342; options price only ~1.4%.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Any bounce toward 1,600+ on offer certainty; GST size if material.",
+   "linked": [
+    "TATASTEEL"
+   ]
+  },
+  {
+   "symbol": "BHARATFORG",
+   "category": "deal",
+   "headline": "Kalyani Mobility sells entire Harbinger Motors stake for $16.78m",
+   "published": "2026-12-08 18:15 IST",
+   "url": "https://www.multibagg.ai/market-pulse/articles/bharat-forge-harbinger-stake-exit-announcement-cmxep3rmv000o28ntkpq40z7x",
+   "substance": "13,982,725 shares, ~Rs 140 cr cash, unconsolidated; immaterial. Day's driver was AMCA L1 (+6.8% close Rs 1,967).",
+   "expected_vs_actual": "Unexpected but immaterial.",
+   "context": "Big intraday re-rating on AMCA; above avg analyst target Rs 1,900; no dossier entry.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "AMCA follow-through: hold above Rs 1,926 or fade.",
+   "linked": [
+    "DATAPATTNS",
+    "BEL",
+    "HAL",
+    "LT"
+   ]
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "category": "deal",
+   "headline": "Completed sale of entire Killwatt GmbH stake for $17m (pre-announced 3 Dec)",
+   "published": "2026-12-08 17:51 IST",
+   "url": "https://www.sahi.com/news/tvs-motor-completes-usd-17-million-sale-of-entire-stake-in-killwatt-gmbh",
+   "substance": "$17m (~Rs 140 cr), <0.1% of market cap; buyer reportedly SE Invest GmbH.",
+   "expected_vs_actual": "Pre-announced; completion only.",
+   "context": "Down 5.4% in 5d, short covering, options ~1.5%.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No news effect expected.",
+   "linked": []
+  },
+  {
+   "symbol": "BRITANNIA",
+   "category": "treasury",
+   "headline": "Rs 200 cr in NIIF Infrastructure Finance NCRPS (private placement)",
+   "published": "2026-12-08 20:09 IST",
+   "url": "https://businessupturn.com/business/britannia-industries-invests-rs-200-crores-in-niif-infrastructure-finance",
+   "substance": "20,000 preference shares of Rs 1 lakh; treasury investment, not an acquisition.",
+   "expected_vs_actual": "Immaterial.",
+   "context": "Up-trend, short build-up, options ~1.5%.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No news effect expected.",
+   "linked": []
+  },
+  {
+   "symbol": "ADANIENT",
+   "category": "deal",
+   "headline": "AdaniConneX JV incorporates AdaniConneX Global IFSC (treasury arm); to-be-incorporated company filings",
+   "published": "2026-12-08 17:03-17:12 IST",
+   "url": "https://www.kotakneo.com/news/stocks/adani-enterprises-adaniconnex-incorporates-global-ifsc-subsidiary-for-treasury-and-finance-operations/",
+   "substance": "Rs 5 lakh capital subsidiary; immaterial.",
+   "expected_vs_actual": "Immaterial.",
+   "context": "Down-trend, short build-up, closed ~Rs 2,567 (-1.8%) below Rs 2,570 support; group hit by ADANIPOWER block.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Trend driven by group/flows, not this filing.",
+   "linked": [
+    "ADANIPOWER",
+    "ADANIPORTS"
+   ]
+  },
+  {
+   "symbol": "UNIONBANK",
+   "category": "rating",
+   "headline": "CRISIL reaffirms AT-1 AA+ / Tier-2 AAA",
+   "published": "2026-12-08 18:25 IST",
+   "url": "https://blog.perivis.com/2026/12/08/union-bank-of-india-credit-rating-update-2/",
+   "substance": "Reaffirmation, two ratings withdrawn after redemption. 17:02 filing content not found.",
+   "expected_vs_actual": "Routine.",
+   "context": "Up-trend, 18% above 200-DMA, short build-up.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No news effect expected.",
+   "linked": []
+  },
+  {
+   "symbol": "360ONE",
+   "category": "deal",
+   "headline": "Subsidiary material event / restructuring update",
+   "published": "2026-12-08 16:44-17:12 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/IIFLWAM_08122026164123_20261208IntimationSigned.pdf",
+   "substance": "Content not found (NSE PDFs not fetchable).",
+   "expected_vs_actual": "not found",
+   "context": "Up-trend at 52w high Rs 1,250, long build-up, options ~1.8%.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Breakout above Rs 1,253 trigger would be trend, not this filing.",
+   "linked": []
+  }
+ ],
+ "regime": "8 Dec flat (Nifty +0.05% 25,935) ahead of Fed; consumer durables +2.3%, realty +1.2%, IT +0.6% after +4.6% Mon; banks/media lagged; midcaps beat (+0.8%); defence spiked on AMCA; FII Dec net buy ~$1.4bn after $16.7bn Nov; RBI repo 6% after 50bp hike.",
+ "global": "US futures +0.5-0.9% pre-open 8 Dec after Mon S&P -1%/Nasdaq -1.5% (Nvidia 10-Q delay); US 10y ~5.02%; Brent ~$89 (-0.6%, 4th fall); Fed 25bp hike due Thu 00:30 IST; US mid-session and GIFT Nifty not found.",
+ "notes": "1) Dossier 'close' differs from bhavcopy for several names (UPL 556.1 vs ~565; GODREJCP 925 vs ~899; ADANIENT 2614 vs ~2567; BRITANNIA 4944 vs ~4904) - refresh before using levels. 2) UPL and BHARATFORG news was intraday, so check for follow-through, not gaps. 3) AUBANK QIP pricing may file overnight. 4) Fed hike lands Thu 00:30 IST - 9 Dec likely range-bound; IT watch Nvidia 10-Q and Broadcom. 5) Unread: APLAPOLLO GST size, 360ONE filing, UNIONBANK 17:02, ICICILIFE Nov update, EICHERMOT/PETRONET KMP changes."
+}
