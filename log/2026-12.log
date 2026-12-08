@@ -1583,3 +1583,10 @@
 2026-12-08T09:31:24+05:30 momentum dossier 0930: 29 stocks, 0 errors
 2026-12-08T09:32:04+05:30 momentum filings: nse_rss ok 227, nse_api ok 8, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
 2026-12-08T09:32:35+05:30 momentum watch: CANCELLED FORTIS UP: 894.00 broke the other side of the range (894.80) first. No trade.
+2026-12-08T09:34:05+05:30 momentum filings: nse_rss ok 311, nse_api ok 8, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
+2026-12-08T09:36:02+05:30 momentum filings: nse_rss ok 311, nse_api ok 8, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
+2026-12-08T09:38:04+05:30 momentum filings: nse_rss ok 311, nse_api ok 8, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
+2026-12-08T09:40:02+05:30 momentum filings: nse_rss ok 311, nse_api ok 8, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
+2026-12-08T09:42:03+05:30 momentum filings: nse_rss ok 311, nse_api ok 8, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
+2026-12-08T09:44:05+05:30 momentum filings: nse_rss ok 311, nse_api ok 9, bse_api FAILED; 9 F&O matched, 1 new, 0 alerted
+2026-12-08T09:45:03+05:30 momentum snap 0945: 218 stocks
