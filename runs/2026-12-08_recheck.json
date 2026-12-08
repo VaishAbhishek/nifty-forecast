@@ -1,0 +1,290 @@
+{
+ "f30_high": 25973.7,
+ "f30_low": 25873.95,
+ "f30_range": 99.75,
+ "last": 25969.4,
+ "levels": {
+  "dist20_pct": 2.23,
+  "hi20": 26150.55,
+  "hi5": 26077.15,
+  "lo20": 24838.75,
+  "lo5": 25457.15,
+  "pdc": 25921.2,
+  "pdh": 25921.2,
+  "pdl": 25677.0,
+  "pivot": 25839.8,
+  "r1": 26002.6,
+  "r2": 26084.0,
+  "s1": 25758.4,
+  "s2": 25595.6
+ },
+ "move_pct": 0.3254761900162835,
+ "move_pts": 84.25,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: FII DII",
+   "title": "Why are Bharat Electronics (BEL) shares falling over 3% today? Explained"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian Stocks Edge Higher as Oil Prices Ease and Gold Advances"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Opening Bell: Sensex Falls 56 Points, Nifty 50 Holds Near 25,920 as IT Stocks Drag; 8 IPOs in Focus"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Rupee Rises 24 Paise to 92.48 Against US Dollar"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: FII DII",
+   "title": "Centum Electronics shares jump over 8% after signing joint venture agreement with Rafael Advanced Defense Systems"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Bulls Eye 26,300 on Strong Buying Momentum - Jainam"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Slips Below 5-DEMA as 26,000 Resistance Persists - Tradebulls Securities Pvt Ltd"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex, Nifty trade flat as IT stocks slide; realty and PSU banks support market"
+  },
+  {
+   "label": {
+    "catalyst": "fed",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Silver Price Forecast: XAG/USD climbs to almost $46.00 despite expectations of a Fed rate hike"
+  },
+  {
+   "label": {
+    "catalyst": "fed",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian markets open flat ahead of US Fed policy decision; easing crude prices support sentiment"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: FII DII",
+   "title": "Bharat Forge, BEML and Data Patterns shares surge up to 10% after consortium emerges as L1 bidder for Rs 15,000 crore AMCA project"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: FII DII",
+   "title": "Godrej Properties shares rally over 4% after recording Rs 2,300 crore sales on launch day of Bandra Bay project"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: FII DII",
+   "title": "Fortis Healthcare shares surge over 4% after announcing Gleneagles acquisition at Rs 2,333 crore enterprise value"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "F&O Quote - Live FNO BSE/NSE Quote, Nifty Quotes, Indian Stock Market BSE/NSE Price Increase, Chart, Open Interest Analysis"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": 0.429,
+ "open": 25885.15,
+ "or_high": 25944.35,
+ "or_low": 25873.95,
+ "orb": 1,
+ "p_n": 232,
+ "p_range_morning": 0.432,
+ "p_range_new": 0.159,
+ "range_so_far": 99.75,
+ "reason": "the morning call was to stand aside; this update is information only",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 873.85,
+    "name": "HDFC Bank",
+    "pct": 0.56
+   },
+   {
+    "last": 1334.9,
+    "name": "Reliance",
+    "pct": -0.31
+   },
+   {
+    "last": 1669.1,
+    "name": "ICICI Bank",
+    "pct": 1.02
+   },
+   {
+    "last": 1224.9,
+    "name": "Infosys",
+    "pct": 0.25
+   },
+   {
+    "last": 2036.3,
+    "name": "Bharti Airtel",
+    "pct": -0.91
+   },
+   {
+    "last": 2632.0,
+    "name": "TCS",
+    "pct": -1.22
+   },
+   {
+    "last": 4181.1,
+    "name": "L&T",
+    "pct": 0.75
+   },
+   {
+    "last": 303.95,
+    "name": "ITC",
+    "pct": -0.18
+   },
+   {
+    "last": 1139.0,
+    "name": "SBI",
+    "pct": 0.81
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 64643.9,
+    "name": "Bank",
+    "pct": 0.59
+   },
+   {
+    "last": 29011.25,
+    "name": "Financials",
+    "pct": 0.71
+   },
+   {
+    "last": 34181.7,
+    "name": "IT",
+    "pct": -0.76
+   },
+   {
+    "last": 28367.2,
+    "name": "Auto",
+    "pct": 0.88
+   },
+   {
+    "last": 30306.25,
+    "name": "Pharma",
+    "pct": -0.11
+   },
+   {
+    "last": 11991.1,
+    "name": "Metal",
+    "pct": 0.11
+   },
+   {
+    "last": 49813.85,
+    "name": "FMCG",
+    "pct": 0.38
+   },
+   {
+    "last": 37055.1,
+    "name": "Energy",
+    "pct": -0.2
+   },
+   {
+    "last": 945.3,
+    "name": "Realty",
+    "pct": 1.1
+   }
+  ]
+ },
+ "status": "STILL NO TRADE",
+ "vix_morning": 14.48,
+ "vix_now": 14.37
+}
