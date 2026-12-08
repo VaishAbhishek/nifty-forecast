@@ -121,13 +121,13 @@
 {"atr": 16.14, "date": "2026-12-07", "direction": "UP", "or_high": 530.8, "or_low": 511.0, "relvol": 3.7, "rules_version": 3, "symbol": "KPITTECH", "trade": {"entry": 530.8, "entry_i": 0, "exit_i": 378, "r": 0.86, "status": "closed"}}
 {"atr": 6.6, "date": "2026-12-07", "direction": "DOWN", "or_high": 343.6, "or_low": 338.0, "relvol": 3.7, "rules_version": 3, "symbol": "PETRONET", "trade": {"entry": 338.0, "entry_i": 1, "exit_i": 378, "r": 0.2, "status": "closed"}}
 {"atr": 10.99, "date": "2026-12-07", "direction": "UP", "or_high": 218.35, "or_low": 213.43, "relvol": 3.1, "rules_version": 3, "symbol": "CUB", "trade": {"entry": 218.35, "entry_i": 0, "exit_i": 378, "r": 0.13, "status": "closed"}}
-{"atr": 5.51, "date": "2026-12-08", "direction": "UP", "or_high": 192.23, "or_low": 180.2, "relvol": 1003.3, "rules_version": 3, "symbol": "ADANIPOWER", "trade": null}
-{"atr": 50.86, "date": "2026-12-08", "direction": "UP", "or_high": 1991.0, "or_low": 1926.1, "relvol": 62.9, "rules_version": 3, "symbol": "BHARATFORG", "trade": null}
-{"atr": 25.4, "date": "2026-12-08", "direction": "UP", "or_high": 917.6, "or_low": 894.8, "relvol": 26.3, "rules_version": 3, "symbol": "FORTIS", "trade": null}
-{"atr": 157.43, "date": "2026-12-08", "direction": "UP", "or_high": 4829.0, "or_low": 4655.0, "relvol": 26.0, "rules_version": 3, "symbol": "DATAPATTNS", "trade": null}
-{"atr": 129.36, "date": "2026-12-08", "direction": "DOWN", "or_high": 4070.0, "or_low": 3914.0, "relvol": 8.9, "rules_version": 3, "symbol": "TATAELXSI", "trade": null}
-{"atr": 29.26, "date": "2026-12-08", "direction": "DOWN", "or_high": 954.0, "or_low": 926.5, "relvol": 8.4, "rules_version": 3, "symbol": "TECHM", "trade": null}
-{"atr": 8.78, "date": "2026-12-08", "direction": "UP", "or_high": 391.5, "or_low": 384.5, "relvol": 4.9, "rules_version": 3, "symbol": "HINDPETRO", "trade": null}
-{"atr": 8.24, "date": "2026-12-08", "direction": "DOWN", "or_high": 414.55, "or_low": 406.5, "relvol": 4.9, "rules_version": 3, "symbol": "BEL", "trade": null}
-{"atr": 55.55, "date": "2026-12-08", "direction": "UP", "or_high": 2676.3, "or_low": 2629.2, "relvol": 4.7, "rules_version": 3, "symbol": "SRF", "trade": null}
-{"atr": 13.44, "date": "2026-12-08", "direction": "UP", "or_high": 475.45, "or_low": 461.0, "relvol": 4.5, "rules_version": 3, "symbol": "DELHIVERY", "trade": null}
+{"atr": 5.51, "date": "2026-12-08", "direction": "UP", "or_high": 192.23, "or_low": 180.2, "relvol": 1003.3, "rules_version": 3, "symbol": "ADANIPOWER", "trade": {"entry": 192.23, "entry_i": 0, "exit_i": 379, "r": -0.47, "status": "closed"}}
+{"atr": 50.86, "date": "2026-12-08", "direction": "UP", "or_high": 1991.0, "or_low": 1926.1, "relvol": 62.9, "rules_version": 3, "symbol": "BHARATFORG", "trade": {"entry": 1991.0, "entry_i": 43, "exit_i": 379, "r": -0.39, "status": "closed"}}
+{"atr": 25.4, "date": "2026-12-08", "direction": "UP", "or_high": 917.6, "or_low": 894.8, "relvol": 26.3, "rules_version": 3, "symbol": "FORTIS", "trade": {"status": "cancelled"}}
+{"atr": 157.43, "date": "2026-12-08", "direction": "UP", "or_high": 4829.0, "or_low": 4655.0, "relvol": 26.0, "rules_version": 3, "symbol": "DATAPATTNS", "trade": {"entry": 4829.0, "entry_i": 0, "exit_i": 379, "r": -0.13, "status": "closed"}}
+{"atr": 129.36, "date": "2026-12-08", "direction": "DOWN", "or_high": 4070.0, "or_low": 3914.0, "relvol": 8.9, "rules_version": 3, "symbol": "TATAELXSI", "trade": {"entry": 3914.0, "entry_i": 0, "exit_i": 379, "r": -0.09, "status": "closed"}}
+{"atr": 29.26, "date": "2026-12-08", "direction": "DOWN", "or_high": 954.0, "or_low": 926.5, "relvol": 8.4, "rules_version": 3, "symbol": "TECHM", "trade": {"entry": 926.5, "entry_i": 0, "exit_i": 110, "r": -1.0, "status": "stopped"}}
+{"atr": 8.78, "date": "2026-12-08", "direction": "UP", "or_high": 391.5, "or_low": 384.5, "relvol": 4.9, "rules_version": 3, "symbol": "HINDPETRO", "trade": {"status": "cancelled"}}
+{"atr": 8.24, "date": "2026-12-08", "direction": "DOWN", "or_high": 414.55, "or_low": 406.5, "relvol": 4.9, "rules_version": 3, "symbol": "BEL", "trade": {"entry": 406.5, "entry_i": 1, "exit_i": 379, "r": -0.13, "status": "closed"}}
+{"atr": 55.55, "date": "2026-12-08", "direction": "UP", "or_high": 2676.3, "or_low": 2629.2, "relvol": 4.7, "rules_version": 3, "symbol": "SRF", "trade": {"entry": 2676.3, "entry_i": 0, "exit_i": 379, "r": 0.75, "status": "closed"}}
+{"atr": 13.44, "date": "2026-12-08", "direction": "UP", "or_high": 475.45, "or_low": 461.0, "relvol": 4.5, "rules_version": 3, "symbol": "DELHIVERY", "trade": {"entry": 475.45, "entry_i": 11, "exit_i": 379, "r": -0.8, "status": "closed"}}
