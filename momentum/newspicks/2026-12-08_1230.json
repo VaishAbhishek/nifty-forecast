@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-08",
+ "generated": "12:34",
+ "rules_version": "news-1",
+ "run": "1230",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "SRF",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no cause found",
+   "headline": "Unusual move flagged 11:20 (+2.83% in 40 min, 3.1x vol pace); no filing, broker note, block deal or duty decision found; sector described flat",
+   "news_time": "",
+   "reason_skipped": "No cause found, so never a momentum pick; +4.1% with relvol 9.4 but at VWAP (vs_vwap -0.03), off high 2778, fut OI -2.7% (short covering). Fade/watch only; above 60d res 2649."
+  },
+  {
+   "symbol": "BAJAJFINSV",
+   "direction": "UP",
+   "news_type": "management",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "reported",
+   "headline": "Sympathy with Bajaj Finance after 7 Dec Investor Day guidance raise (FY27 AUM growth 26-28% vs 22-24%); no new trigger in 10:40-11:20 leg",
+   "news_time": "2026-12-07 14:31",
+   "reason_skipped": "News is a day old and already traded on 7 Dec; +2.3% above VWAP, relvol 2.9, but BAJFINANCE itself below VWAP (+0.55%). No fresh edge."
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "direction": "NONE",
+   "news_type": "order",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "reported",
+   "headline": "Clarification to NSE/BSE: bid in consortium with Bharat Forge and BEML, commercial bids opened 7 Dec, company not officially informed of AMCA outcome",
+   "news_time": "2026-12-08 12:18",
+   "reason_skipped": "Confirms win is unconfirmed; +10.3% already above 90th-pct news move, now below VWAP (-1.06%). Not a fresh pick either way."
+  },
+  {
+   "symbol": "BHARATFORG",
+   "direction": "NONE",
+   "news_type": "order",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "reported",
+   "headline": "AMCA Rs 15,000 cr prototype L1 report; exchange clarification sought 10:32, partner Data Patterns says outcome not officially communicated",
+   "news_time": "2026-12-08 09:55",
+   "reason_skipped": "Covered at 09:30; +8.2%, relvol 18 at VWAP; unconfirmed award, move large vs options-priced move."
+  },
+  {
+   "symbol": "TCS",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "confirmed",
+   "headline": "TCS first systems integrator for Mistral crash-dynamics AI model; no value disclosed",
+   "news_time": "2026-12-08 11:29",
+   "reason_skipped": "Not material vs revenue; +0.74%, relvol 1.1."
+  },
+  {
+   "symbol": "MANKIND",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "reported",
+   "headline": "GST penalty Rs 2.05 cr for FY21; company to appeal, no material impact",
+   "news_time": "2026-12-08 10:45",
+   "reason_skipped": "Immaterial."
+  },
+  {
+   "symbol": "MOTILALOFS",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "not found",
+   "headline": "Settlement of matter with Dhanera Diamonds; amount not found",
+   "news_time": "2026-12-08 10:56",
+   "reason_skipped": "Not flagged material; substance not found."
+  }
+ ]
+}
