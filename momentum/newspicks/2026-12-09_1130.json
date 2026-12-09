@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-09",
+ "generated": "11:33",
+ "rules_version": "news-1",
+ "run": "1130",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "DMART",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Unusual move (+2.0% in 35 min at 10:20, 3.1x vol pace); cause reported: Swiggy Instamart to shut ~10 tier-2/3 cities (Business Standard 08-Dec 23:59 IST), read as easing competition for DMart; NDTV Profit linked it ~10:18 IST",
+   "news_time": "2026-12-08 23:59",
+   "reason_skipped": "Second-order competitor news from last night, not today's session; low surprise. At 11:30 +3.06% (3600), above VWAP +0.54%, relvol 5.6 but fut OI -1.1% (short covering); move already near typical news move"
+  },
+  {
+   "symbol": "COCHINSHIP",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no",
+   "headline": "Unusual move +2.2% in 35 min at 10:05 on 6.7x vol pace, part of defence-sector rally (BDL, MAZDOCK, BEL); no DAC/order/broker cause found",
+   "news_time": "",
+   "reason_skipped": "No cause found; fading: at 11:30 +1.57% (1161) below VWAP -0.41%, Nifty India Defence gave back half its +1.45% high. Fade candidate only"
+  },
+  {
+   "symbol": "SWIGGY",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "NSE sought clarification at 10:38 IST on news item (Instamart exit from ~10 cities, reported 08-Dec evening); no reply yet. Stock rebounded from record low 169 to ~189",
+   "news_time": "2026-12-09 10:38",
+   "reason_skipped": "Underlying news already assessed in 09:30 report; exchange query adds nothing new. +8.18% (188.99), relvol 11.8, fut OI +8.8%, above VWAP - move well past typical news move, chasing risk; view firmer (longs building) but no fresh catalyst"
+  },
+  {
+   "symbol": "ETERNAL",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Sympathy rally to record 403.95 on Instamart exit report and narrowing quick-commerce discounting",
+   "news_time": "2026-12-08 19:23",
+   "reason_skipped": "Already seen at 09:30; no new in-session news. +6.14% (402.7) near high, range_pos 0.94 - extended, priced in"
+  }
+ ]
+}
