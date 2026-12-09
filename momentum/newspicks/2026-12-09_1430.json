@@ -1,0 +1,7 @@
+{"date": "2026-12-09", "generated": "14:33", "rules_version": "news-1", "run": "1430", "picks": [],
+ "seen": [
+  {"symbol": "POLICYBZR", "direction": "NONE", "news_type": "other", "surprise": "none", "priced_in": "yes", "agreement": "no", "headline": "Unusual move flagged 13:00 (+3.9% in 40 min, 4.4x vol pace); no filing or media cause found", "news_time": "", "reason_skipped": "No cause found; spike already faded: at 14:30 1209.2 +0.88%, high 1246.7, below VWAP -0.58%, range_pos 0.37, relvol 2.2. Fade played out."},
+  {"symbol": "KPITTECH", "direction": "NONE", "news_type": "other", "surprise": "none", "priced_in": "partly", "agreement": "yes", "headline": "Re-flagged 13:05 (+4.1% in 40 min); no company news found, IT index +1.74%", "news_time": "", "reason_skipped": "No cause found beyond IT sector flow; 588.75 +5.94%, above VWAP +1.26%, relvol 14.7. Never a momentum pick without news."},
+  {"symbol": "KARURVYSYA", "direction": "NONE", "news_type": "other", "surprise": "none", "priced_in": "yes", "agreement": "no", "headline": "Press release: new branch in Telangana", "news_time": "2026-12-09 13:35", "reason_skipped": "Not material"},
+  {"symbol": "IDFCFIRSTB", "direction": "NONE", "news_type": "other", "surprise": "none", "priced_in": "yes", "agreement": "no", "headline": "ESOP allotment of 595590 shares", "news_time": "2026-12-09 13:13", "reason_skipped": "Not material"}
+ ]}
