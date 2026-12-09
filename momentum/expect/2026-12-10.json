@@ -1,0 +1,494 @@
+{
+ "date": "2026-12-10",
+ "generated": "2026-12-09T21:08:00+05:30",
+ "events": [
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "10 Dec 00:30 IST",
+   "detail": "FOMC decision: 25bp hike ~98% priced; new dots (Goldman: one more 2027 hike, BofA: two); Warsh presser ~01:00. Current range reported inconsistently (3.75-4.00 vs 4.00-4.25) - check actual.",
+   "source": "https://features.financialjuice.com/2026/12/08/us-interest-rate-prep-december-9th/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "10 Dec 14:00 IST",
+   "detail": "SNB decision, policy rate 0.00%.",
+   "source": "https://fxnx.com/en/blog/december-2026-central-bank-fortnight-fomc-ecb-boe-boj-snb-2"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "10 Dec 19:00 IST",
+   "detail": "US Nov CPI: headline m/m -0.1% to 0.0% (y/y 3.7-3.9%), core +0.3% m/m (2.9-3.0% y/y). Weekly jobless claims same slot (unverified).",
+   "source": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-cpi-preview-10-december-2026"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "10 Dec 15:30 IST",
+   "detail": "BSE Sensex weekly expiry. Next Nifty weekly Tue 15 Dec; stock/index monthly 29 Dec.",
+   "source": "https://www.quantsapp.com/expiry-calendar/sensex"
+  },
+  {
+   "symbol": null,
+   "type": "results",
+   "time": "n/a",
+   "detail": "No F&O company results on 10 Dec (off-season); none reported evening 9 Dec.",
+   "source": "https://www.cruxal.in/calendar"
+  },
+  {
+   "symbol": "MPHASIS",
+   "type": "other",
+   "time": "before open (block window)",
+   "detail": "Reported: Blackstone to sell ~9% (~1.74 cr shares, ~Rs 4,159 cr) via block, floor Rs 2,390 (~2.8% below 8 Dec close 2,458.6). NDTV Profit sources.",
+   "source": "https://upstox.com/news/market-news/stocks/mphasi-s-shares-likely-to-change-hands-in-block-deal-on-dec-10-paytm-sees-trade-worth-2-000-crore-on-wednesday/article-204764/"
+  },
+  {
+   "symbol": "PNB",
+   "type": "other",
+   "time": "10,11,14,15 Dec",
+   "detail": "Investor meetings for USD 1.5bn EMTN were scheduled; 18:14 filing on 9 Dec cancels a deal road-show (reason not found).",
+   "source": "https://nsearchives.nseindia.in/corporate/pnb2_09122026181339_Intimation_cancellationDeal_Road_Show_09122026_DS.pdf"
+  },
+  {
+   "symbol": "NAVINFLUOR",
+   "type": "board_meeting",
+   "time": "11 Dec",
+   "detail": "Board to consider stock split of Rs 2 FV shares.",
+   "source": "https://www.angelone.in/news/stocks/navin-fluorine-international-board-to-consider-equity-share-split-on-december-11-2026"
+  },
+  {
+   "symbol": "BANKINDIA",
+   "type": "board_meeting",
+   "time": "11 Dec",
+   "detail": "AT-1/Tier-2 bond issuance item (reported, unverified).",
+   "source": "https://www.cruxal.in/calendar"
+  },
+  {
+   "symbol": "PATANJALI",
+   "type": "ex_date",
+   "time": "11 Dec",
+   "detail": "Ex/record date Rs 1.25 second interim dividend.",
+   "source": "https://upstox.com/news/market-news/stocks/upcoming-dividends-stock-splits-buyback-this-week-steel-city-securities-patanjali-foods-among-others-in-focus/article-204532/"
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "type": "index_change",
+   "time": "effective 21 Dec",
+   "detail": "Sensex: SHRIRAMFIN in, TRENT out; Sensex50: DIVISLAB in, WIPRO out; BSE100 in MCX,VEDL,LAURUSLABS,BHEL,GVT&D; out PNB,GODREJCP,SRF,SHREECEM,HAVELLS.",
+   "source": "https://www.angelone.in/news/market-updates/bse-sensex-reshuffle-effective-december-21-2026-trent-out-shriram-finance-in"
+  },
+  {
+   "symbol": null,
+   "type": "monthly_data",
+   "time": "Sat 12 Dec 16:00 IST",
+   "detail": "India Nov CPI (Oct 6.09%, above RBI 6% band). WPI Mon 14 Dec 12:00.",
+   "source": "https://indiainflation.com/release-calendar"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "10-11 Dec",
+   "detail": "IPOs open: InCred Holdings Rs 1,494 cr, Veritas Finance Rs 1,184 cr (NBFC peers); Milestone Gears bidding closes 10 Dec.",
+   "source": "https://www.angelone.in/news/ipos/upcoming-ipos-this-week-december-7-december-11-2026-in-india-gujarat-victory-forging-mehta-hitech-industries-and-others"
+  }
+ ],
+ "expectations": [
+  {
+   "symbol": "ZYDUSLIFE",
+   "reports": "not results - licensing deal 9 Dec 19:00",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Trendlyne",
+     "url": "https://trendlyne.com/equity/229/ZYDUSLIFE/zydus-lifesciences-ltd/",
+     "published": "accessed 2026-12-09"
+    },
+    {
+     "name": "Screener",
+     "url": "https://www.screener.in/company/ZYDUSLIFE/consolidated/",
+     "published": "accessed 2026-12-09"
+    }
+   ],
+   "watch": "Any disclosed upfront/milestones on PB019; NSE Q2 clarification outcome; stock already above most broker targets.",
+   "valuation": "P/E 27.0 vs pharma peer median 32.3; 5-yr avg not found",
+   "analysts": "Consensus HOLD (28 analysts); broker targets Rs 1,080-1,255 vs ~1,230",
+   "holdings": "Sep-26 qtr: MF 5.12->6.88% (+1.76pp), FII 6.89->7.05%, promoter flat 75.0%",
+   "past_reactions": "Q2 FY27 4 Nov: ~-3.8% intraday after PAT -27%; other 3 not found"
+  },
+  {
+   "symbol": "BRITANNIA",
+   "reports": "not results - Rs 200 cr NCRPS treasury investment",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Business Standard/PTI",
+     "url": "https://www.business-standard.com/amp/companies/news/britannia-invests-200-crore-in-niif-infra-finance-via-preference-shares-126120900217_1.html",
+     "published": "2026-12-09 10:39 IST"
+    }
+   ],
+   "watch": "Nothing new; the 'acquisition' tag is a preference-share investment already reported.",
+   "valuation": "P/E 44.3 vs FMCG peer median 51.4",
+   "analysts": "MOSL BUY Rs 5,650; counts not found",
+   "holdings": "Sep-26: FII 13.40->12.94%, DII 20.88->21.41%, promoter flat 50.55%",
+   "past_reactions": "Q2 FY27 6 Nov: -3 to -5% intraday; other 3 not found"
+  },
+  {
+   "symbol": "COALINDIA",
+   "reports": "not results - solar+BESS award 9 Dec 20:18",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "NSE filing",
+     "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_09122026201844_awardf.pdf",
+     "published": "2026-12-09 20:18 IST"
+    }
+   ],
+   "watch": "Capex not revenue; low tariffs Rs 3.42-3.54/kWh mean thin returns - market may read as diversification or as capital drag.",
+   "valuation": "P/E 7.2 vs NTPC 10.5",
+   "analysts": "not found",
+   "holdings": "Sep-26: FII 10.37->9.59%, DII 22.20->23.44%, promoter flat 61.13%",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "HAL",
+   "reports": "not results - Rs 650 cr MoD contract",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "India TV",
+     "url": "https://www.indiatvnews.com/news/india/govt-signs-rs-650-crore-contract-with-hal-for-upgraded-electro-optical-infra-red-systems-on-32-dornier-aircraft-latest-updates-2026-12-09-1061433",
+     "published": "2026-12-09"
+    }
+   ],
+   "watch": "Small vs order book; defence tone after HAL missed AMCA shortlist.",
+   "valuation": "P/E 38.0 vs defence peer median 42.5",
+   "analysts": "not found",
+   "holdings": "Sep-26: FII 9.34->9.42%, DII 11.90->12.47%",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "IDEA",
+   "reports": "not results - Rs 10.37 cr GST penalty",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Screener",
+     "url": "https://www.screener.in/company/IDEA/consolidated/",
+     "published": "accessed 2026-12-09"
+    }
+   ],
+   "watch": "Immaterial penalty; recurring and contested.",
+   "valuation": "loss-making; EV/EBITDA not found",
+   "analysts": "not found",
+   "holdings": "Sep-26: FII 6.17->5.83%, DII 6.05->6.63%; GoI 49.02%",
+   "past_reactions": "not found"
+  }
+ ],
+ "official": [
+  {
+   "symbol": "COALINDIA",
+   "kind": "tender",
+   "headline": "LoA from Rajasthan Solar Park Dev Co: 975 MW solar + 635 MW/2,540 MWh BESS at Pugal, Bikaner",
+   "published": "2026-12-09 20:18 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_09122026201844_awardf.pdf",
+   "direction_hint": "UP",
+   "size": "Est. project cost ~Rs 8,000 cr (~3% of mcap); tariffs Rs 3.54/3.42 per kWh; 24 months from PPA"
+  },
+  {
+   "symbol": "HAL",
+   "kind": "tender",
+   "headline": "MoD contract: EO/IR upgrade on 32 Coast Guard Dornier aircraft",
+   "published": "2026-12-09 15:32 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/HAL_09122026153234_Dornier_contract.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs 650 cr"
+  },
+  {
+   "symbol": "ICICIGI",
+   "kind": "rating",
+   "headline": "AM Best upgrades FSR B++ -> A-, ICR bbb+ -> a-; outlook to stable; aaa.IN affirmed",
+   "published": "2026-12-09 20:18 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/ICICIGI_09122026201617_StockExchangeintimationAMBest.pdf",
+   "direction_hint": "UP",
+   "size": "one-notch upgrade into A range; notes motor TP reserve strengthening and large fire losses"
+  },
+  {
+   "symbol": "BIOCON",
+   "kind": "rating",
+   "headline": "India Ratings affirms IND AA+/Stable/A1+; new Rs 600 cr facility rated",
+   "published": "2026-12-09 15:53 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/BIOCON_09122026155244_Intimation_of_Credit_Rating_India_Ratings-08122026.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs 1,000 cr bank lines + Rs 2,000 cr CP affirmed; +Rs 600 cr"
+  },
+  {
+   "symbol": "IDEA",
+   "kind": "court",
+   "headline": "CGST Mumbai Central penalty for FY21 ITC from cancelled suppliers; company to contest",
+   "published": "2026-12-09 18:19 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/IDEA_09122026181821_SEIntimationGSTPenalty09122026signed.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs 10.37 cr penalty plus tax and interest"
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "kind": "court",
+   "headline": "Karnataka commercial tax order FY23; Rs 23.01 cr of Rs 30.72 cr dropped",
+   "published": "2026-12-09 17:18 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_09122026171818_SE_Letter.pdf",
+   "direction_hint": "NONE",
+   "size": "tax Rs 7.71 cr + interest 6.47 cr + penalty 0.77 cr"
+  },
+  {
+   "symbol": "CUMMINSIND",
+   "kind": "court",
+   "headline": "CIT(A) Guwahati relief on FY21 Rs 22.06 cr adjustment",
+   "published": "2026-12-09 19:09 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/CUMMINSIND_09122026190817_SEIntimationLitigation09122026.pdf",
+   "direction_hint": "NONE",
+   "size": "~Rs 5.55 cr refund expected"
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "kind": "court",
+   "headline": "DoT Delhi penalty for subscriber-verification lapse",
+   "published": "2026-12-09 16:07 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/BHARTIARTL_09122026160631_BhartiAirtelReg30disclosure.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs 1.44 lakh"
+  },
+  {
+   "symbol": "PAYTM",
+   "kind": "insider",
+   "headline": "Pre-open block: Elevation/SAIF sell 1.82%; buyers SBI MF, ICICI Pru MF, UTI MF, Goldman, Morgan Stanley (reported)",
+   "published": "2026-12-09 pre-open (already traded)",
+   "url": "https://upstox.com/news/market-news/stocks/mphasi-s-shares-likely-to-change-hands-in-block-deal-on-dec-10-paytm-sees-trade-worth-2-000-crore-on-wednesday/article-204764/",
+   "direction_hint": "NONE",
+   "size": "1.17 cr shares at Rs 1,709.15, ~Rs 2,000 cr, ~3.1% discount"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "MPHASIS",
+   "category": "block_deal",
+   "headline": "Blackstone likely to sell ~9% via block on 10 Dec, floor Rs 2,390",
+   "published": "2026-12-09 19:33 IST (reported, NDTV Profit sources)",
+   "url": "https://upstox.com/news/market-news/stocks/mphasi-s-shares-likely-to-change-hands-in-block-deal-on-dec-10-paytm-sees-trade-worth-2-000-crore-on-wednesday/article-204764/",
+   "substance": "~1.74 cr shares, ~Rs 4,159 cr, floor Rs 2,390 (~2.8% below 8 Dec close 2,458.6). Promoter supply overhang.",
+   "expected_vs_actual": "Not pre-announced by company; Blackstone exit long expected but size/timing new.",
+   "context": "Mixed trend, -17% from 52w high, ATR 3.5%; 20d range 2,307-2,575. IT sector led 9 Dec.",
+   "surprise": "medium",
+   "direction_hint": "DOWN",
+   "watch_at_open": "Block print vs Rs 2,390 floor and named buyers; holding above floor = absorbed.",
+   "linked": [
+    "COFORGE",
+    "PERSISTENT",
+    "LTM"
+   ]
+  },
+  {
+   "symbol": "COALINDIA",
+   "category": "order",
+   "headline": "Solar 975 MW + 2,540 MWh BESS award, ~Rs 8,000 cr project cost",
+   "published": "2026-12-09 20:18 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/COALINDIA_09122026201844_awardf.pdf",
+   "substance": "975 MW AC solar + 635 MW/2,540 MWh BESS, Rs 3.54/3.42 per kWh, ~Rs 8,000 cr capex, 24 months from PPA.",
+   "expected_vs_actual": "New award; no prior expectation; capex commitment not revenue.",
+   "context": "Mom rank low (24th pct), -20% from 52w high, ATR 1.6%, NR7 day; 20d range 380.6-408.2.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Gap >1% on volume holding above 392; fade below 389 = ignored.",
+   "linked": [
+    "NTPC",
+    "NHPC",
+    "TATAPOWER",
+    "ADANIGREEN"
+   ]
+  },
+  {
+   "symbol": "ICICIGI",
+   "category": "rating",
+   "headline": "AM Best upgrades to A- / a-, outlook stable",
+   "published": "2026-12-09 20:18 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/ICICIGI_09122026201617_StockExchangeintimationAMBest.pdf",
+   "substance": "FSR B++ -> A-, ICR bbb+ -> a-; outlook positive -> stable (upgrade flagged since Feb-26 positive outlook).",
+   "expected_vs_actual": "Positive outlook since 27 Feb 2026 made upgrade expected.",
+   "context": "Up trend at 200dma (-0.1%), 5d short build-up, options price 1.58% day; usual news move 0.85%.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Hold above 1,712 with shorts covering; reject below 1,666.",
+   "linked": [
+    "SBILIFE",
+    "HDFCLIFE"
+   ]
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "category": "licensing",
+   "headline": "Polpharma PB019 (guselkumab/Tremfya biosimilar) US & Canada rights",
+   "published": "2026-12-09 19:00 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/Cadilahc_09122026185126_PressRelease09122026.pdf",
+   "substance": "Exclusive licence/supply; Tremfya US sales ~USD 13.6 bn; investigational, no upfront/milestones disclosed.",
+   "expected_vs_actual": "Unexpected but long-dated; no financials to judge.",
+   "context": "Up trend, +12% vs 200dma, short covering 5d, options 1.73% day; above most broker targets; resistance 1,244.5.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Break above 1,244.5 on volume; else noise.",
+   "linked": [
+    "BIOCON",
+    "DRREDDY",
+    "LUPIN"
+   ]
+  },
+  {
+   "symbol": "HAL",
+   "category": "order",
+   "headline": "Rs 650 cr MoD Dornier EO/IR contract",
+   "published": "2026-12-09 15:32 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/HAL_09122026153234_Dornier_contract.pdf",
+   "substance": "Rs 650 cr, 32 Coast Guard Dornier EO/IR upgrade; <1% of order book.",
+   "expected_vs_actual": "Small routine order.",
+   "context": "Closed -1.22% 9 Dec; not in dossier.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No reaction expected.",
+   "linked": [
+    "BEL",
+    "BDL"
+   ]
+  },
+  {
+   "symbol": "BRITANNIA",
+   "category": "treasury",
+   "headline": "Rs 200 cr NIIF Infra Finance NCRPS (tagged 'acquisition')",
+   "published": "2026-12-09 17:03 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_761_WebXMLFile_20261209_170323642.xml",
+   "substance": "Rs 200 cr preference-share investment, no equity; already reported morning 9 Dec.",
+   "expected_vs_actual": "Known; immaterial (~0.2% of mcap).",
+   "context": "Up trend but -7.5% vs 200dma; long build-up.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": []
+  },
+  {
+   "symbol": "IDEA",
+   "category": "tax",
+   "headline": "Rs 10.37 cr GST penalty FY21",
+   "published": "2026-12-09 18:19 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/IDEA_09122026181821_SEIntimationGSTPenalty09122026signed.pdf",
+   "substance": "Rs 10.37 cr penalty + tax/interest; contested.",
+   "expected_vs_actual": "Routine.",
+   "context": "Down trend, long build-up 5d.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": []
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "category": "tax",
+   "headline": "Karnataka tax order ~Rs 15 cr total",
+   "published": "2026-12-09 17:18 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/ULTRACEMCO1_09122026171818_SE_Letter.pdf",
+   "substance": "Tax 7.71 + interest 6.47 + penalty 0.77 cr; 23 cr dropped.",
+   "expected_vs_actual": "Immaterial.",
+   "context": "Was top Nifty loser 9 Dec for other reasons; short build-up 5d.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore filing; watch cement weakness.",
+   "linked": []
+  },
+  {
+   "symbol": "LT",
+   "category": "deal",
+   "headline": "NCLT first-motion order, L&T Power Development merger",
+   "published": "2026-12-09 18:45 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/AB_09122026184434_LT_SE_Intimation_PDLMerger1stMotionOrder_091226.pdf",
+   "substance": "WOS merger, appointed date 1 Apr 2026; procedural, known since July.",
+   "expected_vs_actual": "Known.",
+   "context": "Up trend, long build-up, at resistance 4,200.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": []
+  },
+  {
+   "symbol": "KFINTECH",
+   "category": "deal",
+   "headline": "NCLT admits merger of 3 subsidiaries",
+   "published": "2026-12-09 17:00 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/KFINTECHNSE_09122026165946_Intimation.pdf",
+   "substance": "Internal merger, no shares issued.",
+   "expected_vs_actual": "Procedural.",
+   "context": "Up trend, long build-up.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": []
+  },
+  {
+   "symbol": "SYRMA",
+   "category": "deal+management",
+   "headline": "Rs 10 lakh new subsidiary; director Bharat Anand resigns",
+   "published": "2026-12-09 18:42 / 19:59 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/SYRMASGS_09122026185912_STXDisc_Autocomm.pdf",
+   "substance": "Autocomm Navigation incorporation Rs 10 lakh; resignation reason not read.",
+   "expected_vs_actual": "Immaterial unless resignation reason is adverse.",
+   "context": "+30% vs 200dma, +11.8% in 10 days, at resistance 1,690.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Check resignation letter reason; extended stock vulnerable.",
+   "linked": []
+  },
+  {
+   "symbol": "ALKEM",
+   "category": "other",
+   "headline": "Rs 80 cr rights subscription in Alkem Medtech (WOS)",
+   "published": "2026-12-09 17:44 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/ALKEM_09122026174148_Rightsissueallotmentsigned.pdf",
+   "substance": "Internal capital injection Rs 80 cr.",
+   "expected_vs_actual": "Immaterial.",
+   "context": "Mixed trend, short build-up.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": []
+  }
+ ],
+ "regime": "Rangebound under 26,000 pre-Fed (Nifty 25,963 +0.11% on 9 Dec); IT and PSU banks rewarded, realty/consumer durables/cement punished; FIIs sell via big blocks (Dec MTD -Rs 9,207 cr), DIIs absorb (+Rs 21,134 cr).",
+ "global": "US flat-ish early (S&P 7,259 flat, Nasdaq +0.2% after futures -0.9% on chip/AI jitters); Fed 25bp hike ~98% priced at 00:30 IST; Brent ~$90; USD/JPY 161; USD/INR 92.53 (8 Dec).",
+ "notes": "1) Fed outcome and dots (hike priced; hawkish dots = risk-off for IT/rate-sensitives). 2) MPHASIS block print vs Rs 2,390 floor and buyers. 3) COALINDIA reaction to Rs 8,000 cr solar+BESS award. 4) ICICIGI AM Best upgrade. 5) Unread: SYRMA director resignation reason, PNB road-show cancellation reason, MARICO 17:03 allotment, BAJAJFINSV Nov insurance numbers, 9 Dec FII/DII provisional. 6) No F&O results tomorrow; US CPI 19:00 IST Thu after Indian close."
+}
