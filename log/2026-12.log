@@ -1869,3 +1869,10 @@
 2026-12-09T09:31:26+05:30 momentum dossier 0930: 33 stocks, 0 errors
 2026-12-09T09:31:34+05:30 momentum watch: ENTRY TATAELXSI UP: 4007.90 broke the opening range 4007.60. Stop 3936.00, book half at 4150.80 (2R).
 2026-12-09T09:32:05+05:30 momentum filings: nse_rss ok 194, nse_api ok 4, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-09T09:34:05+05:30 momentum filings: nse_rss ok 219, nse_api ok 4, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-09T09:36:02+05:30 momentum filings: nse_rss ok 219, nse_api ok 4, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-09T09:38:03+05:30 momentum filings: nse_rss ok 219, nse_api ok 4, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-09T09:40:03+05:30 momentum filings: nse_rss ok 219, nse_api ok 4, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-09T09:42:03+05:30 momentum filings: nse_rss ok 219, nse_api ok 4, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-09T09:44:04+05:30 momentum filings: nse_rss ok 219, nse_api ok 4, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-09T09:45:03+05:30 momentum snap 0945: 218 stocks
