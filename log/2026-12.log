@@ -1970,3 +1970,17 @@
 2026-12-09T12:30:32+05:30 momentum snap 1230: 218 stocks
 2026-12-09T12:31:28+05:30 momentum dossier 1230: 35 stocks, 0 errors
 2026-12-09T12:32:05+05:30 momentum filings: nse_rss ok 570, nse_api ok 70, bse_api FAILED; 11 F&O matched, 1 new, 0 alerted
+2026-12-09T12:34:05+05:30 momentum filings: nse_rss FAILED, nse_api ok 70, bse_api FAILED; 8 F&O matched, 0 new, 0 alerted
+2026-12-09T12:36:05+05:30 momentum filings: nse_rss ok 583, nse_api ok 71, bse_api FAILED; 11 F&O matched, 0 new, 0 alerted
+2026-12-09T12:38:03+05:30 momentum filings: nse_rss ok 583, nse_api ok 71, bse_api FAILED; 11 F&O matched, 0 new, 0 alerted
+2026-12-09T12:40:06+05:30 momentum filings: nse_rss ok 591, nse_api ok 71, bse_api FAILED; 11 F&O matched, 0 new, 0 alerted
+2026-12-09T12:41:35+05:30 momentum watch: BOOK HALF TATAELXSI UP: 4153.80 reached 2R (4150.80). Sell half; trail the rest along VWAP, never below entry 4007.60.
+2026-12-09T12:42:06+05:30 momentum filings: nse_rss ok 593, nse_api ok 72, bse_api FAILED; 11 F&O matched, 0 new, 0 alerted
+2026-12-09T12:44:05+05:30 momentum filings: nse_rss ok 595, nse_api ok 74, bse_api FAILED; 11 F&O matched, 0 new, 0 alerted
+2026-12-09T12:46:05+05:30 momentum filings: nse_rss ok 597, nse_api ok 74, bse_api FAILED; 11 F&O matched, 0 new, 0 alerted
+2026-12-09T12:48:05+05:30 momentum filings: nse_rss ok 599, nse_api ok 76, bse_api FAILED; 11 F&O matched, 0 new, 0 alerted
+2026-12-09T12:50:06+05:30 momentum filings: nse_rss ok 600, nse_api ok 77, bse_api FAILED; 11 F&O matched, 0 new, 0 alerted
+2026-12-09T12:52:05+05:30 momentum filings: nse_rss ok 602, nse_api ok 79, bse_api FAILED; 11 F&O matched, 0 new, 0 alerted
+2026-12-09T12:54:05+05:30 momentum filings: nse_rss ok 616, nse_api ok 82, bse_api FAILED; 12 F&O matched, 1 new, 0 alerted
+2026-12-09T12:56:05+05:30 momentum filings: nse_rss ok 620, nse_api ok 84, bse_api FAILED; 12 F&O matched, 0 new, 0 alerted
+2026-12-09T12:58:02+05:30 momentum filings: nse_rss ok 622, nse_api ok 86, bse_api FAILED; 12 F&O matched, 0 new, 0 alerted
