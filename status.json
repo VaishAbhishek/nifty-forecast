@@ -117,7 +117,7 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "196 items",
+    "detail": "222 items",
     "name": "nse_rss",
     "ok": true
    },
@@ -136,7 +136,7 @@
   "matched": 4,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-10T09:10:06+05:30"
+  "ts": "2026-12-10T09:20:06+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
@@ -239,17 +239,17 @@
  "morning": {
   "checks": [
    {
-    "detail": "781 days to 2026-12-08",
+    "detail": "781 days to 2026-12-09",
     "name": "upstox_history",
     "ok": true
    },
    {
-    "detail": "25937.9 via quote",
+    "detail": "25891.15 via quote",
     "name": "open_price",
     "ok": true
    },
    {
-    "detail": "14.43",
+    "detail": "14.45",
     "name": "vix",
     "ok": true
    },
@@ -259,7 +259,7 @@
     "ok": true
    },
    {
-    "detail": "{'expiry': '2026-12-15', 'atm_strike': 25950.0, 'straddle': 388.5, 'pcr': 0.9, 'sessions_left': 5, 'implied_day_move': 2",
+    "detail": "{'expiry': '2026-12-15', 'atm_strike': 25900.0, 'straddle': 353.4, 'pcr': 0.89, 'sessions_left': 4, 'implied_day_move': ",
     "name": "options",
     "ok": true
    },
@@ -269,7 +269,7 @@
     "ok": true
    },
    {
-    "detail": "35 headlines, 12 drivers, 7 sources",
+    "detail": "39 headlines, 13 drivers, 7 sources",
     "name": "news",
     "ok": true
    },
@@ -290,14 +290,14 @@
     "error": null,
     "items": 50,
     "name": "ET Markets",
-    "newest_h": 0.6,
+    "newest_h": 0.9,
     "ok": true
    },
    {
     "error": null,
     "items": 50,
     "name": "ET Stocks",
-    "newest_h": 0.8,
+    "newest_h": 0.9,
     "ok": true
    },
    {
@@ -311,7 +311,7 @@
     "error": null,
     "items": 35,
     "name": "Mint Markets",
-    "newest_h": 0.3,
+    "newest_h": 0.5,
     "ok": true
    },
    {
@@ -325,14 +325,14 @@
     "error": null,
     "items": 100,
     "name": "Google News: Nifty",
-    "newest_h": 0.1,
+    "newest_h": 0.2,
     "ok": true
    },
    {
     "error": null,
-    "items": 28,
+    "items": 23,
     "name": "Google News: FII DII",
-    "newest_h": 0.2,
+    "newest_h": 0.4,
     "ok": true
    },
    {
@@ -344,8 +344,8 @@
    }
   ],
   "ok": true,
-  "seconds": 79.6,
-  "ts": "2026-12-09T09:17:21+05:30",
+  "seconds": 73.1,
+  "ts": "2026-12-10T09:17:14+05:30",
   "verdict": "NO_TRADE"
  },
  "recheck": {
