@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-10",
+ "generated": "10:34",
+ "rules_version": "news-1",
+ "run": "1030",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "HINDALCO",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no reaction",
+   "headline": "Novelis 8-K: USD 290.8m tax-exempt Baldwin County revenue bonds (5%, 2056) funding Bay Minette mill capex",
+   "news_time": "2026-12-10 09:58",
+   "reason_skipped": "Routine capex financing, <2% of Novelis revenue, on EDGAR since 9 Dec; stock -0.4%, relvol 0.8"
+  },
+  {
+   "symbol": "HAL",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "fading",
+   "headline": "Defence rally (HAL, BEL, BDL); no market-hours cause found, Rs 650 cr MoD contract from 9 Dec is small and stale",
+   "news_time": "2026-12-10 09:15",
+   "reason_skipped": "No fresh cause; HAL faded from +4.5% to +2.1%, now 1.2% below VWAP; not a momentum pick"
+  },
+  {
+   "symbol": "BDL",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "fading",
+   "headline": "Defence sector rally, no company news found",
+   "news_time": "2026-12-10 09:15",
+   "reason_skipped": "No cause found; +4.4% faded to +2.4%, below VWAP"
+  },
+  {
+   "symbol": "TATAELXSI",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "weak",
+   "headline": "Reuters: Tata Sons to tell RBI it aims to list within six months of shareholder approval",
+   "news_time": "2026-12-10 10:21",
+   "reason_skipped": "Reported via sources, long-dated, no direct listed-company impact; Tata names move with IT/market selling, not on this"
+  }
+ ]
+}
