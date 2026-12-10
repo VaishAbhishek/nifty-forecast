@@ -84,12 +84,12 @@
     "ok": true
    },
    {
-    "detail": "18 filled",
+    "detail": "16 filled",
     "name": "swing_followup",
     "ok": true
    },
    {
-    "detail": "2 logged, day +2.2R",
+    "detail": "1 logged, day +0.0R",
     "name": "engine_trades",
     "ok": true
    },
@@ -99,30 +99,30 @@
     "ok": true
    },
    {
-    "detail": "41 scored (0 picks), 0 failed",
+    "detail": "33 scored (0 picks), 0 failed",
     "name": "news_picks",
     "ok": true
    },
    {
-    "detail": "49 filled",
+    "detail": "51 filled",
     "name": "news_followup",
     "ok": true
    }
   ],
   "code": "619c492dfc",
   "ok": true,
-  "ts": "2026-12-09T16:06:25+05:30"
+  "ts": "2026-12-10T16:06:16+05:30"
  },
  "momentum_filings": {
   "alerted": 0,
   "checks": [
    {
-    "detail": "751 items",
+    "detail": "773 items",
     "name": "nse_rss",
     "ok": true
    },
    {
-    "detail": "146 items",
+    "detail": "159 items",
     "name": "nse_api",
     "ok": true
    },
@@ -133,10 +133,10 @@
    }
   ],
   "code": "619c492dfc",
-  "matched": 29,
+  "matched": 32,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-10T15:50:06+05:30"
+  "ts": "2026-12-10T16:10:05+05:30"
  },
  "momentum_newscheck": {
   "checks": [],

@@ -141,13 +141,13 @@
 {"atr": 7.69, "date": "2026-12-09", "direction": "UP", "or_high": 175.25, "or_low": 169.0, "relvol": 6.6, "rules_version": 3, "symbol": "SWIGGY", "trade": {"entry": 175.25, "entry_i": 0, "exit_i": 378, "r": 1.13, "status": "closed"}}
 {"atr": 143.18, "date": "2026-12-09", "direction": "UP", "or_high": 4007.6, "or_low": 3936.0, "relvol": 6.6, "rules_version": 3, "symbol": "TATAELXSI", "trade": {"entry": 4007.6, "entry_i": 6, "exit_i": 378, "r": 2.41, "status": "closed"}}
 {"atr": 17.24, "date": "2026-12-09", "direction": "UP", "or_high": 569.8, "or_low": 553.05, "relvol": 5.6, "rules_version": 3, "symbol": "KPITTECH", "trade": {"entry": 569.8, "entry_i": 39, "exit_i": 378, "r": 1.09, "status": "closed"}}
-{"atr": 3.72, "date": "2026-12-10", "direction": "UP", "or_high": 156.7, "or_low": 154.0, "relvol": 29.2, "rules_version": 3, "symbol": "SAIL", "trade": null}
-{"atr": 84.75, "date": "2026-12-10", "direction": "DOWN", "or_high": 2487.0, "or_low": 2441.2, "relvol": 16.4, "rules_version": 3, "symbol": "MPHASIS", "trade": null}
-{"atr": 31.01, "date": "2026-12-10", "direction": "DOWN", "or_high": 1250.3, "or_low": 1230.0, "relvol": 10.9, "rules_version": 3, "symbol": "ZYDUSLIFE", "trade": null}
-{"atr": 151.65, "date": "2026-12-10", "direction": "DOWN", "or_high": 4148.0, "or_low": 4066.0, "relvol": 7.4, "rules_version": 3, "symbol": "TATAELXSI", "trade": null}
-{"atr": 6.66, "date": "2026-12-10", "direction": "UP", "or_high": 188.99, "or_low": 187.01, "relvol": 5.6, "rules_version": 3, "symbol": "ADANIPOWER", "trade": null}
-{"atr": 7.18, "date": "2026-12-10", "direction": "DOWN", "or_high": 271.0, "or_low": 266.9, "relvol": 4.9, "rules_version": 3, "symbol": "POWERGRID", "trade": null}
-{"atr": 5.76, "date": "2026-12-10", "direction": "UP", "or_high": 174.5, "or_low": 170.72, "relvol": 4.6, "rules_version": 3, "symbol": "MOTHERSON", "trade": null}
-{"atr": 8.81, "date": "2026-12-10", "direction": "DOWN", "or_high": 186.0, "or_low": 183.72, "relvol": 4.1, "rules_version": 3, "symbol": "SWIGGY", "trade": null}
-{"atr": 33.64, "date": "2026-12-10", "direction": "DOWN", "or_high": 1283.3, "or_low": 1264.7, "relvol": 3.9, "rules_version": 3, "symbol": "360ONE", "trade": null}
-{"atr": 32.43, "date": "2026-12-10", "direction": "DOWN", "or_high": 957.0, "or_low": 942.3, "relvol": 3.7, "rules_version": 3, "symbol": "TECHM", "trade": null}
+{"atr": 3.72, "date": "2026-12-10", "direction": "UP", "or_high": 156.7, "or_low": 154.0, "relvol": 29.2, "rules_version": 3, "symbol": "SAIL", "trade": {"status": "cancelled"}}
+{"atr": 84.75, "date": "2026-12-10", "direction": "DOWN", "or_high": 2487.0, "or_low": 2441.2, "relvol": 16.4, "rules_version": 3, "symbol": "MPHASIS", "trade": {"entry": 2441.2, "entry_i": 0, "exit_i": 379, "r": -0.39, "status": "closed"}}
+{"atr": 31.01, "date": "2026-12-10", "direction": "DOWN", "or_high": 1250.3, "or_low": 1230.0, "relvol": 10.9, "rules_version": 3, "symbol": "ZYDUSLIFE", "trade": {"entry": 1230.0, "entry_i": 0, "exit_i": 9, "r": -1.0, "status": "stopped"}}
+{"atr": 151.65, "date": "2026-12-10", "direction": "DOWN", "or_high": 4148.0, "or_low": 4066.0, "relvol": 7.4, "rules_version": 3, "symbol": "TATAELXSI", "trade": {"entry": 4066.0, "entry_i": 2, "exit_i": 379, "r": 0.39, "status": "closed"}}
+{"atr": 6.66, "date": "2026-12-10", "direction": "UP", "or_high": 188.99, "or_low": 187.01, "relvol": 5.6, "rules_version": 3, "symbol": "ADANIPOWER", "trade": {"entry": 188.99, "entry_i": 4, "exit_i": 379, "r": 0.26, "status": "closed"}}
+{"atr": 7.18, "date": "2026-12-10", "direction": "DOWN", "or_high": 271.0, "or_low": 266.9, "relvol": 4.9, "rules_version": 3, "symbol": "POWERGRID", "trade": {"entry": 266.9, "entry_i": 1, "exit_i": 379, "r": 0.73, "status": "closed"}}
+{"atr": 5.76, "date": "2026-12-10", "direction": "UP", "or_high": 174.5, "or_low": 170.72, "relvol": 4.6, "rules_version": 3, "symbol": "MOTHERSON", "trade": {"status": "cancelled"}}
+{"atr": 8.81, "date": "2026-12-10", "direction": "DOWN", "or_high": 186.0, "or_low": 183.72, "relvol": 4.1, "rules_version": 3, "symbol": "SWIGGY", "trade": {"entry": 183.72, "entry_i": 2, "exit_i": 78, "r": -1.0, "status": "stopped"}}
+{"atr": 33.64, "date": "2026-12-10", "direction": "DOWN", "or_high": 1283.3, "or_low": 1264.7, "relvol": 3.9, "rules_version": 3, "symbol": "360ONE", "trade": {"status": "cancelled"}}
+{"atr": 32.43, "date": "2026-12-10", "direction": "DOWN", "or_high": 957.0, "or_low": 942.3, "relvol": 3.7, "rules_version": 3, "symbol": "TECHM", "trade": {"status": "cancelled"}}
