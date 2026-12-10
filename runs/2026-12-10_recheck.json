@@ -1,0 +1,268 @@
+{
+ "f30_high": 26008.25,
+ "f30_low": 25832.35,
+ "f30_range": 175.90000000000146,
+ "last": 25930.95,
+ "levels": {
+  "dist20_pct": 1.96,
+  "hi20": 26150.55,
+  "hi5": 26142.05,
+  "lo20": 25054.4,
+  "lo5": 25457.15,
+  "pdc": 25963.35,
+  "pdh": 26041.85,
+  "pdl": 25840.2,
+  "pivot": 25948.47,
+  "r1": 26056.73,
+  "r2": 26150.12,
+  "s1": 25855.08,
+  "s2": 25746.82
+ },
+ "move_pct": 0.15372047977783632,
+ "move_pts": 39.79999999999927,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Outlook: Breakout Above 26,000 Key for Upside Momentum - Jainam"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Opening Bell: Sensex Gains 28 Points, Nifty 50 Slips 27 Points as IT Stocks Drag"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "NIFTY50, SENSEX recover early losses after weak open on Dec 10; TCS, Infosys, other IT stocks among top losers"
+  },
+  {
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Asian stock markets capitalize on Broadcom\u2019s upgraded guidance, ignore hawkish Fed policy"
+  },
+  {
+   "label": {
+    "catalyst": "fed",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Gold, silver prices today, 10 Dec 2026: MCX gold, silver rates in India dips after US Fed meet, hawkish 2027 dot print"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Mphasis shares fall 3% as 11.8% stake changes hands in Rs 5,545 crore block deal"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Outlook: Recovery Bias Above 26,000; Eyes 26,300\u201327,000 - Geojit Investments Limited"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "F&O Quote - Live FNO BSE/NSE Quote, Nifty Quotes, Indian Stock Market BSE/NSE Price Increase, Chart, Open Interest Analysis"
+  },
+  {
+   "label": {
+    "catalyst": "earnings",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "From losses to profits: 14 stocks stage earnings turnaround; Ather, Tata Motors among them"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Oil prices fall as US crude inventories rise, stronger dollar weighs"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Mint Markets",
+   "title": "HFCL demerger: Multibagger return of 163% in 2026! Company to split into two firms; check share swap ratio"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Godrej Industries among 5 stocks showing RSI Trending Up"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": 0.286,
+ "open": 25891.15,
+ "or_high": 25997.6,
+ "or_low": 25832.35,
+ "orb": 0,
+ "p_n": 232,
+ "p_range_morning": 0.314,
+ "p_range_new": 0.642,
+ "range_so_far": 175.90000000000146,
+ "reason": "the morning call was to stand aside; this update is information only",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 864.25,
+    "name": "HDFC Bank",
+    "pct": -0.26
+   },
+   {
+    "last": 1312.4,
+    "name": "Reliance",
+    "pct": -0.94
+   },
+   {
+    "last": 1668.2,
+    "name": "ICICI Bank",
+    "pct": 0.17
+   },
+   {
+    "last": 1230.0,
+    "name": "Infosys",
+    "pct": -1.82
+   },
+   {
+    "last": 2027.6,
+    "name": "Bharti Airtel",
+    "pct": -0.16
+   },
+   {
+    "last": 2666.5,
+    "name": "TCS",
+    "pct": -0.98
+   },
+   {
+    "last": 4130.0,
+    "name": "L&T",
+    "pct": -0.18
+   },
+   {
+    "last": 301.4,
+    "name": "ITC",
+    "pct": 0.3
+   },
+   {
+    "last": 1137.1,
+    "name": "SBI",
+    "pct": 0.41
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 64142.6,
+    "name": "Bank",
+    "pct": -0.24
+   },
+   {
+    "last": 28726.2,
+    "name": "Financials",
+    "pct": -0.18
+   },
+   {
+    "last": 34595.5,
+    "name": "IT",
+    "pct": -1.56
+   },
+   {
+    "last": 28411.85,
+    "name": "Auto",
+    "pct": 0.54
+   },
+   {
+    "last": 30375.55,
+    "name": "Pharma",
+    "pct": -0.05
+   },
+   {
+    "last": 11847.75,
+    "name": "Metal",
+    "pct": -0.76
+   },
+   {
+    "last": 49261.95,
+    "name": "FMCG",
+    "pct": 0.0
+   },
+   {
+    "last": 37066.25,
+    "name": "Energy",
+    "pct": 0.33
+   },
+   {
+    "last": 942.95,
+    "name": "Realty",
+    "pct": 0.1
+   }
+  ]
+ },
+ "status": "STILL NO TRADE",
+ "vix_morning": 14.35,
+ "vix_now": 14.28
+}
