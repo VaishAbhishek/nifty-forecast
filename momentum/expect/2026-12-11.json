@@ -1,0 +1,467 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-10T21:07:56+05:30",
+ "events": [
+  {
+   "symbol": null,
+   "type": "results",
+   "time": "n/a",
+   "detail": "No F&O company results on 11 Dec (off-season); none reported evening 10 Dec.",
+   "source": "https://www.niftytrader.in/results-calendar"
+  },
+  {
+   "symbol": "SAIL",
+   "type": "other",
+   "time": "market hours (retail OFS day)",
+   "detail": "Govt OFS retail day: 2.89 cr shares retail + 5 lakh employees; floor Rs148 (~6.8% below 10 Dec close 158.74). Non-retail 10 Dec 6.74x (87.71 cr bid vs 13.01 cr); full green shoe -> 7% / 28.91 cr shares, ~Rs4,279 cr.",
+   "source": "https://upstox.com/news/market-news/stocks/sail-ofs-govt-to-exercise-full-greenshoe-option-after-6-74x-subscription-on-day-1-retail-bidding-on-dec-11/article-204846/"
+  },
+  {
+   "symbol": "NAVINFLUOR",
+   "type": "board_meeting",
+   "time": "unknown",
+   "detail": "Board considers stock split of Rs2 FV shares; ratio not decided (media expect 2-for-1, rumour). Stock ~+26% in a month.",
+   "source": "https://www.kotakneo.com/news/stocks/navin-fluorine-stock-split-board-to-consider-share-division-on-11-december-after-191-percent-five-year-rally/"
+  },
+  {
+   "symbol": "BANKINDIA",
+   "type": "board_meeting",
+   "time": "unknown",
+   "detail": "Board considers AT1/Tier-2 bond raising for FY27; amount not disclosed.",
+   "source": "https://www.businesstoday.in/markets/stocks/story/bank-of-india-shares-climb-4-ahead-of-board-meeting-to-consider-bond-fundraising-571642-2026-12-07"
+  },
+  {
+   "symbol": "PATANJALI",
+   "type": "ex_date",
+   "time": "before open",
+   "detail": "Record date 11 Dec for Rs1.25 2nd interim dividend; ex-date inferred same day (T+1).",
+   "source": "https://www.kotakneo.com/news/stocks/patanjali-foods-declares-interim-dividend-per-share-fixes-december-11-as-record-date/"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "open",
+   "detail": "Mainboard IPO listings (non-F&O): Integris Medtech, TMC Transformers, Travelstack Tech; InCred Holdings IPO closes.",
+   "source": "https://www.ipoji.com/blog/mainboard-ipos-december-2026/"
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "type": "index_change",
+   "time": "effective 21 Dec (passive trades likely 18 Dec close)",
+   "detail": "Sensex: SHRIRAMFIN in, TRENT out; Sensex50: DIVISLAB in, WIPRO out; BSE100 in MCX,VEDL,LAURUSLABS,BHEL,GVT&D; out PNB,GODREJCP,SRF,SHREECEM,HAVELLS.",
+   "source": "https://www.tradingview.com/news/cnbctv:e1b6f3b4d094b:0/"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "n/a",
+   "detail": "No expiry on 11 Dec. Nifty weekly Tue 15 Dec; stock/index monthly Tue 29 Dec; Sensex weekly Thu 17 Dec.",
+   "source": "https://www.quantsapp.com/expiry-calendar"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "11 Dec ~17:00 IST",
+   "detail": "RBI weekly forex reserves (routine, unverified). UK Oct GDP ~12:30 IST; Fed speakers Goolsbee, Cook, Waller; US govt funding deadline Fri (shutdown tail risk). No major US data Fri.",
+   "source": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+  },
+  {
+   "symbol": null,
+   "type": "monthly_data",
+   "time": "Mon 14 Dec 16:00 IST",
+   "detail": "India Nov CPI (PIB says 14 Dec, not 12 Dec); Oct 6.09%; Reuters poll median 6.3% (5.5-6.6%). WPI Mon 14 Dec 12:00.",
+   "source": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2335416&reg=3&lang=1"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "next week",
+   "detail": "US PPI Tue 15 Dec; US retail sales/flash PMIs Wed 16; BoE 17:30 & ECB 18:45 IST Thu 17; BoJ ~08:30 IST Fri 18.",
+   "source": "https://fxnx.com/en/blog/december-2026-central-bank-fortnight-fomc-ecb-boe-boj-snb-2"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "done 10 Dec 00:30 & 19:00 IST",
+   "detail": "FOMC +25bp to 4.00-4.25% (12-0), end-2027 median dot 4.6% (from 4.1%), hawkish. US Nov CPI -0.1% m/m, 3.7% y/y in line; core 0.2% m/m (softer vs 0.3% in some previews), 2.9% y/y.",
+   "source": "https://www.stocktitan.net/articles/fed-rate-decision-december-9-2026"
+  }
+ ],
+ "expectations": [
+  {
+   "symbol": "AUBANK",
+   "reports": "not results - QIP closed 10 Dec 20:26/20:33",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Business Upturn (launch, indicative Rs950)",
+     "url": "https://businessupturn.com/business/corporates/au-small-finance-bank-launches-qip-of-up-to-rs6-000-crore-at-an-indicative-rs950-per-share/",
+     "published": "2026-12-07 19:38 IST"
+    },
+    {
+     "name": "Kotak Neo (floor Rs992.25)",
+     "url": "https://www.kotakneo.com/news/stocks/au-small-finance-bank-qip-opens-to-raise-6000-crore-with-4000-crore-base-issue-and-992-25-floor-price/",
+     "published": "2026-12-08 10:51 IST"
+    }
+   ],
+   "watch": "Expected Rs6,000 cr at ~Rs950; got Rs960 with full upsize, ~5x demand. Holds >=960 at open = overhang cleared.",
+   "valuation": "not found",
+   "analysts": "not found",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "SAIL",
+   "reports": "not results - Govt OFS retail day 11 Dec",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Business Today (OFS announced, floor Rs148)",
+     "url": "https://www.businesstoday.in/markets/story/centre-to-sell-up-to-7-stake-in-sail-sets-ofs-floor-price-at-rs-148-per-share-572236-2026-12-09",
+     "published": "2026-12-09"
+    }
+   ],
+   "watch": "Retail subscription and whether price holds above Rs150-155 while 7% supply settles.",
+   "valuation": "not found",
+   "analysts": "not found",
+   "holdings": "Sep-26 qtr FII +0.21pp to 7.30% (7th straight rise); promoter/MF not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "MPHASIS",
+   "reports": "not results - Blackstone block executed 10 Dec",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Business Upturn",
+     "url": "https://businessupturn.com/finance/stock-market/mphasis-block-deal-rs-5545-crore-above-floor-blackstone-december-10/",
+     "published": "2026-12-10 14:50 IST"
+    }
+   ],
+   "watch": "Expected 1.74 cr at floor 2,390; got 2.26 cr at 2,450.10 (upsized). Buyer names in bulk-deal file.",
+   "valuation": "not found",
+   "analysts": "not found",
+   "holdings": "Blackstone 30.53% end-Sep -> below 20% (reported), 180-day lock-up",
+   "past_reactions": "not found"
+  }
+ ],
+ "official": [
+  {
+   "symbol": "SAIL",
+   "kind": "insider",
+   "headline": "Govt OFS non-retail 6.74x; full green shoe exercised (7%), retail day 11 Dec",
+   "published": "2026-12-10 17:00 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/kavasare_10122026165836_OversubscriptionNotice_saiL.pdf",
+   "direction_hint": "NONE",
+   "size": "28.91 cr shares, ~Rs4,279 cr at floor Rs148; Govt ~65% -> ~58%"
+  },
+  {
+   "symbol": "MPHASIS",
+   "kind": "insider",
+   "headline": "Blackstone block upsized: 2.26 cr shares at Rs2,450.10",
+   "published": "2026-12-10 ~14:30 IST",
+   "url": "https://squawknews.com/news/1041046-blackstone-sells-11-8-stake-in-mphasis-for-5-500-crore-holding-falls-below-20",
+   "direction_hint": "NONE",
+   "size": "Rs5,545 cr, ~11.8% (reported)"
+  },
+  {
+   "symbol": "PNB",
+   "kind": "rating",
+   "headline": "India Ratings affirms IND AAA/Stable; AT1 AA+, Tier-2 AAA (amounts reduced)",
+   "published": "2026-12-10 18:52 IST",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/pnb2_10122026184809_Intimation_Rating_India_Rating_10122026_DS.pdf",
+   "direction_hint": "NONE",
+   "size": "AT1 Rs9,800 cr, Tier-2 Rs13,587 cr, CDs Rs60,000 cr"
+  },
+  {
+   "symbol": "MAHABANK",
+   "kind": "rating",
+   "headline": "Acuite reaffirms AT1 AA/Stable, Tier-2 AA+/Stable; proposed Rs1,000 cr Tier-2 rating withdrawn",
+   "published": "2026-12-10 19:49 IST",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/MAHABANK_10122026194821_LettertoSE_Credit_Ratings_10122026.pdf",
+   "direction_hint": "NONE",
+   "size": "12 of 13 instruments, Rs100-880 cr each"
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "kind": "usfda",
+   "headline": "APL Healthcare Unit-IV USFDA pre-approval inspection, zero observations",
+   "published": "2026-12-10 10:26 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/AUROPHARMA_10122026102615_LtrToSEsAPLHCUnitIVUSFDAInspection10122026.pdf",
+   "direction_hint": "NONE",
+   "size": "already traded 10 Dec (+0.7%)"
+  },
+  {
+   "symbol": "BEL",
+   "kind": "tender",
+   "headline": "Rs755 cr further orders since 13 Nov",
+   "published": "2026-12-10 ~15:16 IST",
+   "url": "https://blog.perivis.com/2026/12/10/bel-order-receipt-highlights-2/",
+   "direction_hint": "NONE",
+   "size": "Rs755 cr, routine"
+  },
+  {
+   "symbol": "HAL",
+   "kind": "tender",
+   "headline": "MoD Rs650 cr EO/IR upgrade on 32 ICG Dorniers",
+   "published": "2026-12-09 (PIB)",
+   "url": "https://www.lifeofsoldiers.com/2026/12/10/mod-inks-rs-650-crore-contract-with-hal-for-procurement-installation-integration-of-upgraded-electro-optical-infra-red-system-on-32-icg-dornier-aircraft",
+   "direction_hint": "NONE",
+   "size": "Rs650 cr, already traded"
+  },
+  {
+   "symbol": "PETRONET",
+   "kind": "sebi",
+   "headline": "Paid NSE/BSE LODR Reg 17(1) fines",
+   "published": "2026-12-10 13:27 IST",
+   "url": "https://www.angelone.in/news/stocks/petronet-lng-pays-5-42-800-penalty-for-sebi-listing-norms-violation",
+   "direction_hint": "NONE",
+   "size": "Rs10.86 lakh total"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "AUBANK",
+   "category": "fundraise",
+   "headline": "QIP closed: Rs6,000 cr at Rs960",
+   "published": "2026-12-10 20:33 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/SUMIT1_10122026203228_Press_Release_submission.pdf",
+   "substance": "6.25 cr shares at Rs960 to 58 QIBs; full Rs2,000 cr upsize; ~5x demand; CAR 18.5%->23.3%; ~8% dilution; price ~0.9% above 10 Dec close 951.",
+   "expected_vs_actual": "Expected ~Rs950 indicative, Rs6,000 cr max; actual Rs960, max size - mildly better.",
+   "context": "Not in dossier. Fell 1.8% into close at 951; issue priced above market.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Open/hold above 960 confirms; slip below 951 = dilution selling.",
+   "linked": [
+    "IDFCFIRSTB",
+    "BANDHANBNK",
+    "RBLBANK",
+    "UJJIVANSFB"
+   ]
+  },
+  {
+   "symbol": "SAIL",
+   "category": "insider",
+   "headline": "OFS 6.74x non-retail, green shoe exercised; retail day 11 Dec",
+   "published": "2026-12-10 17:00 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/kavasare_10122026165836_OversubscriptionNotice_saiL.pdf",
+   "substance": "Floor Rs148 vs close 158.74 (-2.2%). 7% (28.91 cr shares, ~Rs4,279 cr) sold; retail 2.89 cr shares on 11 Dec.",
+   "expected_vs_actual": "Green shoe was optional; full exercise on strong demand - expected-to-better.",
+   "context": "Not in dossier. Stock dropped ~2-5% on OFS; supply pins price near floor until retail settles.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Holds >155 with retail demand = UP after OFS; drift to 150 = pinned.",
+   "linked": [
+    "NMDC",
+    "COALINDIA",
+    "JSWSTEEL",
+    "TATASTEEL",
+    "JINDALSTEL"
+   ]
+  },
+  {
+   "symbol": "MPHASIS",
+   "category": "insider",
+   "headline": "Blackstone block upsized at Rs2,450.10",
+   "published": "2026-12-10 ~14:30 IST",
+   "url": "https://businessupturn.com/finance/stock-market/mphasis-block-deal-rs-5545-crore-above-floor-blackstone-december-10/",
+   "substance": "2.26 cr shares (vs 1.74 cr marketed) at 2,450.10, 2.5% above floor; Rs5,545 cr; close 2,459 (-2.6%).",
+   "expected_vs_actual": "Expected floor 2,390 and 1.74 cr; actual higher price and bigger size.",
+   "context": "Uptrend, long build-up into deal; closed at block price; IT index fell 1.85% today.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Holding 2,450 block price = supply absorbed; break below = buyers flipping.",
+   "linked": [
+    "COFORGE",
+    "PERSISTENT",
+    "LTM"
+   ]
+  },
+  {
+   "symbol": "GODFRYPHLP",
+   "category": "operations",
+   "headline": "Second insurance tranche Rs120 cr for warehouse fire",
+   "published": "2026-12-10 19:16 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/PANKAJCHAWLA_10122026190351_Fire_Incident_update.pdf",
+   "substance": "Rs120 cr received; total Rs220 cr of Rs344.49 cr claim (~64%); ~1.3% of mcap.",
+   "expected_vs_actual": "Rs100 cr interim in July; payout continuing as expected; pace slightly reassuring.",
+   "context": "Downtrend, -14% vs 200DMA, short build-up; options day move 3.1% >> news size.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Gap up held above 1,760 with volume; otherwise ignore.",
+   "linked": [
+    "ITC"
+   ]
+  },
+  {
+   "symbol": "BANKBARODA",
+   "category": "other",
+   "headline": "MCLR +10bp all tenors from 12 Dec",
+   "published": "2026-12-10 18:38 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/BANKBARODA_10122026183801_SEMCLR.pdf",
+   "substance": "1-yr MCLR 8.85%->8.95%, overnight 7.85%->7.95%; EGM 21 Dec item 1 withdrawn.",
+   "expected_vs_actual": "No expectation found; follows hawkish Fed and rising funding costs.",
+   "context": "Not in dossier; close 294.80.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Whether other PSU banks follow MCLR hikes.",
+   "linked": [
+    "PNB",
+    "CANBK",
+    "UNIONBANK",
+    "SBIN"
+   ]
+  },
+  {
+   "symbol": "ADANIGREEN",
+   "category": "other",
+   "headline": "410 MW 25-yr PPAs with AESL trading arm",
+   "published": "2026-12-10 17:48 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/ADANIGREEN_10122026174742_Letters.pdf",
+   "substance": "50 MW solar Rs2.70/kWh, 360 MW wind Rs3.80/kWh with Powerpulse (AESL WOS); intra-group.",
+   "expected_vs_actual": "Not expected; intra-group related-party, small.",
+   "context": "Not in dossier; AGEL 1,185 flat, AESL +2.9% today.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No reaction expected.",
+   "linked": [
+    "ADANIENSOL",
+    "ADANIENT",
+    "ADANIPOWER"
+   ]
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "category": "deal",
+   "headline": "50% of REDS S.r.l. (Moto2 team) for EUR1.2 mn",
+   "published": "2026-12-10 19:28 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/TVSMOTOR_10122026192817_NSEBSEAcquisitionreds_sd.pdf",
+   "substance": "~Rs12 cr cash via TVS Motor Singapore; branding/racing.",
+   "expected_vs_actual": "Immaterial.",
+   "context": "Short build-up 5d; close 4,320 (-1.9%).",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": []
+  },
+  {
+   "symbol": "PNB",
+   "category": "rating",
+   "headline": "India Ratings affirms AAA/Stable",
+   "published": "2026-12-10 18:52 IST",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/pnb2_10122026184809_Intimation_Rating_India_Rating_10122026_DS.pdf",
+   "substance": "Affirmation; AT1 Rs9,800 cr AA+, Tier-2 Rs13,587 cr AAA.",
+   "expected_vs_actual": "Routine affirmation.",
+   "context": "Uptrend +31% vs 200DMA; out of BSE100 21 Dec; close 151.18.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": []
+  },
+  {
+   "symbol": "MAHABANK",
+   "category": "rating",
+   "headline": "Acuite reaffirms AT1 AA / Tier-2 AA+",
+   "published": "2026-12-10 19:49 IST",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/MAHABANK_10122026194821_LettertoSE_Credit_Ratings_10122026.pdf",
+   "substance": "Reaffirmed; proposed Rs1,000 cr Tier-2 rating withdrawn.",
+   "expected_vs_actual": "Routine.",
+   "context": "All-time high ~107, +31% vs 200DMA, long build-up; extended.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore news; price is momentum-driven.",
+   "linked": []
+  },
+  {
+   "symbol": "ICICIBANK",
+   "category": "regulatory",
+   "headline": "IBU prices USD60 mn 5-yr FRN at SOFR+140bp",
+   "published": "2026-12-10 18:56 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_10122026185434_NSEBSE10122026.pdf",
+   "substance": "USD60 mn under USD7.5 bn GMTN; allot 17 Dec.",
+   "expected_vs_actual": "Routine funding.",
+   "context": "Uptrend, long build-up.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": []
+  },
+  {
+   "symbol": "ABCAPITAL",
+   "category": "regulatory",
+   "headline": "ABSLI to invest ~Rs250 cr in DCB Bank preferential",
+   "published": "2026-12-10 17:14 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/rsrai_10122026170421_ABCL_DCB_disclosure_Finalsigned.pdf",
+   "substance": "1.13 cr shares at Rs220.53; insurer treasury investment.",
+   "expected_vs_actual": "Immaterial to ABCAPITAL.",
+   "context": "Mixed trend, short build-up.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": []
+  },
+  {
+   "symbol": "NAUKRI",
+   "category": "deal",
+   "headline": "Medcords 14.18% stake exit completed",
+   "published": "2026-12-10 16:43 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/NAUKRI2_10122026164255_IEIL_Reg30_Medcords.pdf",
+   "substance": "Token consideration (~Rs5,000 disclosed earlier); immaterial.",
+   "expected_vs_actual": "Already disclosed.",
+   "context": "+6.8% jump was 9 Dec; -1.3% on 10 Dec to 1,283.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": []
+  },
+  {
+   "symbol": "ATHERENERG",
+   "category": "fundraise",
+   "headline": "ESOP allotment 86,381 shares",
+   "published": "2026-12-10 15:53 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_24448_WebXMLFile_20261210_155351019.xml",
+   "substance": "Routine ESOP; not a fund raise.",
+   "expected_vs_actual": "Routine.",
+   "context": "Uptrend, near 52w high.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": []
+  },
+  {
+   "symbol": "YESBANK",
+   "category": "fundraise",
+   "headline": "ESOP/RSU allotment 9.71 lakh shares",
+   "published": "2026-12-10 20:04 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/ALTERATION_OF_CAPITAL_AND_FUND_RAISING_2304_WebXMLFile_20261210_200422605.xml",
+   "substance": "Rs83.4 lakh; routine.",
+   "expected_vs_actual": "Routine.",
+   "context": "Close 18.07 (-1.2%).",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": []
+  }
+ ],
+ "regime": "Risk-off after hawkish Fed hike: Nifty 25,719 (-0.94%) broke a 4-day rise, all sectors red; IT (-1.85%) gave back its week-long lead, Reliance/metals lag, defence/autos/consumer defensive leaders; FIIs choppy net sellers MTD (~-5,800 cr to 9 Dec), DIIs absorbing.",
+ "global": "Fed +25bp to 4.00-4.25% with hawkish dots; US CPI in line/core soft but S&P -1.1%, Dow -1.7%, Nasdaq -0.8% mid-session; UST10y ~4.96%; Brent ~$90; USD/INR 92.75.",
+ "notes": "1) Gap direction: US down 1%+ overnight - check GIFT Nifty (not found tonight). 2) AUBANK vs Rs960 QIP price. 3) SAIL retail OFS demand and price vs Rs148 floor. 4) MPHASIS vs Rs2,450 block price; buyers in bulk-deal file. 5) NAVINFLUOR split ratio and BANKINDIA bond size during the day. 6) Dossier 2040 prices look like 9 Dec closes for some names (NAUKRI 1,300 +6.8% was 9 Dec; 10 Dec close 1,283) - use bhavcopy for levels. 7) 10 Dec FII/DII provisional not found. 8) India CPI is Mon 14 Dec, not Sat."
+}
