@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-10",
+ "generated": "14:31",
+ "rules_version": "news-1",
+ "run": "1430",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "CDSL",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "no cause",
+   "headline": "Unusual +2% burst to ~1452 at 13:15 on 5.3x volume pace; no cause found (at most weak sympathy with NSE shares' record high; Nov demat additions were weak, a negative)",
+   "news_time": "",
+   "reason_skipped": "No cause found; move faded to 1440.8 (+0.54% day) from 1456 high, relvol 1.4, peer BSE -2.1%"
+  },
+  {
+   "symbol": "PETRONET",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no reaction",
+   "headline": "Penalty paid for SEBI LODR non-compliance (likely recurring board-composition fine, amount not confirmed; past fines Rs 3-7 lakh)",
+   "news_time": "2026-12-10 13:27 IST",
+   "reason_skipped": "Immaterial vs revenue; stock 346.15 (-0.14%), below VWAP, relvol 1.0"
+  },
+  {
+   "symbol": "ALKEM",
+   "direction": "NONE",
+   "news_type": "management",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no reaction",
+   "headline": "Rishi Vyas appointed Senior Management Personnel w.e.f. 10 Dec; earlier 'acquisition' filing is Rs 80 cr rights subscription in own subsidiary Alkem Medtech",
+   "news_time": "2026-12-10 13:32 IST",
+   "reason_skipped": "Routine, not material; stock 5087.5 (+0.58%), below VWAP"
+  }
+ ]
+}
