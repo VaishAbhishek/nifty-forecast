@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-10",
+ "generated": "13:34",
+ "rules_version": "news-1",
+ "run": "1330",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "SWIGGY",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "weak",
+   "headline": "Day-2 follow-through on 8-9 Dec Instamart exit from ~10 cities / easing quick-commerce competition (Inc42, Elara, Kotak notes); no fresh 10 Dec trigger found",
+   "news_time": "2026-12-09 10:59",
+   "reason_skipped": "News is a day old, not session-fresh; +5.6% (2.3x usual) faded from 196.4 high to 192.55, res_10d 196 rejected; news_history next-day continuation 39%"
+  },
+  {
+   "symbol": "CROMPTON",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Unusual +2.2% burst to 197.4 at 12:15; no cause found",
+   "news_time": "",
+   "reason_skipped": "No cause found; fully faded to 193.15 (-0.4% day), below VWAP, range_pos 0.15"
+  },
+  {
+   "symbol": "UJJIVANSFB",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Unusual -2.5% drop at 12:50; no cause found",
+   "news_time": "",
+   "reason_skipped": "No cause found; move already reversed to -0.44% day, relvol 1.7"
+  },
+  {
+   "symbol": "PIDILITIND",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Action taken / order passed, Gujarat (likely routine tax order; amount not found)",
+   "news_time": "2026-12-10 12:14",
+   "reason_skipped": "Content unreadable, amount unknown; +3.1% rally happened before 10:30, flat since filing"
+  },
+  {
+   "symbol": "RVNL",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Non-binding MoU with BEL on rail/metro electronics, no value",
+   "news_time": "2026-12-10 12:16",
+   "reason_skipped": "No numbers; spike to 193.5 faded to 187.95, below VWAP"
+  },
+  {
+   "symbol": "TCS",
+   "direction": "NONE",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Multi-year AI-led IT transformation deal with Agfa-Gevaert, value undisclosed",
+   "news_time": "2026-12-10 12:00",
+   "reason_skipped": "Immaterial vs revenue; stock -0.4%, relvol 0.9, IT sector -1.45%"
+  },
+  {
+   "symbol": "TATAELXSI",
+   "direction": "NONE",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "beIN Media Group extends partnership, value undisclosed",
+   "news_time": "2026-12-10 12:16",
+   "reason_skipped": "Renewal, low surprise; stock -3.4% with IT sector selloff"
+  }
+ ]
+}
