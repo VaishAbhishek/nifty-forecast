@@ -1,0 +1,143 @@
+{
+ "date": "2026-12-10",
+ "generated": "09:46",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Flat-mixed after hawkish Fed hike; IT and metals sold, autos/capital goods/defence bought; VIX 14.2"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "ADANIPOWER",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Macquarie upgrades to Outperform, target Rs 245 (from Neutral, Rs 230)",
+   "news_time": "2026-12-10 08:16",
+   "reason_skipped": "Target only +6.5%; +3.4% already exceeds 2.8% options-priced move; GQG overhang"
+  },
+  {
+   "symbol": "SAIL",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Govt OFS up to 7% at Rs 148 floor; non-retail bids today",
+   "news_time": "2026-12-09 21:18",
+   "reason_skipped": "Already -5.5%, 2.8x options move; floor only 3.5% below"
+  },
+  {
+   "symbol": "MPHASIS",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Blackstone block ~9-11% executed near Rs 2,450 pre-open",
+   "news_time": "2026-12-09 19:33",
+   "reason_skipped": "Already -3.8% vs 2.2% priced move; near day low, late"
+  },
+  {
+   "symbol": "COALINDIA",
+   "direction": "UP",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "LoA 975 MW solar + 2,540 MWh BESS, ~Rs 8,000 cr capex",
+   "news_time": "2026-12-09 20:18",
+   "reason_skipped": "Capex not revenue; gap faded below VWAP, market ignoring"
+  },
+  {
+   "symbol": "ICICIGI",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "AM Best upgrades FSR to A- from B++",
+   "news_time": "2026-12-09 20:18",
+   "reason_skipped": "Expected since Feb positive outlook; flat, no reaction"
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Polpharma guselkumab biosimilar licence for US/Canada, no financials",
+   "news_time": "2026-12-09 19:00",
+   "reason_skipped": "Long-dated, no numbers; gap fading below VWAP"
+  },
+  {
+   "symbol": "POWERGRID",
+   "direction": "UP",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "against",
+   "headline": "Rs 31,428 cr Leh transmission scheme under regulated tariff",
+   "news_time": "2026-12-09 11:57",
+   "reason_skipped": "Public 9 Dec market hours; stock -2% near low, rejected"
+  },
+  {
+   "symbol": "COFORGE",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Nomura/HSBC/MS keep Buy after AI investor day",
+   "news_time": "2026-12-10 08:13",
+   "reason_skipped": "Reiterations only; IT sector selling, stock -2.5%"
+  },
+  {
+   "symbol": "POLYCAB",
+   "direction": "DOWN",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Jefferies flags weak Dec qtr: wire volumes down, price cuts",
+   "news_time": "2026-12-10 08:08",
+   "reason_skipped": "Keeps Buy; low surprise, small -0.6% move"
+  },
+  {
+   "symbol": "HAL",
+   "direction": "NONE",
+   "news_type": "order",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "Rs 650 cr MoD Dornier EO/IR contract",
+   "news_time": "2026-12-09 15:32",
+   "reason_skipped": "Immaterial order; +4.5% rally is sector-wide, no news found"
+  },
+  {
+   "symbol": "PNB",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Cancels USD 1.5bn EMTN investor meetings, no reason",
+   "news_time": "2026-12-09 18:14",
+   "reason_skipped": "Immaterial to equity"
+  },
+  {
+   "symbol": "PAYTM",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Rs 2,000 cr SAIF/Elevation block at Rs 1,709",
+   "news_time": "2026-12-09 09:00",
+   "reason_skipped": "Stale: traded 9 Dec"
+  }
+ ]
+}
