@@ -117,12 +117,12 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "573 items",
+    "detail": "602 items",
     "name": "nse_rss",
     "ok": true
    },
    {
-    "detail": "68 items",
+    "detail": "81 items",
     "name": "nse_api",
     "ok": true
    },
@@ -133,10 +133,10 @@
    }
   ],
   "code": "619c492dfc",
-  "matched": 17,
+  "matched": 21,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-11T12:58:03+05:30"
+  "ts": "2026-12-11T13:30:06+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
@@ -215,26 +215,26 @@
  "momentum_snap": {
   "checks": [
    {
-    "detail": "1230: 218 stocks, 11 indices",
+    "detail": "1330: 218 stocks, 11 indices",
     "name": "quotes",
     "ok": true
    }
   ],
   "code": "619c492dfc",
   "ok": true,
-  "ts": "2026-12-11T12:30:32+05:30"
+  "ts": "2026-12-11T13:30:32+05:30"
  },
  "momentum_unusual": {
   "checks": [
    {
-    "detail": "218 quoted, 3 flagged, 0 new",
+    "detail": "218 quoted, 1 flagged, 0 new",
     "name": "scan",
     "ok": true
    }
   ],
   "code": "619c492dfc",
   "ok": true,
-  "ts": "2026-12-11T12:55:06+05:30"
+  "ts": "2026-12-11T13:30:06+05:30"
  },
  "morning": {
   "checks": [
