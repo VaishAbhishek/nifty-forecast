@@ -151,3 +151,13 @@
 {"atr": 8.81, "date": "2026-12-10", "direction": "DOWN", "or_high": 186.0, "or_low": 183.72, "relvol": 4.1, "rules_version": 3, "symbol": "SWIGGY", "trade": {"entry": 183.72, "entry_i": 2, "exit_i": 78, "r": -1.0, "status": "stopped"}}
 {"atr": 33.64, "date": "2026-12-10", "direction": "DOWN", "or_high": 1283.3, "or_low": 1264.7, "relvol": 3.9, "rules_version": 3, "symbol": "360ONE", "trade": {"status": "cancelled"}}
 {"atr": 32.43, "date": "2026-12-10", "direction": "DOWN", "or_high": 957.0, "or_low": 942.3, "relvol": 3.7, "rules_version": 3, "symbol": "TECHM", "trade": {"status": "cancelled"}}
+{"atr": 14.44, "date": "2026-12-11", "direction": "DOWN", "or_high": 476.0, "or_low": 460.0, "relvol": 48.9, "rules_version": 3, "symbol": "JSWENERGY", "trade": null}
+{"atr": 4.23, "date": "2026-12-11", "direction": "UP", "or_high": 158.63, "or_low": 157.25, "relvol": 21.9, "rules_version": 3, "symbol": "SAIL", "trade": null}
+{"atr": 9.32, "date": "2026-12-11", "direction": "UP", "or_high": 197.35, "or_low": 191.5, "relvol": 7.1, "rules_version": 3, "symbol": "SWIGGY", "trade": null}
+{"atr": 158.58, "date": "2026-12-11", "direction": "DOWN", "or_high": 4018.0, "or_low": 3941.0, "relvol": 5.1, "rules_version": 3, "symbol": "TATAELXSI", "trade": null}
+{"atr": 12.52, "date": "2026-12-11", "direction": "UP", "or_high": 510.2, "or_low": 504.5, "relvol": 4.4, "rules_version": 3, "symbol": "KOTAKBANK", "trade": null}
+{"atr": 2.82, "date": "2026-12-11", "direction": "DOWN", "or_high": 83.47, "or_low": 82.21, "relvol": 4.3, "rules_version": 3, "symbol": "VMM", "trade": null}
+{"atr": 9.38, "date": "2026-12-11", "direction": "DOWN", "or_high": 404.1, "or_low": 399.6, "relvol": 3.8, "rules_version": 3, "symbol": "CONCOR", "trade": null}
+{"atr": 9.4, "date": "2026-12-11", "direction": "UP", "or_high": 395.75, "or_low": 390.45, "relvol": 3.6, "rules_version": 3, "symbol": "PATANJALI", "trade": null}
+{"atr": 44.38, "date": "2026-12-11", "direction": "DOWN", "or_high": 1575.9, "or_low": 1549.2, "relvol": 3.3, "rules_version": 3, "symbol": "PIIND", "trade": null}
+{"atr": 10.22, "date": "2026-12-11", "direction": "UP", "or_high": 406.45, "or_low": 399.5, "relvol": 3.2, "rules_version": 3, "symbol": "BIOCON", "trade": null}
