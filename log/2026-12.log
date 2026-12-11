@@ -2476,3 +2476,17 @@
 2026-12-11T10:30:32+05:30 momentum snap 1030: 218 stocks
 2026-12-11T10:31:30+05:30 momentum dossier 1030: 37 stocks, 0 errors
 2026-12-11T10:32:05+05:30 momentum filings: nse_rss ok 347, nse_api ok 10, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T10:34:05+05:30 momentum filings: nse_rss ok 371, nse_api ok 10, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T10:36:05+05:30 momentum filings: nse_rss ok 372, nse_api ok 10, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T10:38:05+05:30 momentum filings: nse_rss FAILED, nse_api ok 13, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T10:40:08+05:30 momentum filings: nse_rss ok 380, nse_api ok 14, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T10:42:05+05:30 momentum filings: nse_rss ok 382, nse_api ok 16, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T10:44:05+05:30 momentum filings: nse_rss ok 385, nse_api ok 16, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T10:46:05+05:30 momentum filings: nse_rss ok 388, nse_api ok 21, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T10:48:05+05:30 momentum filings: nse_rss ok 391, nse_api ok 22, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T10:50:06+05:30 momentum filings: nse_rss ok 393, nse_api ok 22, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T10:52:03+05:30 momentum filings: nse_rss ok 396, nse_api ok 23, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T10:52:35+05:30 momentum watch: BOOK HALF SWIGGY UP: 209.54 reached 2R (209.05). Sell half; trail the rest along VWAP, never below entry 197.35.
+2026-12-11T10:54:05+05:30 momentum filings: nse_rss ok 399, nse_api ok 24, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T10:56:05+05:30 momentum filings: nse_rss ok 403, nse_api ok 25, bse_api FAILED; 2 F&O matched, 1 new, 0 alerted
+2026-12-11T10:58:03+05:30 momentum filings: nse_rss ok 406, nse_api ok 26, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
