@@ -1,0 +1,235 @@
+{
+ "f30_high": 25729.1,
+ "f30_low": 25549.9,
+ "f30_range": 179.1999999999971,
+ "last": 25711.85,
+ "levels": {
+  "dist20_pct": 0.91,
+  "hi20": 26150.55,
+  "hi5": 26142.05,
+  "lo20": 25054.4,
+  "lo5": 25457.15,
+  "pdc": 25719.45,
+  "pdh": 26008.25,
+  "pdl": 25704.4,
+  "pivot": 25810.7,
+  "r1": 25917.0,
+  "r2": 26114.55,
+  "s1": 25613.15,
+  "s2": 25506.85
+ },
+ "move_pct": 0.4747883479514739,
+ "move_pts": 121.5,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "cpi",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "US inflation concerns rattle Indian markets; Sensex falls 292 points, Nifty slips 129 points at open"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Falls 244 Points to 25,719 as Indian Markets End Thursday's Volatile Session Lower - ICICI Direct"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Opening Bell: Sensex Falls 167 Points, Nifty 50 Slips 75 Points as IT and Metal Stocks Drag Markets"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "F&O Quote - Live FNO BSE/NSE Quote, Nifty Quotes, Indian Stock Market BSE/NSE Price Increase, Chart, Open Interest Analysis"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Sensex falls 200 pts, Nifty near 25,650: Weak global cues among key factors behind market decline"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian Stocks Edge Lower as Rupee Weakens Despite Sharp Oil Price Decline"
+  },
+  {
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Indian Stock Market Today: Why Are Sensex and Nifty Falling? 5 Reasons Why Dalal Street Will Remain Under Pressure After Global Market Crash"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Graphite India among 4 stocks closing below VWAP"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Stock Market Today: Sensex Turns Flat, Nifty Around 25,700; Hindalco, Infosys , HCL Tech Top Drags"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": -0.2,
+ "open": 25590.35,
+ "or_high": 25680.85,
+ "or_low": 25549.9,
+ "orb": 1,
+ "p_n": 232,
+ "p_range_morning": 0.322,
+ "p_range_new": 0.659,
+ "range_so_far": 179.1999999999971,
+ "reason": "the morning call was to stand aside; this update is information only",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 853.9,
+    "name": "HDFC Bank",
+    "pct": -0.01
+   },
+   {
+    "last": 1288.3,
+    "name": "Reliance",
+    "pct": 0.74
+   },
+   {
+    "last": 1649.4,
+    "name": "ICICI Bank",
+    "pct": -0.64
+   },
+   {
+    "last": 1211.1,
+    "name": "Infosys",
+    "pct": -1.38
+   },
+   {
+    "last": 2009.5,
+    "name": "Bharti Airtel",
+    "pct": 0.48
+   },
+   {
+    "last": 2657.2,
+    "name": "TCS",
+    "pct": -0.48
+   },
+   {
+    "last": 4128.0,
+    "name": "L&T",
+    "pct": 0.36
+   },
+   {
+    "last": 304.0,
+    "name": "ITC",
+    "pct": 0.96
+   },
+   {
+    "last": 1125.7,
+    "name": "SBI",
+    "pct": -0.42
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 63679.5,
+    "name": "Bank",
+    "pct": -0.3
+   },
+   {
+    "last": 28464.65,
+    "name": "Financials",
+    "pct": -0.21
+   },
+   {
+    "last": 34176.5,
+    "name": "IT",
+    "pct": -0.92
+   },
+   {
+    "last": 28396.05,
+    "name": "Auto",
+    "pct": 0.57
+   },
+   {
+    "last": 30344.6,
+    "name": "Pharma",
+    "pct": 0.28
+   },
+   {
+    "last": 11606.6,
+    "name": "Metal",
+    "pct": -1.18
+   },
+   {
+    "last": 49297.15,
+    "name": "FMCG",
+    "pct": 0.54
+   },
+   {
+    "last": 36647.35,
+    "name": "Energy",
+    "pct": -0.24
+   },
+   {
+    "last": 930.95,
+    "name": "Realty",
+    "pct": -0.54
+   }
+  ]
+ },
+ "status": "STILL NO TRADE",
+ "vix_morning": 15.18,
+ "vix_now": 15.08
+}

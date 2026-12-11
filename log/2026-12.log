@@ -2446,3 +2446,8 @@
 2026-12-11T09:43:35+05:30 momentum watch: ENTRY SWIGGY UP: 197.74 broke the opening range 197.35. Stop 191.50, book half at 209.05 (2R).
 2026-12-11T09:44:05+05:30 momentum filings: nse_rss ok 283, nse_api ok 6, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
 2026-12-11T09:45:03+05:30 momentum snap 0945: 218 stocks
+2026-12-11T09:46:01+05:30 momentum filings: nse_rss ok 284, nse_api ok 7, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T09:46:27+05:30 recheck: STILL NO TRADE (the morning call was to stand aside; this update is information only)
+2026-12-11T09:47:02+05:30 momentum check30: 10 in play, 0 picks
+2026-12-11T09:48:05+05:30 momentum filings: nse_rss ok 313, nse_api ok 7, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T09:50:06+05:30 momentum filings: nse_rss ok 313, nse_api ok 7, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
