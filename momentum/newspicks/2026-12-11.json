@@ -1,0 +1,220 @@
+{
+ "date": "2026-12-11",
+ "generated": "09:46",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Risk-off globally (US -2.9%, Asia -1 to -5%) but Nifty recovered gap to flat; defensives up, IT/metals/capital-market names sold"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "AUBANK",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "QIP closed Rs6,000 cr at Rs960, ~5x demand, full upsize",
+   "news_time": "2026-12-10 20:33",
+   "reason_skipped": "Low surprise; below VWAP, range_pos 0.46"
+  },
+  {
+   "symbol": "SAIL",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "against",
+   "headline": "Govt OFS 6.74x non-retail, green shoe; retail day today, floor 148",
+   "news_time": "2026-12-10 17:00",
+   "reason_skipped": "OFS supply pins price; in F&O ban"
+  },
+  {
+   "symbol": "MPHASIS",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "against",
+   "headline": "Blackstone block upsized, 2.26 cr shares at Rs2,450",
+   "news_time": "2026-12-10 14:30",
+   "reason_skipped": "Pre-window; below block price, IT weak"
+  },
+  {
+   "symbol": "GODFRYPHLP",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs120 cr second insurance tranche for warehouse fire",
+   "news_time": "2026-12-10 19:16",
+   "reason_skipped": "Immaterial vs options-priced move; stock down"
+  },
+  {
+   "symbol": "LUPIN",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "US antitrust litigation settled, ~$30 mn (reported)",
+   "news_time": "2026-12-10 21:58",
+   "reason_skipped": "Small, filing unverified; no reaction"
+  },
+  {
+   "symbol": "LODHA",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Clarification on media report on Maharashtra data-centre approval",
+   "news_time": "2026-12-10 22:38",
+   "reason_skipped": "Content unverified; no reaction, relvol 0.4"
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Update on buying non-treasury investments from Kotak Mahindra Investments",
+   "news_time": "2026-12-10 20:56",
+   "reason_skipped": "Intra-group, immaterial"
+  },
+  {
+   "symbol": "POWERGRID",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "India-Nepal cross-border transmission JV incorporated",
+   "news_time": "2026-12-10 23:37",
+   "reason_skipped": "Immaterial"
+  },
+  {
+   "symbol": "ADANIGREEN",
+   "direction": "UP",
+   "news_type": "order",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "410 MW 25-yr PPAs with group trading arm",
+   "news_time": "2026-12-10 17:48",
+   "reason_skipped": "Intra-group, small; stock down 2% near low"
+  },
+  {
+   "symbol": "BANKBARODA",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "MCLR +10bp all tenors from 12 Dec",
+   "news_time": "2026-12-10 18:38",
+   "reason_skipped": "Rule R1: other; no reaction"
+  },
+  {
+   "symbol": "PAYTM",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Bernstein Outperform, target 2,200 reiterated",
+   "news_time": "2026-12-11 07:54",
+   "reason_skipped": "Reiteration, not a change"
+  },
+  {
+   "symbol": "TITAN",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "BofA raises target to 5,625, Buy",
+   "news_time": "2026-12-11 07:58",
+   "reason_skipped": "Small target hike; gold selloff, stock red"
+  },
+  {
+   "symbol": "DIXON",
+   "direction": "DOWN",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Macquarie cuts target 16,000 to 15,500, Outperform",
+   "news_time": "2026-12-11 07:53",
+   "reason_skipped": "Small cut, still Outperform"
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "Jefferies Buy, target 5,545",
+   "news_time": "2026-12-11 07:53",
+   "reason_skipped": "Unclear if new; small move"
+  },
+  {
+   "symbol": "CIPLA",
+   "direction": "DOWN",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Jefferies Hold, target 1,270",
+   "news_time": "2026-12-11 07:53",
+   "reason_skipped": "Maintained rating; stock up"
+  },
+  {
+   "symbol": "HDFCAMC",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "AMFI Nov equity MF inflows -79% to Rs6,929 cr",
+   "news_time": "2026-12-10 13:30",
+   "reason_skipped": "Pre-window; already traded 10 Dec"
+  },
+  {
+   "symbol": "CDSL",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Capital-market selloff; AMFI inflows slump read-across",
+   "news_time": "2026-12-10 13:30",
+   "reason_skipped": "No fresh stock news; -3.9% already done"
+  },
+  {
+   "symbol": "KALYANKJIL",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Gold -3% overnight after hawkish Fed dots",
+   "news_time": "2026-12-10 22:00",
+   "reason_skipped": "Macro, not stock news; -4.7% already done"
+  },
+  {
+   "symbol": "HINDPETRO",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Brent below $90",
+   "news_time": "2026-12-10 22:00",
+   "reason_skipped": "No stock news; below VWAP"
+  }
+ ]
+}
