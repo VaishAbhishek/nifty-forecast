@@ -1,0 +1,6 @@
+{"date": "2026-12-11", "generated": "14:31", "rules_version": "news-1", "run": "1430", "picks": [],
+ "seen": [
+  {"symbol": "CROMPTON", "direction": "UP", "news_type": "other", "surprise": "none", "priced_in": "yes", "agreement": "no cause", "headline": "Unusual +2.8% leg in 40 min at 13:25 on 3.1x volume pace; no filing, no media/broker/block-deal cause found today", "news_time": "", "reason_skipped": "No cause found, so no momentum pick. Not faded: last 203.38 (+5.3%) at day high, range_pos 0.96, +2.05% vs VWAP, relvol 3.3, fut OI -1.0% (short covering) bouncing off near 52-week low 189.3; coincided with market rebound."},
+  {"symbol": "TECHM", "direction": "NONE", "news_type": "deal", "surprise": "none", "priced_in": "yes", "agreement": "n/a", "headline": "Comviva (TechM subsidiary) incorporates Comviva Technologies (Thailand), THB 3 mn capital", "news_time": "2026-12-11 13:15", "reason_skipped": "Immaterial (~Rs 0.8 cr vs ~Rs 53,000 cr revenue); +0.6%, relvol 0.8."},
+  {"symbol": "NBCC", "direction": "NONE", "news_type": "regulatory", "surprise": "none", "priced_in": "yes", "agreement": "n/a", "headline": "MCA fixes 21 Dec 2026 hearing for HSCC-NBCC merger scheme", "news_time": "2026-12-11 13:38", "reason_skipped": "Procedural step in a known merger; +0.4%, relvol 1.8."}
+ ]}
