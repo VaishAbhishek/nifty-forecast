@@ -2413,3 +2413,5 @@
 2026-12-11T08:10:02+05:30 momentum filings: nse_rss ok 185, nse_api ok 1, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
 2026-12-11T08:11:28+05:30 momentum data: 218 stocks, 0 failed, focus 16
 2026-12-11T08:20:05+05:30 momentum filings: nse_rss ok 185, nse_api ok 1, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T08:30:05+05:30 momentum filings: nse_rss ok 185, nse_api ok 1, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-11T08:40:07+05:30 momentum filings: nse_rss ok 185, nse_api ok 20, bse_api FAILED; 8 F&O matched, 7 new, 0 alerted
