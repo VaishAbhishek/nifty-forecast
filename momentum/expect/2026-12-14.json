@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-14",
+ "generated": "2026-12-13T21:15:00+05:30",
+ "events": [
+  {
+   "symbol": null,
+   "type": "results",
+   "time": "n/a",
+   "detail": "No F&O company results on 14 Dec or the rest of the week (off-season); none reported over the weekend. Next F&O name: ULTRACEMCO 18 Jan 2027.",
+   "source": "https://www.quantsapp.com/result-calendar"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "12:00 IST",
+   "detail": "India Nov WPI (DPIIT).",
+   "source": "https://indiainflation.com/release-calendar"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "16:00 IST",
+   "detail": "India Nov CPI (MoSPI); poll ~6.3% vs 6.09% Oct, above RBI 6% upper band; food ~9.1%, core ~4.5% (reported).",
+   "source": "https://www.businesstoday.in/india/story/indias-inflation-likely-rose-to-6-3-in-november-on-elevated-food-prices-572956-2026-12-13"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "Tue 15 Dec",
+   "detail": "Nifty weekly expiry; Sensex weekly Thu 17 Dec; stock/BankNifty monthly 29 Dec.",
+   "source": "https://dhan.co/blog/news/upcoming-f-and-o-expiry-dec-26/"
+  },
+  {
+   "symbol": "GAIL",
+   "type": "board_meeting",
+   "time": "Wed 16 Dec",
+   "detail": "Board to consider FY27 interim dividend; record date 22 Dec.",
+   "source": "https://www.kotakneo.com/news/stocks/gail-dividend-2026-board-meeting-on-16-december-for-fy27-interim-payout-stock-gains-16-in-3-months/"
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "type": "board_meeting",
+   "time": "Sat 19 Dec",
+   "detail": "Board to consider enabling resolution for NCD/bond private placement (debt, no dilution); amount not stated.",
+   "source": "https://news.tulsian.ai/news/company-news/kotak-mahindra-bank-board-meets-december-19-2026.html"
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "type": "index_change",
+   "time": "effective 21 Dec (passive flows likely 18 Dec close)",
+   "detail": "Sensex: SHRIRAMFIN in, TRENT out.",
+   "source": "https://news.webindia123.com/news/Articles/Business/20261120/4522422.html"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "before open",
+   "detail": "F&O ban (reported, page 13 Dec 19:49): AMBUJACEM, APLAPOLLO, KAYNES, MANAPPURAM, SAIL. Verify NSE list.",
+   "source": "https://www.venturasecurities.com/invest/stocks/fno-ban-list"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "week",
+   "detail": "US PPI Tue 19:00 IST; US retail sales Wed 19:00 IST; BoE Thu 17:30, ECB Thu 18:45 IST; BoJ Fri (hike to 1.5% expected); China Nov activity data Tue; G20 14-15 Dec.",
+   "source": "https://www.fxbrokertrust.com/insights/market-preview-dec-1418-us-retail-sales-and-three-central-bank-decisions"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "17-21 Dec",
+   "detail": "Carlsberg India IPO (all-OFS, ~Rs3,700 cr reported); price band expected 14 Dec.",
+   "source": "https://www.kotakneo.com/news/ipos/carlsberg-india-ipo-opens-on-17-december-with-8-64-crore-shares-in-pure-ofs-as-promoter-sells-its-stake/"
+  }
+ ],
+ "expectations": [
+  {
+   "symbol": "MARUTI",
+   "reports": "none (weekend news)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Trendlyne",
+     "url": "https://trendlyne.com/equity/842/MARUTI/maruti-suzuki-india-ltd/",
+     "published": "fetched 2026-12-13"
+    }
+   ],
+   "watch": "Follow-up filing quantifying lost output/days; supplier and part named; Haryana is ~72% of capacity.",
+   "valuation": "Trailing P/E 32.1 at Rs13,750; 5-yr avg not found.",
+   "analysts": "38 analysts, consensus Buy; split and avg target not found.",
+   "holdings": "Sep-26 qtr: promoter 58.65->58.72%, FII 12.82->12.42%, MF 15.33->14.77%.",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "GLENMARK",
+   "reports": "none (weekend news)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Trendlyne consensus",
+     "url": "https://trendlyne.com/equity/consensus-estimates/464/GLENMARK/glenmark-pharmaceuticals-ltd",
+     "published": "fetched 2026-12-13"
+    }
+   ],
+   "watch": "Phase III start timing and AbbVie milestone payments; price already above average target.",
+   "valuation": "not found",
+   "analysts": "12 analysts, avg target Rs2,746, ~9% below Rs3,019.60.",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "PNB",
+   "reports": "none (weekend news)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Trendlyne consensus",
+     "url": "https://trendlyne.com/equity/consensus-estimates/1048/PNB/punjab-national-bank",
+     "published": "fetched 2026-12-13"
+    }
+   ],
+   "watch": "Whether USD1.5bn EMTN raise is postponed and why.",
+   "valuation": "not found",
+   "analysts": "18 analysts, avg target Rs133, ~12% below Rs150.95 (near 52w high 156.49).",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "GMRAIRPORT",
+   "reports": "none (weekend news)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Trendlyne holdings",
+     "url": "https://trendlyne.com/equity/share-holding/472/GMRAIRPORT/latest/gmr-airports-ltd",
+     "published": "fetched 2026-12-13"
+    }
+   ],
+   "watch": "Domestic traffic down YoY at all three airports.",
+   "valuation": "not found",
+   "analysts": "not found",
+   "holdings": "Sep-26 qtr: promoter 67.16->67.48%, FII 21.74->22.95%, MF 2.51->2.32%.",
+   "past_reactions": "not found"
+  }
+ ],
+ "official": [
+  {
+   "symbol": "MPHASIS",
+   "kind": "insider",
+   "headline": "Promoter BCP Topco (Blackstone) sold 22.63m shares (~11.9%) on 10 Dec; residual 35.67m (18.68%) reported fully pledged after 7.37m re-pledged 11 Dec",
+   "published": "2026-12-12 ~10:00 IST",
+   "url": "https://www.multibagg.ai/market-pulse/articles/mphasis-promoter-share-pledge-sale-cmxkn0hcs004g2xnu8l3c7zf3",
+   "direction_hint": "NONE",
+   "size": "22.63m shares sold; 18.68% residual pledged"
+  },
+  {
+   "symbol": "BHEL",
+   "kind": "court",
+   "headline": "Jindal India Power petitions Bombay HC to set aside ~Rs384.83 cr arbitral award in BHEL's favour",
+   "published": "2026-12-11 15:20 IST (in-session)",
+   "url": "https://psuwatch.com/newsupdates/jindal-india-power-challenges-rs-38483-crore-arbitral-award-in-bhels-favour-before-bombay-high-court",
+   "direction_hint": "NONE",
+   "size": "Rs384.83 cr plus interest; no liability for BHEL"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "MARUTI",
+   "category": "operations",
+   "headline": "Disruption of operations: fire at supplier's facility may hit Haryana output",
+   "published": "2026-12-13T12:08:55+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_PARA_B_2143_WebXMLFile_20261213_120854167.xml",
+   "substance": "Supplier fire 12 Dec; Gurugram/Manesar/Kharkhoda (~72% of 2.65mn capacity) may be affected; Gujarat unaffected; no lost-unit estimate; ~225k pending bookings.",
+   "expected_vs_actual": "Unscheduled; nothing expected. Size unquantified.",
+   "context": "Dossier empty (no measured context). Auto was top sector Fri 11 Dec (+1.64%), so a run-up into the news.",
+   "surprise": "medium",
+   "direction_hint": "DOWN",
+   "watch_at_open": "Gap below Fri close that holds past 09:30, or a quantifying filing; fast recovery = shrugged off.",
+   "linked": [
+    "SONACOMS",
+    "MOTHERSON",
+    "UNOMINDA",
+    "BOSCHLTD",
+    "M&M",
+    "HYUNDAI",
+    "TMPV"
+   ]
+  },
+  {
+   "symbol": "GLENMARK",
+   "category": "other",
+   "headline": "IGI's ISB 2001 (ABBV-2001) updated myeloma data at ASH; Phase III move planned",
+   "published": "2026-12-13T04:03:18+05:30",
+   "url": "https://www.prnewswire.com/news-releases/ichnos-glenmark-innovation-igi-announces-updated-clinical-data-of-isb-2001-abbv-2001-trispecific-t-cell-engager-in-heavily-pretreated-patients-with-relapsedrefractory-multiple-myeloma-at-the-68th-ash-annual-meeting-302966088.html",
+   "substance": "Phase I n=105, median 5 prior lines; ORR 83-100%, 96.3% ORR/67% CR+ in BCMA-naive; 100% Q4W; <3% discontinued.",
+   "expected_vs_actual": "Data abstract was public before ASH; update is incremental, Phase III intent new-ish.",
+   "context": "Price Rs3,019.60, ~9% above avg analyst target; pharma sold during the week. No dossier.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Holds a gap up above Fri close; fading gap = already priced.",
+   "linked": []
+  },
+  {
+   "symbol": "GMRAIRPORT",
+   "category": "other",
+   "headline": "November 2026 traffic: 10.5mn passengers, -4.9% YoY",
+   "published": "2026-12-13T19:09:21+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/GMRINFRA_13122026190418_13122026-monthlytrafficdataNov.pdf",
+   "substance": "Total 10.5mn -4.9% YoY (+3.5% MoM); domestic -6.0%, intl -1.3%; Delhi -7.6%, Hyderabad -13.3%, Goa -16.5%.",
+   "expected_vs_actual": "No consensus; continues traffic-softness theme. One report claimed a rise: verify the filing.",
+   "context": "Price Rs96.32; FII raised stake last quarter. No dossier.",
+   "surprise": "low",
+   "direction_hint": "DOWN",
+   "watch_at_open": "Weakness vs Nifty in first 15 min; check filing numbers.",
+   "linked": [
+    "INDIGO"
+   ]
+  },
+  {
+   "symbol": "PNB",
+   "category": "other",
+   "headline": "Cancels institutional/analyst meeting for USD1.5bn EMTN raise",
+   "published": "2026-12-13T19:12:34+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/pnb2_13122026191206_Intimation_cancellationDeal_Road_Show_13122026_DS.pdf",
+   "substance": "Debt raise (EMTN), no reason given; dates in reports conflict (10-11 vs 14 Dec).",
+   "expected_vs_actual": "Debt, not equity; minimal earnings impact.",
+   "context": "Near 52w high (156.49) at 150.95, ~12% above avg target. No dossier.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Only matters if PSU banks weak; ignore otherwise.",
+   "linked": []
+  },
+  {
+   "symbol": "ICICIGI",
+   "category": "deal",
+   "headline": "IRDAI approves ICICI Prudential MF to acquire up to 9.95%",
+   "published": "2026-12-12T17:19:00+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/ICICIGI_12122026171655_SE_Intimation_IRDAI_Approval_for_ICICI_Pru_MF.pdf",
+   "substance": "Approval up to 9.95%, valid 6 months; routine regulatory clearance.",
+   "expected_vs_actual": "Same approval for HDFCLIFE on 12 Dec morning moved it +1.9% in session.",
+   "context": "No dossier.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Small gap up holding; HDFCLIFE precedent faded? check.",
+   "linked": [
+    "HDFCLIFE"
+   ]
+  },
+  {
+   "symbol": "ANGELONE",
+   "category": "other",
+   "headline": "Demise of company secretary",
+   "published": "2026-12-13T16:54:49+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/ANGEL8896_13122026165141_Intimation.pdf",
+   "substance": "Personnel; not material.",
+   "expected_vs_actual": "n/a",
+   "context": "n/a",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Nothing.",
+   "linked": []
+  }
+ ],
+ "regime": "Week 7-11 Dec: Nifty +0.87% to 25,921.8; Fri leaders auto, financials, realty; laggards IT, metal, pharma; FII net -Rs1,593 cr, DII +Rs22,786 cr; VIX 14.85. Big pre-moved news names reversed all week (scorecard).",
+ "global": "US Fri: S&P +0.28%, Nasdaq +1.09%, Dow -0.31% (S&P -3.2% wk); Fed hiked 25bp 9 Dec to 4.00-4.25%; Brent $84.77 (-7.5% wk); US10y 4.88%.",
+ "notes": "Dossier 2040 was empty and NSE filing PDFs could not be opened: verify MARUTI follow-up, GMR traffic figures (conflicting reports) and PNB filing dates first. CPI 16:00 IST likely above 6%. Check NSE ban list and the unverified Zeebiz ex-date list. Crude -7.5% supports OMCs/paints/INDIGO."
+}
