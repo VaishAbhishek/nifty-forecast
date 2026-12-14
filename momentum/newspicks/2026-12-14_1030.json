@@ -1,0 +1,6 @@
+{"date": "2026-12-14", "generated": "10:34", "rules_version": "news-1", "run": "1030", "picks": [],
+ "seen": [
+  {"symbol": "CAMS", "direction": "NONE", "news_type": "other", "surprise": "none", "priced_in": "yes", "agreement": "none", "headline": "Unusual move +4.8% in 30 min to 10:00 on 4x volume pace (relvol 11.9); no filing, media report, broker note or block deal found", "news_time": "", "reason_skipped": "No cause found (fade candidate only); peaked 783 at 60d resistance 772 then slipped below VWAP to 764; futures OI falling = short covering"},
+  {"symbol": "KFINTECH", "direction": "NONE", "news_type": "other", "surprise": "none", "priced_in": "yes", "agreement": "none", "headline": "Unusual move +3.2% in 30 min to 10:00 on 4.7x volume pace with CAMS; no cause found", "news_time": "", "reason_skipped": "No cause found; gain cut to +2.5%, below VWAP 1013, futures OI falling; sector peers CDSL/BSE only mildly up"},
+  {"symbol": "RADICO", "direction": "NONE", "news_type": "other", "surprise": "none", "priced_in": "yes", "agreement": "none", "headline": "Press release: Magic Moments crosses last year's 8.6 mn cases in nine months", "news_time": "2026-12-14 08:36", "reason_skipped": "Non-material press release, pre-open (before LAST)"}
+ ]}
