@@ -161,3 +161,13 @@
 {"atr": 9.4, "date": "2026-12-11", "direction": "UP", "or_high": 395.75, "or_low": 390.45, "relvol": 3.6, "rules_version": 3, "symbol": "PATANJALI", "trade": {"entry": 395.75, "entry_i": 0, "exit_i": 106, "r": -1.0, "status": "stopped"}}
 {"atr": 44.38, "date": "2026-12-11", "direction": "DOWN", "or_high": 1575.9, "or_low": 1549.2, "relvol": 3.3, "rules_version": 3, "symbol": "PIIND", "trade": {"entry": 1549.2, "entry_i": 5, "exit_i": 379, "r": 7.53, "status": "closed"}}
 {"atr": 10.22, "date": "2026-12-11", "direction": "UP", "or_high": 406.45, "or_low": 399.5, "relvol": 3.2, "rules_version": 3, "symbol": "BIOCON", "trade": {"status": "cancelled"}}
+{"atr": 14.73, "date": "2026-12-14", "direction": "DOWN", "or_high": 351.75, "or_low": 341.5, "relvol": 32.8, "rules_version": 3, "symbol": "PATANJALI", "trade": null}
+{"atr": 43.13, "date": "2026-12-14", "direction": "UP", "or_high": 1989.3, "or_low": 1949.0, "relvol": 14.7, "rules_version": 3, "symbol": "SUNPHARMA", "trade": null}
+{"atr": 156.21, "date": "2026-12-14", "direction": "DOWN", "or_high": 5320.0, "or_low": 5125.5, "relvol": 12.6, "rules_version": 3, "symbol": "HEROMOTOCO", "trade": null}
+{"atr": 59.73, "date": "2026-12-14", "direction": "DOWN", "or_high": 1345.0, "or_low": 1312.9, "relvol": 10.5, "rules_version": 3, "symbol": "PIIND", "trade": null}
+{"atr": 10.79, "date": "2026-12-14", "direction": "DOWN", "or_high": 221.23, "or_low": 215.11, "relvol": 8.5, "rules_version": 3, "symbol": "SWIGGY", "trade": null}
+{"atr": 88.1, "date": "2026-12-14", "direction": "UP", "or_high": 3082.5, "or_low": 2978.0, "relvol": 6.9, "rules_version": 3, "symbol": "GLENMARK", "trade": null}
+{"atr": 119.31, "date": "2026-12-14", "direction": "DOWN", "or_high": 4400.0, "or_low": 4240.0, "relvol": 6.5, "rules_version": 3, "symbol": "TVSMOTOR", "trade": null}
+{"atr": 16.3, "date": "2026-12-14", "direction": "UP", "or_high": 504.65, "or_low": 494.1, "relvol": 6.3, "rules_version": 3, "symbol": "JSWENERGY", "trade": null}
+{"atr": 1382.42, "date": "2026-12-14", "direction": "UP", "or_high": 58900.0, "or_low": 57475.0, "relvol": 6.2, "rules_version": 3, "symbol": "BOSCHLTD", "trade": null}
+{"atr": 26.58, "date": "2026-12-14", "direction": "UP", "or_high": 1013.35, "or_low": 984.0, "relvol": 5.5, "rules_version": 3, "symbol": "SONACOMS", "trade": null}
