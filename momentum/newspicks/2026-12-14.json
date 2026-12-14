@@ -1,0 +1,275 @@
+{
+ "date": "2026-12-14",
+ "generated": "09:46",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Flat, cautious: gap-up faded, PSU banks and 2-wheelers weak, pharma firm; CPI 16:00"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "SUNPHARMA",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Completes $11.75bn all-cash Organon acquisition, ahead of schedule",
+   "news_time": "2026-12-11 19:27",
+   "reason_skipped": "Known deal; gain faded below VWAP and back under 1,970"
+  },
+  {
+   "symbol": "HEROMOTOCO",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "MoRTH draft: ABS on 2-wheelers from Apr 2028, two helmets per sale",
+   "news_time": "2026-12-14 09:15",
+   "reason_skipped": "Down 4.6% already (1.5 ATR); draft rule; bouncing above VWAP"
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "MoRTH draft two-wheeler ABS/helmet norms, ~Rs3,000/vehicle cost",
+   "news_time": "2026-12-14 09:15",
+   "reason_skipped": "Already -2.6%; recovering above VWAP; draft, effective 2028"
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "MoRTH draft two-wheeler ABS/helmet norms",
+   "news_time": "2026-12-14 09:15",
+   "reason_skipped": "Market ignoring; flat near day high"
+  },
+  {
+   "symbol": "BHEL",
+   "direction": "UP",
+   "news_type": "order",
+   "surprise": "medium",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "Dangote order for 9 gas turbine packages, Rs2,000-2,500 cr",
+   "news_time": "2026-12-11 16:51",
+   "reason_skipped": "No reaction: below VWAP, range_pos 0.21, normal volume"
+  },
+  {
+   "symbol": "MARUTI",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Supplier fire may hit Haryana output; loss unquantified",
+   "news_time": "2026-12-13 12:08",
+   "reason_skipped": "Unquantified; low bought back, at VWAP mid-range"
+  },
+  {
+   "symbol": "PNB",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Cancels USD1.5bn EMTN investor meeting, no reason given",
+   "news_time": "2026-12-13 19:12",
+   "reason_skipped": "Debt, low impact; move is PSU-bank sector selling"
+  },
+  {
+   "symbol": "UPL",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs4,692 cr preferential share swap at Rs647 for subsidiary stakes; 7.9% dilution",
+   "news_time": "2026-12-11 20:50",
+   "reason_skipped": "Mixed: premium price vs dilution; stock near low"
+  },
+  {
+   "symbol": "HDFCLIFE",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "IRDAI lets ICICI Pru MF buy up to 9.95%",
+   "news_time": "2026-12-12 11:46",
+   "reason_skipped": "Routine approval, low surprise; no committed buying"
+  },
+  {
+   "symbol": "ICICIGI",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "IRDAI lets ICICI Pru MF buy up to 9.95%",
+   "news_time": "2026-12-12 17:19",
+   "reason_skipped": "Routine approval; relvol 0.4, no reaction"
+  },
+  {
+   "symbol": "JSWENERGY",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "GQG sold 0.84% at Rs460 in bulk deal (Rs713 cr)",
+   "news_time": "2026-12-11 16:00",
+   "reason_skipped": "Small stake; price well above deal; flat"
+  },
+  {
+   "symbol": "PATANJALI",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Board on 16 Dec to consider buyback after 15% fall",
+   "news_time": "2026-12-13 18:00",
+   "reason_skipped": "Gap faded; below VWAP; buyback size unknown"
+  },
+  {
+   "symbol": "INDIGO",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "~281 flights cancelled in Microsoft Azure outage; systems restored",
+   "news_time": "2026-12-14 07:34",
+   "reason_skipped": "One-off, systems restored; stock barely down"
+  },
+  {
+   "symbol": "GLENMARK",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "ISB 2001 ASH myeloma data; Phase III planned",
+   "news_time": "2026-12-13 04:03",
+   "reason_skipped": "Incremental data; below VWAP, rejected"
+  },
+  {
+   "symbol": "GMRAIRPORT",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Nov traffic 10.5mn, -4.9% YoY",
+   "news_time": "2026-12-13 19:09",
+   "reason_skipped": "Low surprise; continuing trend"
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Positive CHMP opinion for bevacizumab biosimilar",
+   "news_time": "2026-12-14 08:00",
+   "reason_skipped": "Small product; below VWAP"
+  },
+  {
+   "symbol": "PRESTIGE",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Launches Rs6,000 cr GDV Falcon City, Thane",
+   "news_time": "2026-12-12 10:43",
+   "reason_skipped": "Routine launch; below VWAP"
+  },
+  {
+   "symbol": "VEDL",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Delhi HC sets aside arbitral award on Rajasthan oil block",
+   "news_time": "2026-12-13 12:00",
+   "reason_skipped": "Reported, entity unclear; no reaction"
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "System outage hit UPI, net and mobile banking (reported)",
+   "news_time": "2026-12-14 09:05",
+   "reason_skipped": "Unconfirmed, one-off"
+  },
+  {
+   "symbol": "BANDHANBNK",
+   "direction": "DOWN",
+   "news_type": "management",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Head of credit Ravindra Gadiyar resigns, leaves Mar 2027",
+   "news_time": "2026-12-11 18:55",
+   "reason_skipped": "Stock rising; market ignoring"
+  },
+  {
+   "symbol": "HINDPETRO",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Brent near 4-month low ~$85",
+   "news_time": "2026-12-11 23:00",
+   "reason_skipped": "Crude fell Friday, already traded; near low"
+  },
+  {
+   "symbol": "MPHASIS",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Blackstone residual 18.68% re-pledged after 11.9% sale",
+   "news_time": "2026-12-12 10:00",
+   "reason_skipped": "Old news; no fresh trigger"
+  },
+  {
+   "symbol": "NBCC",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "No news found for early 4% jump",
+   "news_time": "2026-12-14 09:30",
+   "reason_skipped": "No news; gain halved, below VWAP"
+  },
+  {
+   "symbol": "UNIONBANK",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "PSU-bank selloff, no stock-specific news found",
+   "news_time": "2026-12-14 09:30",
+   "reason_skipped": "No stock news; sector move"
+  }
+ ]
+}
