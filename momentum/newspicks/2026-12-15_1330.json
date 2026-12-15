@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-15",
+ "generated": "13:31",
+ "rules_version": "news-1",
+ "run": "1330",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "TITAN",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no",
+   "headline": "Allotment filing tied to Rs 2,275 cr NCD private placement (pre-announced 12 Dec; allotted 14 Dec); analyst-meet schedule",
+   "news_time": "2026-12-15 12:35",
+   "reason_skipped": "Debt, not equity; pre-announced; stock flat (+0.4%), below VWAP, relvol 0.7"
+  },
+  {
+   "symbol": "WAAREEENER",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no",
+   "headline": "Unsolicited ESG rating 70 'Good' from CFC Finlease",
+   "news_time": "2026-12-15 12:43",
+   "reason_skipped": "Immaterial; stock -0.6%, at VWAP, relvol 0.7"
+  },
+  {
+   "symbol": "LTF",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no",
+   "headline": "Routine NCD redemption/interest payment confirmation",
+   "news_time": "2026-12-15 12:37",
+   "reason_skipped": "Routine, not material"
+  },
+  {
+   "symbol": "PGEL",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "partly",
+   "agreement": "no",
+   "headline": "Unusual +3.9% (from open +3.0%) on relvol 2.8, 7x volume pace at 12:40; no filing, news or broker note found",
+   "news_time": "2026-12-15 12:40",
+   "reason_skipped": "No cause found; fade candidate only, never a momentum pick"
+  },
+  {
+   "symbol": "SWIGGY",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "partly",
+   "agreement": "no",
+   "headline": "+4.1% on relvol 3.9 (off 218.7 high); no fresh trigger - continuation of Instamart cost-cut / QC competition-easing rally from 9-11 Dec",
+   "news_time": "2026-12-11 11:18",
+   "reason_skipped": "No same-day cause; stale news; fading from high, fade candidate only"
+  },
+  {
+   "symbol": "RADICO",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "partly",
+   "agreement": "no",
+   "headline": "-4.2% on relvol 2.4, fut OI +7.6%; no same-day cause (unverified leads: India-US deal spirits terms, Delhi excise policy)",
+   "news_time": "2026-12-15 10:35",
+   "reason_skipped": "No cause found; rumour-level leads only; fade candidate, never a momentum pick"
+  }
+ ]
+}
