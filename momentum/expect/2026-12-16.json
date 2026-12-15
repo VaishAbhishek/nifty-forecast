@@ -1,0 +1,389 @@
+{
+ "date": "2026-12-16",
+ "generated": "2026-12-15T21:25:00+05:30",
+ "events": [
+  {
+   "symbol": null,
+   "type": "results",
+   "time": "n/a",
+   "detail": "No F&O company results found for 16 or 17 Dec (off-season); Trendlyne lists only non-F&O small caps. 16 Dec assumed a trading day (no holiday found; NSE list not read directly).",
+   "source": "https://trendlyne.com/equity/calendar-v1/all/all/"
+  },
+  {
+   "symbol": "GAIL",
+   "type": "board_meeting",
+   "time": "unknown",
+   "detail": "Board to consider FY27 interim dividend; record date 22 Dec if approved (reported).",
+   "source": "https://www.kotakneo.com/news/stocks/gail-dividend-2026-board-meeting-on-16-december-for-fy27-interim-payout-stock-gains-16-in-3-months/"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "before open",
+   "detail": "16 Dec F&O ban list not found; 15 Dec list was AMBUJACEM, APLAPOLLO, KAYNES, MANAPPURAM, SAIL. Check NSE.",
+   "source": "https://www.angelone.in/news/market-updates/nifty-weekly-expiry-today-ambuja-cements-apl-apollo-tubes-and-others-under-f-o-ban-on-december-15-2026"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "~10:30 IST (unconfirmed)",
+   "detail": "HSBC India flash PMI for December; India-EU FTA signing in Brussels during PM visit (reported).",
+   "source": "https://www.business-standard.com/amp/economy/news/inflation-data-india-eu-trade-deal-fta-pmi-forex-reserves-modi-visit-cpi-126121400204_1.html"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "19:00 IST",
+   "detail": "US Nov retail sales (cons 0.0% m/m, control +0.4%); US flash PMI ~20:15 IST, industrial production, NAHB.",
+   "source": "https://admiralmarkets.com/education/articles/fundamental-analysys/us-ppi-and-retail-sales-preview-15-16-december-2026"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "Thu 17 Dec 17:30 / 18:45 IST; Fri 18 Dec ~08:30 IST",
+   "detail": "BoE and ECB decisions (hikes expected); BoJ Fri; RBI minutes 18 Dec; forex reserves Fri evening.",
+   "source": "https://fxnx.com/en/blog/december-2026-central-bank-fortnight-fomc-ecb-boe-boj-snb-2"
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "type": "index_change",
+   "time": "effective 21 Dec (passive trades 18 Dec close)",
+   "detail": "Sensex: SHRIRAMFIN in, TRENT out.",
+   "source": "https://www.zeebiz.com/markets/stocks/news-sensex-reshuffle-shriram-finance-to-replace-trent-from-dec-21-405825"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "Tue 22 Dec / Tue 29 Dec",
+   "detail": "Next Nifty weekly expiry 22 Dec; monthly stock/index F&O expiry 29 Dec.",
+   "source": "https://tietiy.in/fno-expiry-dates/"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "16-18 Dec",
+   "detail": "IPOs: Svatantra Microfin Rs 2,116 cr and Sillverton Rs 425 cr open 16 Dec; Carlsberg India Rs 3,673 cr opens 17 Dec (anchor 16 Dec).",
+   "source": "https://www.goodreturns.in/news/upcoming-ipos-next-week-4-mainboard-issues-to-open-from-december-16-check-price-bands-dates-and-d-1553273.html"
+  },
+  {
+   "symbol": "INFY",
+   "type": "board_meeting",
+   "time": "13 Jan 2027",
+   "detail": "Q3 FY27 results board meeting; trading window closed (filed 15:33 IST 15 Dec).",
+   "source": "https://nsearchives.nseindia.in/corporate/xbrl/PRIOR_INTIMATION_180_WebXMLFile_20261215_153342344.xml"
+  }
+ ],
+ "expectations": [
+  {
+   "symbol": "NYKAA",
+   "reports": "reported TODAY evening (deal, not results)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "multibagg",
+     "url": "https://www.multibagg.ai/market-pulse/articles/fsn-buys-82-east-stake",
+     "published": "2026-12-15 20:44 IST"
+    },
+    {
+     "name": "BusinessToday (BP Equities pick)",
+     "url": "https://www.businesstoday.in/markets/trending-stocks/story/nykaa-zensar-mankind-balrampur-chini-tata-comm-among-top-picks-for-december-check-targets-571604-2026-12-07",
+     "published": "2026-12-07"
+    }
+   ],
+   "watch": "Tiny Rs 40 cr deal for a shrinking brand; only matters as sentiment. Technical range Rs 358-370 per BP Equities.",
+   "valuation": "not found",
+   "analysts": "No consensus found; BP Equities technical Buy, target Rs 397 (7 Dec).",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "GRASIM",
+   "reports": "reported TODAY 15:35 (investment, not results)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Upstox",
+     "url": "https://upstox.com/news/market-news/stocks/grasim-industries-shares-in-focus-as-board-approves-600-crore-investment-in-aditya-birla-renewables/article-205093/",
+     "published": "2026-12-15 20:09 IST"
+    }
+   ],
+   "watch": "Implied ABReL valuation in GIP CCPS terms; further capital calls into renewables; holdco discount.",
+   "valuation": "not found",
+   "analysts": "not found",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "KARURVYSYA",
+   "reports": "reported TODAY evening (filings)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "univest (stale, Oct-2026)",
+     "url": "https://univest.in/blogs/karur-vysya-bank-share-price-falls-6-percent-after-25-percent-ytd-gain-why-rekha-jhunjhunwala-stock-is-dragging",
+     "published": "2026-10-23"
+    }
+   ],
+   "watch": "Reason for -9% in 5 sessions not found; tonight's filings are immaterial.",
+   "valuation": "~2.1x P/B, ~10.9x P/E at Rs 334 (Oct-2026, stale)",
+   "analysts": "Elara Buy Rs 415, Equirus Rs 400 (Oct); no count found",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "MARUTI",
+   "reports": "reported TODAY 18:10 (price hike)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Business Standard",
+     "url": "https://www.business-standard.com/amp/companies/news/maruti-suzuki-announces-fifth-car-price-hike-since-may-amid-rising-costs-126121501233_1.html",
+     "published": "2026-12-15 19:07 IST"
+    }
+   ],
+   "watch": "Fifth hike since May; margin protection vs steel/copper costs vs volume hit; supplier-fire disruption still unquantified.",
+   "valuation": "Trailing P/E ~32 (13 Dec prep); 5-yr avg not found",
+   "analysts": "38 analysts, consensus Buy (13 Dec prep); avg target not found",
+   "holdings": "Sep-26: promoter 58.65->58.72%, FII 12.82->12.42%, MF 15.33->14.77% (13 Dec prep)",
+   "past_reactions": "not found"
+  }
+ ],
+ "official": [
+  {
+   "symbol": "ADANIGREEN",
+   "kind": "rating",
+   "headline": "CRISIL (14 Dec 21:01) and India Ratings (15 Dec 09:21) outlook Stable->Positive, AA/IND AA affirmed",
+   "published": "2026-12-15T09:21:00+05:30",
+   "url": "https://blog.perivis.com/2026/12/15/credit-rating-update-8/",
+   "direction_hint": "UP",
+   "size": "Outlook change only; already public before 15 Dec session"
+  },
+  {
+   "symbol": "CHOLAFIN",
+   "kind": "rating",
+   "headline": "S&P assigns first rating BBB-/Stable",
+   "published": "2026-12-15T13:05:00+05:30",
+   "url": "https://cbonds.com/news/4233269/",
+   "direction_hint": "UP",
+   "size": "Issuer rating; mild, helps overseas borrowing; traded 15 Dec afternoon"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "kind": "rating",
+   "headline": "S&P final BBB+/Stable for Sun Pharma and IFSC treasury unit after Organon deal (preliminary since late Nov)",
+   "published": "2026-12-15T17:56:00+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/SUNSEC_15122026175603_Intimation_to_SE_-_SPILGTC_SP_Credit_Rating.pdf",
+   "direction_hint": "NONE",
+   "size": "Confirms preliminary; no new info"
+  },
+  {
+   "symbol": "INDIANB",
+   "kind": "rating",
+   "headline": "CARE and CRISIL AAA/Stable on proposed Rs 5,000 cr infra bonds",
+   "published": "2026-12-15T20:14:00+05:30",
+   "url": "https://www.psuconnect.in/bank-news/indian-bank-proposed-5000-crore-infrastructure-bonds-rated-aaa-by-care-crisil",
+   "direction_hint": "NONE",
+   "size": "Rs 5,000 cr bonds; routine"
+  },
+  {
+   "symbol": "CANBK",
+   "kind": "rating",
+   "headline": "CARE reaffirms AAA/AA+/A1+; new AAA on proposed Rs 4,000 cr Tier II",
+   "published": "2026-12-15T19:14:00+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/CANBK_15122026191406_Intimationtose1s.pdf",
+   "direction_hint": "NONE",
+   "size": "Routine"
+  },
+  {
+   "symbol": "ICICIBANK",
+   "kind": "rating",
+   "headline": "S&P BBB on US$60m FRN under US$7.5bn MTN",
+   "published": "2026-12-15T20:42:00+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/ICICI2022_15122026204203_NSEBSE_15122026.pdf",
+   "direction_hint": "NONE",
+   "size": "US$60m; routine"
+  },
+  {
+   "symbol": "KARURVYSYA",
+   "kind": "rating",
+   "headline": "CARE reaffirms A1+ on Rs 12,000 cr FD programme, AA/Stable",
+   "published": "2026-12-15T20:27:00+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/KARURVYSYA_15122026202557_NSE_BSE_CR_DSC.pdf",
+   "direction_hint": "NONE",
+   "size": "Reaffirmation"
+  },
+  {
+   "symbol": "JUBLFOOD",
+   "kind": "rating",
+   "headline": "India Ratings affirms IND AA+/Stable, A1+ on Rs 550 cr bank lines",
+   "published": "2026-12-15T11:47:00+05:30",
+   "url": "https://blog.perivis.com/2026/12/15/jubilant-foodworks-credit-rating-update/",
+   "direction_hint": "NONE",
+   "size": "Rs 550 cr; affirmation"
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "kind": "court",
+   "headline": "GST demand order ~Rs 4.99 cr (Rajasthan, reported)",
+   "published": "2026-12-15T11:53:00+05:30",
+   "url": "https://squawknews.com/news/1060452-apl-apollo-gets-tax-demand-order-of-49-9-million-rupees",
+   "direction_hint": "NONE",
+   "size": "Rs 4.99 cr; immaterial; stock in F&O ban 15 Dec"
+  },
+  {
+   "symbol": "MPHASIS",
+   "kind": "insider",
+   "headline": "Blackstone (BCP Topco IX) sold 22.63m shares on 10 Dec, stake 30.53%->18.68%; pledge on 3 cr shares released",
+   "published": "2026-12-15T09:54:00+05:30",
+   "url": "https://www.businesstoday.in/markets/stocks/story/mphasis-shares-jump-3-as-promoter-sells-stake-573282-2026-12-15",
+   "direction_hint": "NONE",
+   "size": "~Rs 4,159 cr block (9 Dec report); overhang cleared, already traded"
+  },
+  {
+   "symbol": "ANANDRATHI",
+   "kind": "insider",
+   "headline": "Promoter entity pledged 4.1 lakh shares; pledged 26.4% of its holding (reported)",
+   "published": "2026-12-15 (morning alerts)",
+   "url": "https://www.marketsmojo.com/first-bell/2026-12-15",
+   "direction_hint": "DOWN",
+   "size": "4.1 lakh shares; mild"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "MARUTI",
+   "category": "other",
+   "headline": "Price increase of up to Rs 30,000 on select models from January 2027",
+   "published": "2026-12-15T18:10:58+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/MARUTIASHISH_15122026180525_StxIntimation_PriceIncrease_15Dec2026.pdf",
+   "substance": "Up to Rs 30,000 on select models from Jan 2027, citing steel/copper costs; fifth hike since May (Jun, Aug, Sep, Nov +0.31% avg). No average % given.",
+   "expected_vs_actual": "January hikes are customary; peers TMPV, HYUNDAI already hiked. Expected.",
+   "context": "Close 13,655, uptrend, 3.9% above 200d, short covering 5d; options price 1.37% day move; usual news move 0.8%.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore unless open >1% either way; supplier-fire quantification matters more.",
+   "linked": [
+    "TMPV",
+    "M&M",
+    "HYUNDAI",
+    "TATASTEEL",
+    "JSWSTEEL"
+   ]
+  },
+  {
+   "symbol": "GRASIM",
+   "category": "deal",
+   "headline": "Rs 600 cr preferential investment in Aditya Birla Renewables; GIP adds Rs 1,500 cr",
+   "published": "2026-12-15T15:35:06+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/GRASIM_15122026153455_SEfinalsigned.pdf",
+   "substance": "Grasim Rs 599.99 cr (59.11 cr shares at Rs 10.15), stake 73.76%->79.95%; GIP Rs 820 cr CCPS + Rs 680 cr 7.5% OCDs; needs ABReL shareholder approval.",
+   "expected_vs_actual": "Ongoing capital calls into renewables expected; size small vs Rs 2.14 lakh cr mcap.",
+   "context": "Closed 3,144.7 (+0.7%); 52w range 2,502-3,411; not in dossier, positioning not measured.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "No reaction expected; a fall >1.5% would signal holdco-discount worry.",
+   "linked": [
+    "ULTRACEMCO",
+    "HINDALCO",
+    "ABCAPITAL"
+   ]
+  },
+  {
+   "symbol": "NYKAA",
+   "category": "deal",
+   "headline": "Acquisition of 55% of DPKA Universal Consumer Ventures (82°E) for up to Rs 40.4 cr",
+   "published": "2026-12-15T20:48:05+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/NYKAA_15122026204745_Acquisitionof82E.pdf",
+   "substance": "Up to Rs 40.4 cr cash for 55% (implies ~Rs 73 cr for 100%, own arithmetic); target turnover falling: Rs 23.7 cr FY24, 15.2 cr FY25, 5.7 cr FY26; close by 31 Jan 2027.",
+   "expected_vs_actual": "Talks were reported earlier; tiny vs Nykaa's size, buys a shrinking celebrity brand.",
+   "context": "Not in dossier; technical range Rs 358-370 (BP Equities, 7 Dec); positioning not measured.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Headline pop that fades by 10:00 = noise; no follow-through expected.",
+   "linked": []
+  },
+  {
+   "symbol": "DABUR",
+   "category": "deal",
+   "headline": "New Saudi step-down subsidiary Dabur Middle East",
+   "published": "2026-12-15T16:29:47+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_787_WebXMLFile_20261215_162946518.xml",
+   "substance": "~Rs 1.23 cr for 5,000 shares at SAR 100 in a new local FMCG maker; needs Saudi approval. Immaterial.",
+   "expected_vs_actual": "Not material; no expectation.",
+   "context": "Close 400, 4.7% below 200d, short build-up 5d, -1.4% into news; options 1.39% day move.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Nothing to watch from this filing.",
+   "linked": []
+  },
+  {
+   "symbol": "KARURVYSYA",
+   "category": "regulatory",
+   "headline": "Promoter-family reclassification requests; CARE reaffirms FD ratings",
+   "published": "2026-12-15T17:02:12+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/KARURVYSYA_15122026170155_Initial_Disclosure_DSC.pdf",
+   "substance": "3 promoter-family members (~0.001% combined) seek reclassification to public; CARE A1+/AA Stable reaffirmed on Rs 12,000 cr FD programme.",
+   "expected_vs_actual": "Immaterial; does not explain the 9% 5-day fall (reason not found).",
+   "context": "Close 316.5, -9% 5d, -10% into news, short build-up; options 2.77% day move; support 311.7.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Hold of 311.7 support decides; filing itself irrelevant.",
+   "linked": []
+  },
+  {
+   "symbol": "HDFCBANK",
+   "category": "management",
+   "headline": "Three independent directors appointed",
+   "published": "2026-12-15T18:03:21+05:30",
+   "url": "https://www.business-standard.com/companies/people/hdfc-bank-appoints-anshula-kant-two-others-as-new-independent-directors-126121501307_1.html",
+   "substance": "Bharat Anand (from 16 Dec), Anshula Kant (1 Jan), Shanti Lal Jain (20 Mar) for 4 years, replacing Parekh and Ranganath. Governance only.",
+   "expected_vs_actual": "Planned board rotation; not price-relevant.",
+   "context": "Close 875, uptrend, just below 10d resistance 879.9; short covering 5d.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No news effect expected.",
+   "linked": []
+  },
+  {
+   "symbol": "WIPRO",
+   "category": "other",
+   "headline": "Wipro CRM Services B.V. voluntarily de-registered",
+   "published": "2026-12-15T17:49:13+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/Cslogin_15122026174208_LI.pdf",
+   "substance": "Dormant Dutch subsidiary dissolved; FY26 revenue Rs 1.34 cr, net worth Rs 0.98 cr; no consideration.",
+   "expected_vs_actual": "Immaterial.",
+   "context": "Not in dossier.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Nothing.",
+   "linked": []
+  }
+ ],
+ "regime": "Range-bound, defensive large caps: Nifty 25,900.6 (-0.12%) after trade-deal gap-up faded; Dec-to-date pharma (+3%) and IT lead; metals, realty, energy, FMCG, PSU banks lag; FII flat-to-positive, DII strong buyers; pre-moved news names keep reversing.",
+ "global": "US mixed early 15 Dec (Nasdaq +0.6%, S&P +0.1%, Dow -0.2% at 20:19 IST; later reading not found); US PPI headline soft (-0.1% m/m, 5.7% y/y) but core hot (+0.4% m/m); Brent ~$83.6 (-1.4%); US10y ~4.87%; gold ~$3,707.",
+ "notes": "Quiet evening: no F&O results, no material surprise filings; nothing above low surprise. Check first: 16 Dec ban list; India flash PMI and India-EU FTA headlines; US close and Nifty futures/GIFT level (not found tonight); FII/DII provisional for 15 Dec (not found). KARURVYSYA -9% in 5 days with no found cause - see if 311.7 support breaks. Dossier marks PSU banks (PNB, UNIONBANK, CANBK) in short build-up after -4-5% day; MPHASIS promoter-overhang cleared. 82°E, GRASIM, MARUTI items are low-impact."
+}
