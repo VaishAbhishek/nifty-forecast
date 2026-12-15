@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-15",
+ "generated": "09:47",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Flat-to-soft: gap-up faded, Nifty -0.1% at 09:45; energy and IT weak, PSU banks bounce, VIX 14.7"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "GAIL",
+   "direction": "DOWN",
+   "news_type": "analyst",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "JPMorgan downgrades to Neutral, target Rs 210; Qatar LNG force majeure read-across",
+   "news_time": "2026-12-15 08:38",
+   "reason_skipped": "Already -6%, past big_move_90pct 5.6%; R3"
+  },
+  {
+   "symbol": "PETRONET",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "QatarEnergy cuts 2027 contract LNG volumes by one-third",
+   "news_time": "2026-12-14 16:07",
+   "reason_skipped": "-4.5% already, at median news move; R3, R1"
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "medium",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Cloud security incident; services restored, bank says no data or money lost",
+   "news_time": "2026-12-14 20:28",
+   "reason_skipped": "Muted -0.6%; impact hinges on unconfirmed RBI action"
+  },
+  {
+   "symbol": "IDEA",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "SBI issues loan sanction letter for Vi bank funding (reported)",
+   "news_time": "2026-12-15 08:06",
+   "reason_skipped": "Media-only; below VWAP, range_pos 0.24, fading"
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs 13,779 cr capex for 30 MTPA; Jefferies, HSBC, MS stay Buy",
+   "news_time": "2026-12-14 18:39",
+   "reason_skipped": "Gap-up fully rejected, at day low"
+  },
+  {
+   "symbol": "SHREECEM",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Read-across: UltraTech adds 30 MTPA supply by FY29-31",
+   "news_time": "2026-12-14 18:39",
+   "reason_skipped": "Distant capacity; low surprise, read-across only"
+  },
+  {
+   "symbol": "INDUSINDBK",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Citi Buy, target raised to Rs 1,150",
+   "news_time": "2026-12-15 08:43",
+   "reason_skipped": "Below VWAP, gave up gap"
+  },
+  {
+   "symbol": "PIIND",
+   "direction": "DOWN",
+   "news_type": "analyst",
+   "surprise": "medium",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Morgan Stanley Underweight, target cut to Rs 1,085",
+   "news_time": "2026-12-15 08:43",
+   "reason_skipped": "Market rejecting: up 0.65%, above VWAP"
+  },
+  {
+   "symbol": "ICICIGI",
+   "direction": "DOWN",
+   "news_type": "analyst",
+   "surprise": "medium",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Goldman Sachs Sell, target Rs 1,540",
+   "news_time": "2026-12-15 08:43",
+   "reason_skipped": "Only -1.2%, analyst-only, R1-type"
+  },
+  {
+   "symbol": "MOTHERSON",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "India-US interim trade deal, 17% tariff; auto parts seen gaining",
+   "news_time": "2026-12-14 21:47",
+   "reason_skipped": "Below VWAP, range_pos 0.46; not holding"
+  },
+  {
+   "symbol": "SONACOMS",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "India-US interim trade deal; auto components beneficiaries",
+   "news_time": "2026-12-14 21:47",
+   "reason_skipped": "Faded below open and VWAP"
+  },
+  {
+   "symbol": "LT",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "NVIDIA invests Rs 219 cr for 14.04% of L&T Vyoma unit",
+   "news_time": "2026-12-14 20:08",
+   "reason_skipped": "Immaterial to LT size; at day low"
+  },
+  {
+   "symbol": "ADANIGREEN",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "CRISIL, India Ratings outlook to Positive, AA reaffirmed",
+   "news_time": "2026-12-14 20:58",
+   "reason_skipped": "Outlook only; trading below VWAP"
+  },
+  {
+   "symbol": "DRREDDY",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "USFDA Form 483, 5 procedural observations, Srikakulam",
+   "news_time": "2026-12-15 08:00",
+   "reason_skipped": "Procedural observations; flat"
+  },
+  {
+   "symbol": "PATANJALI",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Reverses after 14 Dec buyback-meet jump; board meets 16 Dec",
+   "news_time": "2026-12-14 12:00",
+   "reason_skipped": "No fresh news; cause unclear"
+  },
+  {
+   "symbol": "GMRAIRPORT",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "GQG sold 1.1% in Rs 1,794 cr block at Rs 93",
+   "news_time": "2026-12-14 12:00",
+   "reason_skipped": "Traded 14 Dec; stale"
+  },
+  {
+   "symbol": "UNIONBANK",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "against",
+   "headline": "SC pension ruling; PSU banks sold off 14 Dec",
+   "news_time": "2026-12-11 12:00",
+   "reason_skipped": "Rebounding +2%; already traded"
+  }
+ ]
+}
