@@ -171,13 +171,13 @@
 {"atr": 16.3, "date": "2026-12-14", "direction": "UP", "or_high": 504.65, "or_low": 494.1, "relvol": 6.3, "rules_version": 3, "symbol": "JSWENERGY", "trade": {"status": "cancelled"}}
 {"atr": 1382.42, "date": "2026-12-14", "direction": "UP", "or_high": 58900.0, "or_low": 57475.0, "relvol": 6.2, "rules_version": 3, "symbol": "BOSCHLTD", "trade": {"status": "cancelled"}}
 {"atr": 26.58, "date": "2026-12-14", "direction": "UP", "or_high": 1013.35, "or_low": 984.0, "relvol": 5.5, "rules_version": 3, "symbol": "SONACOMS", "trade": {"status": "cancelled"}}
-{"atr": 28.24, "date": "2026-12-15", "direction": "UP", "or_high": 1011.0, "or_low": 990.0, "relvol": 8.7, "rules_version": 3, "symbol": "SONACOMS", "trade": null}
-{"atr": 110.11, "date": "2026-12-15", "direction": "DOWN", "or_high": 5123.0, "or_low": 5072.0, "relvol": 8.4, "rules_version": 3, "symbol": "TORNTPHARM", "trade": null}
-{"atr": 61.03, "date": "2026-12-15", "direction": "DOWN", "or_high": 1962.2, "or_low": 1922.7, "relvol": 7.2, "rules_version": 3, "symbol": "BHARATFORG", "trade": null}
-{"atr": 7.53, "date": "2026-12-15", "direction": "UP", "or_high": 387.8, "or_low": 379.7, "relvol": 6.9, "rules_version": 3, "symbol": "INDUSTOWER", "trade": null}
-{"atr": 7.63, "date": "2026-12-15", "direction": "DOWN", "or_high": 338.35, "or_low": 330.5, "relvol": 6.6, "rules_version": 3, "symbol": "PETRONET", "trade": null}
-{"atr": 4.39, "date": "2026-12-15", "direction": "DOWN", "or_high": 197.3, "or_low": 190.01, "relvol": 5.9, "rules_version": 3, "symbol": "GAIL", "trade": null}
-{"atr": 43.42, "date": "2026-12-15", "direction": "DOWN", "or_high": 2008.5, "or_low": 1989.0, "relvol": 5.9, "rules_version": 3, "symbol": "SUNPHARMA", "trade": null}
-{"atr": 15.96, "date": "2026-12-15", "direction": "UP", "or_high": 329.5, "or_low": 317.9, "relvol": 5.0, "rules_version": 3, "symbol": "KARURVYSYA", "trade": null}
-{"atr": 31.04, "date": "2026-12-15", "direction": "UP", "or_high": 978.9, "or_low": 953.5, "relvol": 4.7, "rules_version": 3, "symbol": "TECHM", "trade": null}
-{"atr": 30.11, "date": "2026-12-15", "direction": "UP", "or_high": 990.0, "or_low": 971.4, "relvol": 4.3, "rules_version": 3, "symbol": "AUBANK", "trade": null}
+{"atr": 28.24, "date": "2026-12-15", "direction": "UP", "or_high": 1011.0, "or_low": 990.0, "relvol": 8.7, "rules_version": 3, "symbol": "SONACOMS", "trade": {"entry": 1011.0, "entry_i": 0, "exit_i": 34, "r": -1.0, "status": "stopped"}}
+{"atr": 110.11, "date": "2026-12-15", "direction": "DOWN", "or_high": 5123.0, "or_low": 5072.0, "relvol": 8.4, "rules_version": 3, "symbol": "TORNTPHARM", "trade": {"entry": 5072.0, "entry_i": 31, "exit_i": 286, "r": -1.0, "status": "stopped"}}
+{"atr": 61.03, "date": "2026-12-15", "direction": "DOWN", "or_high": 1962.2, "or_low": 1922.7, "relvol": 7.2, "rules_version": 3, "symbol": "BHARATFORG", "trade": {"entry": 1922.7, "entry_i": 45, "exit_i": 164, "r": -1.0, "status": "stopped"}}
+{"atr": 7.53, "date": "2026-12-15", "direction": "UP", "or_high": 387.8, "or_low": 379.7, "relvol": 6.9, "rules_version": 3, "symbol": "INDUSTOWER", "trade": {"status": "cancelled"}}
+{"atr": 7.63, "date": "2026-12-15", "direction": "DOWN", "or_high": 338.35, "or_low": 330.5, "relvol": 6.6, "rules_version": 3, "symbol": "PETRONET", "trade": {"entry": 330.5, "entry_i": 11, "exit_i": 251, "r": -1.0, "status": "stopped"}}
+{"atr": 4.39, "date": "2026-12-15", "direction": "DOWN", "or_high": 197.3, "or_low": 190.01, "relvol": 5.9, "rules_version": 3, "symbol": "GAIL", "trade": {"entry": 190.01, "entry_i": 0, "exit_i": 379, "r": 0.46, "status": "closed"}}
+{"atr": 43.42, "date": "2026-12-15", "direction": "DOWN", "or_high": 2008.5, "or_low": 1989.0, "relvol": 5.9, "rules_version": 3, "symbol": "SUNPHARMA", "trade": {"entry": 1989.0, "entry_i": 4, "exit_i": 209, "r": -1.0, "status": "stopped"}}
+{"atr": 15.96, "date": "2026-12-15", "direction": "UP", "or_high": 329.5, "or_low": 317.9, "relvol": 5.0, "rules_version": 3, "symbol": "KARURVYSYA", "trade": {"entry": 329.5, "entry_i": 0, "exit_i": 379, "r": -0.7, "status": "closed"}}
+{"atr": 31.04, "date": "2026-12-15", "direction": "UP", "or_high": 978.9, "or_low": 953.5, "relvol": 4.7, "rules_version": 3, "symbol": "TECHM", "trade": {"status": "cancelled"}}
+{"atr": 30.11, "date": "2026-12-15", "direction": "UP", "or_high": 990.0, "or_low": 971.4, "relvol": 4.3, "rules_version": 3, "symbol": "AUBANK", "trade": {"status": "cancelled"}}
