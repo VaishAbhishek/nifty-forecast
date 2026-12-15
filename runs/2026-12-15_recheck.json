@@ -1,0 +1,301 @@
+{
+ "f30_high": 26050.2,
+ "f30_low": 25892.05,
+ "f30_range": 158.15000000000146,
+ "last": 25899.35,
+ "levels": {
+  "dist20_pct": 1.42,
+  "hi20": 26150.55,
+  "hi5": 26142.05,
+  "lo20": 25104.8,
+  "lo5": 25549.9,
+  "pdc": 25931.5,
+  "pdh": 26046.4,
+  "pdl": 25798.1,
+  "pivot": 25925.33,
+  "r1": 26052.57,
+  "r2": 26173.63,
+  "s1": 25804.27,
+  "s2": 25677.03
+ },
+ "move_pct": -0.45296957397414855,
+ "move_pts": -117.85000000000218,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Upside Capped at 26,500; Resistance Near 26,000\u201326,080 - Geojit Investments Ltd"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Why Vodafone Idea shares are on tower top post 5-day losing streak; Nomura gives rating upgrade to telco stock | Target"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Stock Market Today: Sensex, Nifty Rise In Early Trade"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "NIFTY50 near 26,000, SENSEX up 50 points after India-US trade deal; Tech Mahindra, SBI Life lead gainers"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex Gains 274 Points, Nifty 50 Rises 67 Points as India-US Trade Deal Lifts Sentiment"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Indian airlines claw back international market share from foreign carriers despite operational headwinds"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty faced renewed selling pressure around the 26,000-26,100 resistance zone - ICICI Direct"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Rupee opens 19 paise stronger against greenback after India-US trade deal"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Yatra Online shares jump 5.5%, ixigo gains 2% on Rs 1,081-crore stake acquisition deal"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "F&O Quote - Live FNO BSE/NSE Quote, Nifty Quotes, Indian Stock Market BSE/NSE Price Increase, Chart, Open Interest Analysis"
+  },
+  {
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "US markets today: Why Anthropic stock rise 2% despite Nvidia, Broadcom, other AI stocks' crash? Here's what experts say"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Oil Price Forecast: Oversupply Fears Outweigh Saudi Output Cuts"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Central Bank of India among 3 stocks close crossing below VWAP"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 3,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "India-US Trade Deal May Give Rupee Another Leg Up. Why This Currency Strategist Sees More Gains"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Gold, silver rates today, 15 Dec: MCX gold near \u20b91.26 lakh, silver below \u20b91.50 lakh; will prices in India rebound?"
+  }
+ ],
+ "news_high_impact": 1,
+ "news_score": 0.429,
+ "open": 26017.2,
+ "or_high": 26050.2,
+ "or_low": 25948.45,
+ "orb": -1,
+ "p_n": 232,
+ "p_range_morning": 0.308,
+ "p_range_new": 0.504,
+ "range_so_far": 158.15000000000146,
+ "reason": "price has moved 0.45% against the call",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 883.25,
+    "name": "HDFC Bank",
+    "pct": 0.94
+   },
+   {
+    "last": 1277.0,
+    "name": "Reliance",
+    "pct": -0.52
+   },
+   {
+    "last": 1669.7,
+    "name": "ICICI Bank",
+    "pct": -0.52
+   },
+   {
+    "last": 1172.9,
+    "name": "Infosys",
+    "pct": -1.37
+   },
+   {
+    "last": 2018.0,
+    "name": "Bharti Airtel",
+    "pct": 0.08
+   },
+   {
+    "last": 2627.9,
+    "name": "TCS",
+    "pct": 0.51
+   },
+   {
+    "last": 4182.5,
+    "name": "L&T",
+    "pct": 0.17
+   },
+   {
+    "last": 300.2,
+    "name": "ITC",
+    "pct": -0.13
+   },
+   {
+    "last": 1124.4,
+    "name": "SBI",
+    "pct": -0.24
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 64541.95,
+    "name": "Bank",
+    "pct": 0.23
+   },
+   {
+    "last": 28965.1,
+    "name": "Financials",
+    "pct": -0.04
+   },
+   {
+    "last": 33841.1,
+    "name": "IT",
+    "pct": -0.28
+   },
+   {
+    "last": 28667.7,
+    "name": "Auto",
+    "pct": -0.03
+   },
+   {
+    "last": 30588.35,
+    "name": "Pharma",
+    "pct": -0.11
+   },
+   {
+    "last": 11611.8,
+    "name": "Metal",
+    "pct": -0.55
+   },
+   {
+    "last": 48738.15,
+    "name": "FMCG",
+    "pct": -0.13
+   },
+   {
+    "last": 36328.95,
+    "name": "Energy",
+    "pct": -0.89
+   },
+   {
+    "last": 949.05,
+    "name": "Realty",
+    "pct": -1.18
+   }
+  ]
+ },
+ "status": "INVALIDATED",
+ "vix_morning": 14.63,
+ "vix_now": 14.74
+}
