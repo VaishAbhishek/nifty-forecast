@@ -3410,3 +3410,8 @@
 2026-12-16T09:21:34+05:30 momentum watch: ENTRY PATANJALI UP: 335.75 broke the opening range 333.65. Stop 326.75, book half at 347.45 (2R).
 2026-12-16T09:22:05+05:30 momentum filings: nse_rss ok 231, nse_api ok 3, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
 2026-12-16T09:24:05+05:30 momentum filings: nse_rss ok 231, nse_api ok 3, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-16T09:26:05+05:30 momentum filings: nse_rss ok 231, nse_api ok 3, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-16T09:26:34+05:30 momentum watch: ENTRY CONCOR UP: 401.75 broke the opening range 401.20. Stop 398.55, book half at 406.50 (2R).
+2026-12-16T09:28:01+05:30 momentum filings: nse_rss ok 231, nse_api ok 3, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-16T09:30:06+05:30 momentum filings: nse_rss ok 231, nse_api ok 3, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-16T09:30:32+05:30 momentum snap 0930: 218 stocks
