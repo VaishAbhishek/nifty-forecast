@@ -1,0 +1,235 @@
+{
+ "f30_high": 25880.4,
+ "f30_low": 25736.65,
+ "f30_range": 143.75,
+ "last": 25738.7,
+ "levels": {
+  "dist20_pct": 1.18,
+  "hi20": 26150.55,
+  "hi5": 26050.2,
+  "lo20": 25104.8,
+  "lo5": 25549.9,
+  "pdc": 25900.6,
+  "pdh": 26050.2,
+  "pdl": 25815.25,
+  "pivot": 25922.02,
+  "r1": 26028.78,
+  "r2": 26156.97,
+  "s1": 25793.83,
+  "s2": 25687.07
+ },
+ "move_pct": -0.20336433233880896,
+ "move_pts": -52.45000000000073,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Gold, silver prices India forecast: Where should investors bet in 2027? Check Kotak Neo's bull and bear case targets"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "MFs raise stakes in 99 Nifty 500 stocks for four straight quarters; 4 turn multibaggers"
+  },
+  {
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Sansera Engineering shares crash 4% after Rs 1,660-crore block deal; stock price triples in 2026"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Rupee edges higher to 91.93 against dollar: Factors to watch amid global market volatility"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Acme Solar Holdings among 5 stocks that dropped below their VWAPs"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Stock market today: NIFTY50 opens 100 points down; SENSEX below 84,200; IT stocks among top losers"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Jubilant FoodWorks among 6 stocks showing RSI trending up"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "F&O Quote - Live FNO BSE/NSE Quote, Nifty Quotes, Indian Stock Market BSE/NSE Price Increase, Chart, Open Interest Analysis"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Stock Market Today: Sensex and Nifty Face Weak Opening Cues as Investors Track FII Flows and Crude Oil"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": -0.375,
+ "open": 25791.15,
+ "or_high": 25880.4,
+ "or_low": 25790.75,
+ "orb": -1,
+ "p_n": 232,
+ "p_range_morning": 0.28,
+ "p_range_new": 0.414,
+ "range_so_far": 143.75,
+ "reason": "the morning call was to stand aside; this update is information only",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 870.75,
+    "name": "HDFC Bank",
+    "pct": -0.39
+   },
+   {
+    "last": 1260.3,
+    "name": "Reliance",
+    "pct": -0.84
+   },
+   {
+    "last": 1642.6,
+    "name": "ICICI Bank",
+    "pct": -1.49
+   },
+   {
+    "last": 1133.7,
+    "name": "Infosys",
+    "pct": -2.61
+   },
+   {
+    "last": 2006.3,
+    "name": "Bharti Airtel",
+    "pct": -0.74
+   },
+   {
+    "last": 2579.0,
+    "name": "TCS",
+    "pct": -1.94
+   },
+   {
+    "last": 4283.0,
+    "name": "L&T",
+    "pct": 0.52
+   },
+   {
+    "last": 298.9,
+    "name": "ITC",
+    "pct": -0.07
+   },
+   {
+    "last": 1095.3,
+    "name": "SBI",
+    "pct": -2.15
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 63310.85,
+    "name": "Bank",
+    "pct": -1.2
+   },
+   {
+    "last": 28604.75,
+    "name": "Financials",
+    "pct": -0.88
+   },
+   {
+    "last": 33111.1,
+    "name": "IT",
+    "pct": -2.23
+   },
+   {
+    "last": 28630.45,
+    "name": "Auto",
+    "pct": -0.96
+   },
+   {
+    "last": 30916.75,
+    "name": "Pharma",
+    "pct": -0.26
+   },
+   {
+    "last": 11730.35,
+    "name": "Metal",
+    "pct": 0.78
+   },
+   {
+    "last": 48588.15,
+    "name": "FMCG",
+    "pct": 0.02
+   },
+   {
+    "last": 36329.8,
+    "name": "Energy",
+    "pct": -0.05
+   },
+   {
+    "last": 952.4,
+    "name": "Realty",
+    "pct": -0.2
+   }
+  ]
+ },
+ "status": "STILL NO TRADE",
+ "vix_morning": 14.49,
+ "vix_now": 14.73
+}
