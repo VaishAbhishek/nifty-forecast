@@ -3429,3 +3429,10 @@
 2026-12-16T09:47:02+05:30 momentum check30: 10 in play, 0 picks
 2026-12-16T09:48:05+05:30 momentum filings: nse_rss ok 282, nse_api ok 4, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
 2026-12-16T09:50:06+05:30 momentum filings: nse_rss ok 329, nse_api ok 4, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-16T09:52:05+05:30 momentum filings: nse_rss ok 331, nse_api ok 5, bse_api FAILED; 4 F&O matched, 1 new, 0 alerted
+2026-12-16T09:52:35+05:30 momentum watch: BOOK HALF CONCOR UP: 406.55 reached 2R (406.50). Sell half; trail the rest along VWAP, never below entry 401.20.
+2026-12-16T09:54:05+05:30 momentum filings: nse_rss ok 331, nse_api ok 6, bse_api FAILED; 4 F&O matched, 0 new, 0 alerted
+2026-12-16T09:56:05+05:30 momentum filings: nse_rss ok 331, nse_api ok 6, bse_api FAILED; 4 F&O matched, 0 new, 0 alerted
+2026-12-16T09:58:05+05:30 momentum filings: nse_rss ok 333, nse_api ok 7, bse_api FAILED; 4 F&O matched, 0 new, 0 alerted
+2026-12-16T10:00:06+05:30 momentum filings: nse_rss ok 334, nse_api ok 9, bse_api FAILED; 4 F&O matched, 0 new, 0 alerted
+2026-12-16T10:02:03+05:30 momentum filings: nse_rss FAILED, nse_api ok 10, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
