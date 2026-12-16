@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-16",
+ "generated": "14:39",
+ "rules_version": "news-1",
+ "run": "1430",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "BAJFINANCE",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Allotment of securities (XBRL, alteration of capital / fund raising)",
+   "news_time": "2026-12-16 13:38 IST",
+   "reason_skipped": "Routine allotment; no market reaction (1083.9, -0.99%, relvol 0.6, below VWAP)"
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Acquisition filing: incorporation of Portlink entity (filing text not readable this run)",
+   "news_time": "2026-12-16 13:29 IST",
+   "reason_skipped": "Appears to be a subsidiary incorporation, not material at Rs ~3.5 lakh cr mcap; filing unread; 12042 (-0.59%), relvol 0.7"
+  },
+  {
+   "symbol": "CUB",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "partial",
+   "headline": "CARE credit rating revision (direction not confirmed; filing unread)",
+   "news_time": "2026-12-16 13:14 IST",
+   "reason_skipped": "Rating content unverified; stock 196.79 (-2.64%), range_pos 0.10 but relvol only 1.0 and bank index -1.1%; move is sector-led, no edge"
+  },
+  {
+   "symbol": "CHOLAFIN",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "GST assessment order from West Bengal GST division",
+   "news_time": "2026-12-16 13:14 IST",
+   "reason_skipped": "Routine tax order; stock flat 1756.2, relvol 0.6"
+  },
+  {
+   "symbol": "BAJAJ-AUTO",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "GST order intimation",
+   "news_time": "2026-12-16 13:48 IST",
+   "reason_skipped": "Non-material per VM; 10507 (-2.38%) move predates filing, flat from open, relvol 0.9"
+  },
+  {
+   "symbol": "KARURVYSYA",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "USD 125M overseas borrowing commitment from IFC and Commerzbank",
+   "news_time": "2026-12-16 13:52 IST",
+   "reason_skipped": "Funding line, not earnings-relevant; 323.45 (+0.64%), relvol 0.7"
+  },
+  {
+   "symbol": "VEDL",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Earlier unusual drop, still no cause found",
+   "news_time": "",
+   "reason_skipped": "No cause found; fade candidate only; 227.15 at day low (range_pos 0.05), metals index flat"
+  }
+ ]
+}
