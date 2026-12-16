@@ -1,0 +1,769 @@
+{
+ "context": {
+  "flows": {
+   "dii_net_cr": null,
+   "fii_net_cr": null,
+   "source": null
+  },
+  "global": {
+   "brent": {
+    "key": "GLOBAL_INDICATOR|BZUSD",
+    "last": 83.09,
+    "pct": -1.99,
+    "prev": 84.78
+   },
+   "gift": {
+    "key": "GLOBAL_INDEX|SGX NIFTY",
+    "last": 25908.5,
+    "pct": -0.51,
+    "prev": 26041.5
+   },
+   "nasdaq": {
+    "key": "GLOBAL_INDEX|IXIX",
+    "last": 23307.393,
+    "pct": -0.95,
+    "prev": 23531.102
+   },
+   "spx": {
+    "key": "GLOBAL_INDEX|^GSPC",
+    "last": 6960.81,
+    "pct": -1.28,
+    "prev": 7051.26
+   },
+   "usdinr": {
+    "key": "GLOBAL_INDICATOR|USDINR",
+    "last": 91.98,
+    "pct": -0.22,
+    "prev": 92.18
+   }
+  },
+  "open_source": "quote",
+  "options": {
+   "atm_strike": 25800.0,
+   "call_wall": 26000.0,
+   "expiry": "2026-12-22",
+   "implied_day_move": 217.0,
+   "max_pain": 26000.0,
+   "pcr": 0.84,
+   "put_wall": 25000.0,
+   "sessions_left": 5,
+   "straddle": 387.9
+  },
+  "sectors": {
+   "heavy": [
+    {
+     "last": 875.55,
+     "name": "HDFC Bank",
+     "pct": 0.15
+    },
+    {
+     "last": 1270.0,
+     "name": "Reliance",
+     "pct": -0.08
+    },
+    {
+     "last": 1655.9,
+     "name": "ICICI Bank",
+     "pct": -0.7
+    },
+    {
+     "last": 1148.8,
+     "name": "Infosys",
+     "pct": -1.31
+    },
+    {
+     "last": 2017.6,
+     "name": "Bharti Airtel",
+     "pct": -0.18
+    },
+    {
+     "last": 2603.2,
+     "name": "TCS",
+     "pct": -1.02
+    },
+    {
+     "last": 4337.9,
+     "name": "L&T",
+     "pct": 1.8
+    },
+    {
+     "last": 297.75,
+     "name": "ITC",
+     "pct": -0.45
+    },
+    {
+     "last": 1120.0,
+     "name": "SBI",
+     "pct": 0.05
+    }
+   ],
+   "missing": [],
+   "sectors": [
+    {
+     "d5": -0.12,
+     "last": 63977.45,
+     "name": "Bank",
+     "pct": -0.16,
+     "yday": -0.48
+    },
+    {
+     "d5": 0.29,
+     "last": 28826.1,
+     "name": "Financials",
+     "pct": -0.12,
+     "yday": -0.41
+    },
+    {
+     "d5": -2.28,
+     "last": 33506.4,
+     "name": "IT",
+     "pct": -1.06,
+     "yday": -0.21
+    },
+    {
+     "d5": 1.77,
+     "last": 28984.3,
+     "name": "Auto",
+     "pct": 0.27,
+     "yday": 0.81
+    },
+    {
+     "d5": 2.29,
+     "last": 31066.9,
+     "name": "Pharma",
+     "pct": 0.22,
+     "yday": 1.22
+    },
+    {
+     "d5": -2.99,
+     "last": 11701.95,
+     "name": "Metal",
+     "pct": 0.53,
+     "yday": -0.31
+    },
+    {
+     "d5": -2.21,
+     "last": 48499.0,
+     "name": "FMCG",
+     "pct": -0.16,
+     "yday": -0.46
+    },
+    {
+     "d5": -2.2,
+     "last": 36394.75,
+     "name": "Energy",
+     "pct": 0.13,
+     "yday": -0.84
+    },
+    {
+     "d5": 0.04,
+     "last": 955.05,
+     "name": "Realty",
+     "pct": 0.08,
+     "yday": -0.63
+    }
+   ]
+  },
+  "vix_live": 14.49
+ },
+ "ensemble": {
+  "net_votes": 0,
+  "p_up": 0.5,
+  "reasons": [
+   "News and price signals point in opposite directions"
+  ],
+  "verdict": "NO_TRADE",
+  "votes": {
+   "S3_gap": {
+    "vote": 0,
+    "why": "mid-size gap -0.42%: no rule"
+   },
+   "S4_trend": {
+    "vote": 1,
+    "why": "uptrend: close above the 20, 50 and 200-day averages"
+   },
+   "S5_meanrev": {
+    "vote": 0,
+    "why": "not stretched (RSI2 50, streak -1)"
+   },
+   "S8_news": {
+    "vote": -1,
+    "why": "driver news negative (-0.64)"
+   }
+  }
+ },
+ "features": {
+  "atr14": 311.5,
+  "ema20": 25599.2,
+  "ema200": 24313.9,
+  "ema50": 24861.3,
+  "gap_pct": -0.423,
+  "gap_pts": -109.4,
+  "nr7": false,
+  "open_0915": 25791.15,
+  "prev_close": 25900.6,
+  "prev_date": "2026-12-15",
+  "prev_range": 235.0,
+  "range_model": {
+   "clim60_oc": 0.15,
+   "clim60_range": 0.4,
+   "compressed": false,
+   "expected_range": 333.3,
+   "n": 500,
+   "n_cond": 387,
+   "p_oc": 0.082,
+   "p_range": 0.28,
+   "p_range_cond": 0.284
+  },
+  "rsi14": 61.5,
+  "rsi2": 49.8,
+  "streak": -1,
+  "vix_prev": 14.25
+ },
+ "feed_health": [
+  {
+   "error": null,
+   "items": 50,
+   "name": "ET Markets",
+   "newest_h": 0.8,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 50,
+   "name": "ET Stocks",
+   "newest_h": 0.8,
+   "ok": true
+  },
+  {
+   "error": "HTTP 429 for https://news.google.com/rss/search: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> ",
+   "items": 0,
+   "name": "Moneycontrol (via Google News)",
+   "newest_h": null,
+   "ok": false
+  },
+  {
+   "error": null,
+   "items": 35,
+   "name": "Mint Markets",
+   "newest_h": 0.0,
+   "ok": true
+  },
+  {
+   "error": "not well-formed (invalid token): line 379, column 27",
+   "items": 0,
+   "name": "Business Standard Markets",
+   "newest_h": null,
+   "ok": false
+  },
+  {
+   "error": null,
+   "items": 100,
+   "name": "Google News: Nifty",
+   "newest_h": 0.1,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 18,
+   "name": "Google News: FII DII",
+   "newest_h": 0.2,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 100,
+   "name": "Google News: global cues",
+   "newest_h": 0.4,
+   "ok": true
+  }
+ ],
+ "headlines": [
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 3,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Walmart stocks fall for fifth straight session amid broader US market sell-off, $2.9 billion tariff refund lawsuit fear",
+   "ts": "2026-12-16T09:13:59+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Wall Street Slide Deepens As Dow Erases 2026 Gains, Nifty Stuck In Range",
+   "ts": "2026-12-16T09:10:07+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Sensex & Nifty 50 | Stock Market Live Updates Today: GIFT Nifty Signals Weak Opening; Maruti Suzuki, Nykaa and Power Grid in Focus",
+   "ts": "2026-12-16T09:06:07+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Consolidation Continues; Buy Quality Stocks on Dips - Religare Broking Ltd",
+   "ts": "2026-12-16T09:00:01+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Quote on Pre-Market Commentary on Nifty & Bank Nifty for 16th December 2026 by Pabitro Mukherjee, Deputy Vice President-Research, Bajaj Broking",
+   "ts": "2026-12-16T08:54:38+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+   "ts": "2026-12-16T08:51:00+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Disney share price scales to 4-year high, hits 52-week high; BofA hikes stock target - Here's why",
+   "ts": "2026-12-16T08:49:36+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: FII DII",
+   "title": "Trade setup for Dec 16: Can NIFTY50 breakout of 25,800-26,000 consolidation range?",
+   "ts": "2026-12-16T08:41:13+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Live: Nifty likely to see gap down | Oil at $83 | Nvidia hits new low | Opening Bell",
+   "ts": "2026-12-16T08:39:32+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Negative Breakout: These 8 stocks closed below their 200-DMAs",
+   "ts": "2026-12-16T08:29:17+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian shares likely to open subdued; lower crude oil prices to support",
+   "ts": "2026-12-16T08:28:49+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Trade Setup for Today: Wall Street Divergence and Asian Weakness Set a Cautious Tone for December 16 as of December 16, 2026",
+   "ts": "2026-12-16T08:18:17+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Oil prices edge higher after unexpected decline in US stockpiles",
+   "ts": "2026-12-16T08:13:23+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "earnings",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Stocks to watch, Dec 16: Maruti Suzuki, Nykaa, HDFC Bank, Infosys, Firstsource Solutions, Sky Gold, others in focus",
+   "ts": "2026-12-16T08:12:20+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "US markets today: Why did Dow Jones fall 800 points and turn negative for 2026? Explained in 3 factors",
+   "ts": "2026-12-16T08:11:46+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "fed",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 3,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "GIFT Nifty down 180 pts, signals weak start for Sensex, Nifty; Asian markets plunge as AI, Fed concerns...",
+   "ts": "2026-12-16T08:02:06+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "D-Street braces for gap-down opening on negative GIFT Nifty cues",
+   "ts": "2026-12-16T07:59:47+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Dollar holds ground as traders brace for more rate rises",
+   "ts": "2026-12-16T07:48:18+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "fed",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Gold eases on prospects of further Fed rate hikes",
+   "ts": "2026-12-16T07:32:52+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "earnings",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Top stocks to watch today: HDFC Bank, Groww, Maruti Suzuki shares in focus on Wednesday, December 16 | Full list here",
+   "ts": "2026-12-16T07:29:55+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Svatantra Microfin raises Rs 631 crore from anchor investors ahead of IPO",
+   "ts": "2026-12-16T07:26:20+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "ET Stocks",
+   "title": "Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade lower",
+   "ts": "2026-12-16T07:03:07+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Mint Markets",
+   "title": "Raja Venkatraman recommends three stocks for 16 December",
+   "ts": "2026-12-16T07:02:49+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Stock market outlook today, 16 Dec: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues",
+   "ts": "2026-12-16T06:53:07+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Mint Markets",
+   "title": "Stock recommendations for 16 December from MarketSmith India",
+   "ts": "2026-12-16T06:43:42+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "fed",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
+   "ts": "2026-12-16T06:16:57+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Mint Markets",
+   "title": "HFCL demerger: What changes for the company and its shareholders",
+   "ts": "2026-12-16T06:00:40+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "fed",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "JP Morgan, Jefferies cut S&P 500 targets as AI risks and Fed uncertainty cloud outlook",
+   "ts": "2026-12-15T23:07:25+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "Sebi demands Rs 10.3 cr from Avadhut Sathe, academy over unregistered advisory services",
+   "ts": "2026-12-15T20:21:50+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "Sebi proposes uniform dormancy rules for demat, trading accounts",
+   "ts": "2026-12-15T18:59:01+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "fed",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "ET Stocks",
+   "title": "Fed Rate Hike Casts a Shadow on Commodities: What It Means for commodities in 2027",
+   "ts": "2026-12-15T18:25:07+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "Svatantra Microfin's Rs 2,115 crore IPO opens on December 16. 7 key things to know",
+   "ts": "2026-12-15T17:22:16+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Stocks",
+   "title": "Patanjali Foods among 5 stocks that hit 52-week lows and slipped up to 22% in a month",
+   "ts": "2026-12-15T16:55:19+05:30"
+  }
+ ],
+ "levels": {
+  "band_hi": 25957.8,
+  "band_lo": 25624.5,
+  "dist20_pct": 1.18,
+  "hi20": 26150.55,
+  "hi5": 26050.2,
+  "lo20": 25104.8,
+  "lo5": 25549.9,
+  "pdc": 25900.6,
+  "pdh": 26050.2,
+  "pdl": 25815.25,
+  "pivot": 25922.02,
+  "r1": 26028.78,
+  "r2": 26156.97,
+  "s1": 25793.83,
+  "s2": 25687.07
+ },
+ "outages": [],
+ "sentiment": {
+  "binary_event_today": null,
+  "catalysts": {
+   "fed": [
+    "GIFT Nifty down 180 pts, signals weak start for Sensex, Nifty; Asian markets plunge as AI, Fed concerns...",
+    "Gold eases on prospects of further Fed rate hikes",
+    "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
+    "Fed Rate Hike Casts a Shadow on Commodities: What It Means for commodities in 2027"
+   ],
+   "global_riskoff": [
+    "Walmart stocks fall for fifth straight session amid broader US market sell-off, $2.9 billion tariff refund lawsuit fear",
+    "Wall Street Slide Deepens As Dow Erases 2026 Gains, Nifty Stuck In Range",
+    "Trade Setup for Today: Wall Street Divergence and Asian Weakness Set a Cautious Tone for December 16 as of December 16, 2026",
+    "US markets today: Why did Dow Jones fall 800 points and turn negative for 2026? Explained in 3 factors",
+    "Stock Market Live Updates: GIFT Nifty signals a negative start; Asian shares trade lower"
+   ],
+   "oil_geo": [
+    "Oil Holds Near Four-Month Low as Hormuz Flows Remain Resilient",
+    "Indian shares likely to open subdued; lower crude oil prices to support",
+    "Oil prices edge higher after unexpected decline in US stockpiles"
+   ]
+  },
+  "dii_net_cr": null,
+  "events_today": [],
+  "fii_net_cr": null,
+  "key_risk": null,
+  "lexicon_score": -0.64,
+  "llm_error": "HTTP 404 for https://api.openai.com/v1/chat/completions: {\n    \"error\": {\n        \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+  "method": "lexicon",
+  "model": null,
+  "n_high_impact": 2,
+  "n_neg": 10,
+  "n_pos": 1,
+  "n_relevant": 15,
+  "n_reports": 3,
+  "n_views": 6,
+  "score": -0.64,
+  "summary": null
+ }
+}
