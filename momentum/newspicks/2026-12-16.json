@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-16",
+ "generated": "09:46",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Risk-off: US -1.3% on hot core PPI, Asia red; Nifty -0.6% at 09:45, IT -2.1%, banks -1%, metals +0.8%"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "ANANDRATHI",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "medium",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "I-T searches at Anand Rathi group offices (CNBC-TV18, sources)",
+   "news_time": "2026-12-15 16:00",
+   "reason_skipped": "Reported only; stock above VWAP on 7x volume, market rejecting"
+  },
+  {
+   "symbol": "LT",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Completed Hyderabad Metro stake sale for Rs 1,461 cr",
+   "news_time": "2026-12-15 21:46",
+   "reason_skipped": "Expected deal; faded from 4351 high, below VWAP"
+  },
+  {
+   "symbol": "MAXHEALTH",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "NCLT order in Kalinga Hospital dispute; hearing adjourned to 21 Jan",
+   "news_time": "2026-12-15 21:16",
+   "reason_skipped": "Procedural, immaterial"
+  },
+  {
+   "symbol": "POWERGRID",
+   "direction": "NONE",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Acquired Pune West Power Transmission SPV after TBCB win",
+   "news_time": "2026-12-15 21:25",
+   "reason_skipped": "Routine SPV, value not disclosed"
+  },
+  {
+   "symbol": "MARUTI",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Price hike up to Rs 30,000 from Jan 2027",
+   "news_time": "2026-12-15 18:10",
+   "reason_skipped": "Customary January hike; stock near day low"
+  },
+  {
+   "symbol": "NYKAA",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Buys 55% of 82E for up to Rs 40.4 cr",
+   "news_time": "2026-12-15 20:48",
+   "reason_skipped": "Tiny deal, no reaction"
+  },
+  {
+   "symbol": "GRASIM",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs 600 cr into Aditya Birla Renewables alongside GIP",
+   "news_time": "2026-12-15 15:35",
+   "reason_skipped": "Small vs market cap"
+  },
+  {
+   "symbol": "HDFCBANK",
+   "direction": "NONE",
+   "news_type": "management",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Three independent directors appointed",
+   "news_time": "2026-12-15 18:03",
+   "reason_skipped": "Board rotation, immaterial"
+  },
+  {
+   "symbol": "AXISBANK",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Moody's first XG issuer rating Baa3.xg",
+   "news_time": "2026-12-15 21:48",
+   "reason_skipped": "New scale, not a rating change"
+  },
+  {
+   "symbol": "UNITDSPR",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "India-EU FTA cuts EU spirits duty to 40%; signing 20:30 IST tonight",
+   "news_time": "2026-12-15 19:54",
+   "reason_skipped": "Signing after hours; terms reported, phased"
+  },
+  {
+   "symbol": "RADICO",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "India-EU FTA cuts EU spirits duty to 40%; signing tonight",
+   "news_time": "2026-12-15 19:54",
+   "reason_skipped": "Signing after hours; stock above VWAP"
+  },
+  {
+   "symbol": "HINDALCO",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "against",
+   "headline": "Copper at one-year low, strong dollar",
+   "news_time": "2026-12-15 09:18",
+   "reason_skipped": "Stale; metals index up today"
+  },
+  {
+   "symbol": "MAHABANK",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Down 9% on 11x volume, no news cause found",
+   "news_time": "2026-12-16 09:15",
+   "reason_skipped": "No news found; unknown-cause move"
+  },
+  {
+   "symbol": "UJJIVANSFB",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Down 6% on 6x volume, no confirmed cause",
+   "news_time": "2026-12-16 09:15",
+   "reason_skipped": "No confirmed news; possible TV sell call"
+  },
+  {
+   "symbol": "SIEMENS",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Up 3% early on 6x volume, no news found; faded below VWAP",
+   "news_time": "2026-12-16 09:15",
+   "reason_skipped": "No news found"
+  },
+  {
+   "symbol": "BHEL",
+   "direction": "UP",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Dangote gas turbine order Rs 2,000-2,500 cr (reported 14 Dec)",
+   "news_time": "2026-12-14 12:00",
+   "reason_skipped": "Stale, outside window"
+  }
+ ]
+}
