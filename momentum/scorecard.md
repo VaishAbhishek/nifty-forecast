@@ -83,16 +83,14 @@ Rules v2 (from 23 Nov 2026): the top 10 stocks at three times their usual volume
 break of the first five minutes' range in the direction of the first move, stop at the other side of the range, exit at
 the close. Rules v1 signals (stop 10% of ATR inside the range) are kept but were mostly cancelled before entry.
 
-183 signals, 123 trades, average -0.03 R, total -4.0 R.
+193 signals, 130 trades, average -0.04 R, total -5.4 R.
 
 ## 09:20 engine trades (rules v3)
 
-20 trades, 13 with a result, 8 won, total +6.2 R, average +0.48 R. Do not read much into fewer than about 30 trades.
+22 trades, 15 with a result, 9 won, total +7.2 R, average +0.48 R. Do not read much into fewer than about 30 trades.
 
 | Date | Stock | Dir | Entry | Stop | Result | R |
 |---|---|---|---|---|---|---|
-| 2026-11-30 | ANGELONE | UP | 386.5 | 380.0 | 15:00 exit | +0.02 |
-| 2026-12-01 | APLAPOLLO | DOWN | 1585.4 | 1607.0 | 15:00 exit | +1.22 |
 | 2026-12-02 | PAYTM | DOWN | 1754.4 | 1787.0 | 15:00 exit | +0.48 |
 | 2026-12-03 | VOLTAS | UP | 1237.7 | 1210.0 | stop | -1.00 |
 | 2026-12-03 | ENRIN | UP | 3428.5 | 3336.8 | 15:00 exit | -0.17 |
@@ -106,6 +104,8 @@ the close. Rules v1 signals (stop 10% of ATR inside the range) are kept but were
 | 2026-12-10 | MOTHERSON | UP | 174.5 | 170.72 | cancelled | - |
 | 2026-12-11 | SWIGGY | UP | 197.35 | 191.5 | 15:00 exit | +2.59 |
 | 2026-12-11 | BIOCON | UP | 406.45 | 399.5 | expired | - |
+| 2026-12-16 | PATANJALI | UP | 333.65 | 326.75 | 15:00 exit | -0.75 |
+| 2026-12-16 | CONCOR | UP | 401.2 | 398.55 | trail | +1.75 |
 
 ## What the record says about each kind of evidence
 

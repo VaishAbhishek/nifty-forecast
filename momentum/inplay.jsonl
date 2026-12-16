@@ -181,13 +181,13 @@
 {"atr": 15.96, "date": "2026-12-15", "direction": "UP", "or_high": 329.5, "or_low": 317.9, "relvol": 5.0, "rules_version": 3, "symbol": "KARURVYSYA", "trade": {"entry": 329.5, "entry_i": 0, "exit_i": 379, "r": -0.7, "status": "closed"}}
 {"atr": 31.04, "date": "2026-12-15", "direction": "UP", "or_high": 978.9, "or_low": 953.5, "relvol": 4.7, "rules_version": 3, "symbol": "TECHM", "trade": {"status": "cancelled"}}
 {"atr": 30.11, "date": "2026-12-15", "direction": "UP", "or_high": 990.0, "or_low": 971.4, "relvol": 4.3, "rules_version": 3, "symbol": "AUBANK", "trade": {"status": "cancelled"}}
-{"atr": 2.06, "date": "2026-12-16", "direction": "DOWN", "or_high": 51.41, "or_low": 48.8, "relvol": 13.6, "rules_version": 3, "symbol": "UJJIVANSFB", "trade": null}
-{"atr": 31.76, "date": "2026-12-16", "direction": "UP", "or_high": 2412.5, "or_low": 2379.7, "relvol": 9.7, "rules_version": 3, "symbol": "ANANDRATHI", "trade": null}
-{"atr": 18.05, "date": "2026-12-16", "direction": "UP", "or_high": 333.65, "or_low": 326.75, "relvol": 8.1, "rules_version": 3, "symbol": "PATANJALI", "trade": null}
-{"atr": 64.15, "date": "2026-12-16", "direction": "UP", "or_high": 4351.0, "or_low": 4265.0, "relvol": 7.2, "rules_version": 3, "symbol": "LT", "trade": null}
-{"atr": 132.17, "date": "2026-12-16", "direction": "UP", "or_high": 4429.8, "or_low": 4352.2, "relvol": 7.0, "rules_version": 3, "symbol": "TVSMOTOR", "trade": null}
-{"atr": 55.21, "date": "2026-12-16", "direction": "UP", "or_high": 2135.0, "or_low": 2088.0, "relvol": 6.5, "rules_version": 3, "symbol": "COROMANDEL", "trade": null}
-{"atr": 85.18, "date": "2026-12-16", "direction": "UP", "or_high": 3810.5, "or_low": 3701.6, "relvol": 5.9, "rules_version": 3, "symbol": "SIEMENS", "trade": null}
-{"atr": 3.73, "date": "2026-12-16", "direction": "DOWN", "or_high": 102.84, "or_low": 98.08, "relvol": 5.5, "rules_version": 3, "symbol": "MAHABANK", "trade": null}
-{"atr": 133.22, "date": "2026-12-16", "direction": "UP", "or_high": 4413.4, "or_low": 4349.1, "relvol": 5.3, "rules_version": 3, "symbol": "RADICO", "trade": null}
-{"atr": 8.69, "date": "2026-12-16", "direction": "UP", "or_high": 401.2, "or_low": 398.55, "relvol": 5.0, "rules_version": 3, "symbol": "CONCOR", "trade": null}
+{"atr": 2.06, "date": "2026-12-16", "direction": "DOWN", "or_high": 51.41, "or_low": 48.8, "relvol": 13.6, "rules_version": 3, "symbol": "UJJIVANSFB", "trade": {"status": "no_trigger"}}
+{"atr": 31.76, "date": "2026-12-16", "direction": "UP", "or_high": 2412.5, "or_low": 2379.7, "relvol": 9.7, "rules_version": 3, "symbol": "ANANDRATHI", "trade": {"entry": 2412.5, "entry_i": 1, "exit_i": 379, "r": -0.14, "status": "closed"}}
+{"atr": 18.05, "date": "2026-12-16", "direction": "UP", "or_high": 333.65, "or_low": 326.75, "relvol": 8.1, "rules_version": 3, "symbol": "PATANJALI", "trade": {"entry": 333.65, "entry_i": 0, "exit_i": 379, "r": -0.53, "status": "closed"}}
+{"atr": 64.15, "date": "2026-12-16", "direction": "UP", "or_high": 4351.0, "or_low": 4265.0, "relvol": 7.2, "rules_version": 3, "symbol": "LT", "trade": {"entry": 4351.0, "entry_i": 111, "exit_i": 379, "r": -0.71, "status": "closed"}}
+{"atr": 132.17, "date": "2026-12-16", "direction": "UP", "or_high": 4429.8, "or_low": 4352.2, "relvol": 7.0, "rules_version": 3, "symbol": "TVSMOTOR", "trade": {"status": "cancelled"}}
+{"atr": 55.21, "date": "2026-12-16", "direction": "UP", "or_high": 2135.0, "or_low": 2088.0, "relvol": 6.5, "rules_version": 3, "symbol": "COROMANDEL", "trade": {"status": "cancelled"}}
+{"atr": 85.18, "date": "2026-12-16", "direction": "UP", "or_high": 3810.5, "or_low": 3701.6, "relvol": 5.9, "rules_version": 3, "symbol": "SIEMENS", "trade": {"entry": 3810.5, "entry_i": 9, "exit_i": 379, "r": -0.42, "status": "closed"}}
+{"atr": 3.73, "date": "2026-12-16", "direction": "DOWN", "or_high": 102.84, "or_low": 98.08, "relvol": 5.5, "rules_version": 3, "symbol": "MAHABANK", "trade": {"entry": 98.08, "entry_i": 0, "exit_i": 379, "r": 0.68, "status": "closed"}}
+{"atr": 133.22, "date": "2026-12-16", "direction": "UP", "or_high": 4413.4, "or_low": 4349.1, "relvol": 5.3, "rules_version": 3, "symbol": "RADICO", "trade": {"entry": 4413.4, "entry_i": 0, "exit_i": 29, "r": -1.0, "status": "stopped"}}
+{"atr": 8.69, "date": "2026-12-16", "direction": "UP", "or_high": 401.2, "or_low": 398.55, "relvol": 5.0, "rules_version": 3, "symbol": "CONCOR", "trade": {"entry": 401.2, "entry_i": 6, "exit_i": 379, "r": 0.74, "status": "closed"}}
