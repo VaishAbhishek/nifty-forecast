@@ -3692,3 +3692,6 @@
 2026-12-17T09:16:06+05:30 morning: UP logged (morning), net votes +2, p_range300 0.274
 2026-12-17T09:18:05+05:30 momentum filings: nse_rss ok 232, nse_api ok 5, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
 2026-12-17T09:20:06+05:30 momentum filings: nse_rss ok 232, nse_api ok 5, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-17T09:20:18+05:30 momentum check5: 10 in play, 0 picks
+2026-12-17T09:22:05+05:30 momentum filings: nse_rss ok 232, nse_api ok 5, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-17T09:24:05+05:30 momentum filings: nse_rss ok 232, nse_api ok 5, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
