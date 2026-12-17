@@ -3700,3 +3700,5 @@
 2026-12-17T09:30:06+05:30 momentum filings: nse_rss ok 234, nse_api ok 5, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
 2026-12-17T09:30:32+05:30 momentum snap 0930: 218 stocks
 2026-12-17T09:30:35+05:30 momentum watch: CANCELLED LTM DOWN: 4278.80 broke the other side of the range (4277.00) first. No trade.
+2026-12-17T09:31:29+05:30 momentum dossier 0930: 36 stocks, 0 errors
+2026-12-17T09:32:05+05:30 momentum filings: nse_rss ok 234, nse_api ok 5, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
