@@ -1,0 +1,253 @@
+{
+ "date": "2026-12-17",
+ "generated": "09:46",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Mildly risk-off: Nifty -0.6% on crude +4% and IT weakness; energy and capital goods up, FMCG, IT, OMCs, aviation down"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "ICICILIFE",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "IRDAI sets Prudential sell-down deadlines: below 14% in 12m, below 10% in 18m",
+   "news_time": "2026-12-16 16:50",
+   "reason_skipped": "-3.3% already beyond 1.8% options move and 2.9% median news move"
+  },
+  {
+   "symbol": "PATANJALI",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "medium",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Rs 965 cr open-market buyback, max Rs 400 (~21% premium)",
+   "news_time": "2026-12-16 21:13",
+   "reason_skipped": "Market rejecting: gap up sold, -7.4% at 28x volume"
+  },
+  {
+   "symbol": "PIIND",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "CRISIL cuts long-term rating to AA from AA+",
+   "news_time": "2026-12-16 17:39",
+   "reason_skipped": "Low surprise, lagging; stock up 0.9% on short covering"
+  },
+  {
+   "symbol": "APARINDS",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Buys 50%+1 of Lessius (Lamifil), EUR 60 mn upfront plus earnout",
+   "news_time": "2026-12-16 20:36",
+   "reason_skipped": "Low surprise; talks reported 9 Dec; +3% moved"
+  },
+  {
+   "symbol": "RELIANCE",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Signs Carabobo 1 Venezuela contract with ONGC Videsh, Repsol, one-third each",
+   "news_time": "2026-12-17 08:20",
+   "reason_skipped": "Expected since 10-11 Dec reports; no reaction"
+  },
+  {
+   "symbol": "ONGC",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "OVL one-third of Carabobo 1 Venezuela block, 210k bpd target",
+   "news_time": "2026-12-17 08:14",
+   "reason_skipped": "Expected; no capex split; stock at day low"
+  },
+  {
+   "symbol": "GLENMARK",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "USFDA Study May Proceed for ISB 2301",
+   "news_time": "2026-12-17 08:48",
+   "reason_skipped": "Early-stage pipeline item, immaterial"
+  },
+  {
+   "symbol": "HINDALCO",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Non-binding MoU with Rio Tinto for Mahan smelter JV",
+   "news_time": "2026-12-16 15:34",
+   "reason_skipped": "Non-binding, no money; stock at day low"
+  },
+  {
+   "symbol": "JIOFIN",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "CCI and RBI approve BofA Rs 18,268 cr for 49.9% of Jio Credit",
+   "news_time": "2026-12-16 18:05",
+   "reason_skipped": "Approvals expected; market rejecting, at day low"
+  },
+  {
+   "symbol": "LT",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "NVIDIA invests Rs 219 cr for 14% of Vyoma subsidiary",
+   "news_time": "2026-12-16 20:00",
+   "reason_skipped": "Immaterial size; stock near low"
+  },
+  {
+   "symbol": "INDIGO",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Brent +4% to ~$86.6 on Gulf tanker attacks",
+   "news_time": "2026-12-17 01:59",
+   "reason_skipped": "Sector cue, -2.8% already about typical move"
+  },
+  {
+   "symbol": "BPCL",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Brent +4% squeezes OMC margins",
+   "news_time": "2026-12-17 01:59",
+   "reason_skipped": "Bounced off low, at VWAP: reaction not confirming"
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Crude spike raises raw material costs",
+   "news_time": "2026-12-17 01:59",
+   "reason_skipped": "Indirect, low surprise sector cue"
+  },
+  {
+   "symbol": "SIEMENS",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "Capital goods rally, +5.8% at 15x volume, no fresh news found",
+   "news_time": "2026-12-17 09:15",
+   "reason_skipped": "No fresh news cause found; not a news pick"
+  },
+  {
+   "symbol": "CGPOWER",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "Capital goods rally +4.6%; Citi initiation is from June, stale",
+   "news_time": "2026-12-17 09:15",
+   "reason_skipped": "No fresh news cause found"
+  },
+  {
+   "symbol": "POWERINDIA",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "Capital goods rally +4.3%, no fresh news found",
+   "news_time": "2026-12-17 09:15",
+   "reason_skipped": "No fresh news cause found"
+  },
+  {
+   "symbol": "APLAPOLLO",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "BofA bought about Rs 236 cr of shares (bulk deal)",
+   "news_time": "2026-12-16 18:00",
+   "reason_skipped": "Low surprise; below VWAP"
+  },
+  {
+   "symbol": "POLYCAB",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Anti-dumping duty on Chinese copper data cable",
+   "news_time": "2026-12-16 18:00",
+   "reason_skipped": "Direct beneficiaries are non-F&O; immaterial"
+  },
+  {
+   "symbol": "PETRONET",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "QatarEnergy cuts 2027 LNG volumes by a third",
+   "news_time": "2026-12-15 02:42",
+   "reason_skipped": "Stale (14-15 Dec); stock up"
+  },
+  {
+   "symbol": "MPHASIS",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Promoter BCP Topco sold 11.7%, stake to 18.5%",
+   "news_time": "2026-12-16 18:00",
+   "reason_skipped": "Trade date unconfirmed, likely stale"
+  },
+  {
+   "symbol": "ICICIBANK",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Goldman Buy Rs 2,100, Citi Buy Rs 1,770 reiterated",
+   "news_time": "2026-12-17 08:23",
+   "reason_skipped": "Reiterations, not changes"
+  },
+  {
+   "symbol": "TITAN",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "India-EU FTA: duty-free gems and jewellery lines",
+   "news_time": "2026-12-16 20:00",
+   "reason_skipped": "Unquantified; stock below VWAP"
+  }
+ ]
+}
