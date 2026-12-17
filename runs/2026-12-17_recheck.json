@@ -1,0 +1,257 @@
+{
+ "f30_high": 25596.2,
+ "f30_low": 25470.05,
+ "f30_range": 126.15000000000146,
+ "last": 25502.85,
+ "levels": {
+  "dist20_pct": 0.24,
+  "hi20": 26150.55,
+  "hi5": 26050.2,
+  "lo20": 25104.8,
+  "lo5": 25549.9,
+  "pdc": 25666.7,
+  "pdh": 25880.4,
+  "pdl": 25637.0,
+  "pivot": 25728.03,
+  "r1": 25819.07,
+  "r2": 25971.43,
+  "s1": 25575.67,
+  "s2": 25484.63
+ },
+ "move_pct": -0.36470257303819387,
+ "move_pts": -93.35000000000218,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Outlook Turns Cautious as Index Slips Below 25,800 Support - Tradebulls Securities Pvt Ltd"
+  },
+  {
+   "label": {
+    "catalyst": "earnings",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 3,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Infosys, TCS, LTM shares: Why are IT stocks falling? 3 reasons behind Nifty IT's 8% sell-off in 6 sessions; Explained"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Opening Bell: Sensex Falls 404 Points, Nifty 50 Declines 136 Points as Oil Prices Rise and AI Trade Revives"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "F&O Quote - Live FNO BSE/NSE Quote, Nifty Quotes, Indian Stock Market BSE/NSE Price Increase, Chart, Open Interest Analysis"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Stock market today: NIFTY50 and SENSEX open in red; oil and rate sensitive stocks suffer losses; IndiGo, Nestle, Eicher Motors top losers"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Market Today: Sensex Falls Over 400 Points, Nifty Opens Below 25,600; IT, FMCG Stocks Drag"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Laurus Labs among 5 stocks close crossing below VWAP"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Outlook: Recovery Hopes at 25,600 Amid Key Resistance at 25,700 - Geojit Investments Ltd"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Honasa Consumer shares surge 8% after Rs 1,636-crore block deal; stock doubles in 2026"
+  },
+  {
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Sensex and Nifty Today: Sensex Sell-Off Puts Banking and IT\u2026"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian Stocks Open Lower as Oil Surges, Rupee Weakens; Gold Gains"
+  }
+ ],
+ "news_high_impact": 1,
+ "news_score": -0.417,
+ "open": 25596.2,
+ "or_high": 25596.2,
+ "or_low": 25503.2,
+ "orb": -1,
+ "p_n": 232,
+ "p_range_morning": 0.274,
+ "p_range_new": 0.328,
+ "range_so_far": 126.15000000000146,
+ "reason": "price has moved 0.36% against the call",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 866.5,
+    "name": "HDFC Bank",
+    "pct": -1.42
+   },
+   {
+    "last": 1236.5,
+    "name": "Reliance",
+    "pct": -0.28
+   },
+   {
+    "last": 1636.4,
+    "name": "ICICI Bank",
+    "pct": 0.19
+   },
+   {
+    "last": 1114.0,
+    "name": "Infosys",
+    "pct": -1.22
+   },
+   {
+    "last": 2006.4,
+    "name": "Bharti Airtel",
+    "pct": -0.71
+   },
+   {
+    "last": 2556.6,
+    "name": "TCS",
+    "pct": -0.21
+   },
+   {
+    "last": 4245.2,
+    "name": "L&T",
+    "pct": -1.04
+   },
+   {
+    "last": 294.8,
+    "name": "ITC",
+    "pct": -1.31
+   },
+   {
+    "last": 1079.7,
+    "name": "SBI",
+    "pct": 0.53
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 63067.55,
+    "name": "Bank",
+    "pct": -0.29
+   },
+   {
+    "last": 28417.55,
+    "name": "Financials",
+    "pct": -0.53
+   },
+   {
+    "last": 32731.0,
+    "name": "IT",
+    "pct": -0.66
+   },
+   {
+    "last": 28204.85,
+    "name": "Auto",
+    "pct": -1.17
+   },
+   {
+    "last": 30754.2,
+    "name": "Pharma",
+    "pct": -0.17
+   },
+   {
+    "last": 11604.65,
+    "name": "Metal",
+    "pct": -0.36
+   },
+   {
+    "last": 48178.75,
+    "name": "FMCG",
+    "pct": -1.1
+   },
+   {
+    "last": 36366.25,
+    "name": "Energy",
+    "pct": 0.54
+   },
+   {
+    "last": 942.4,
+    "name": "Realty",
+    "pct": -0.77
+   }
+  ]
+ },
+ "status": "INVALIDATED",
+ "vix_morning": 14.87,
+ "vix_now": 14.7
+}
