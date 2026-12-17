@@ -1,0 +1,411 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-17T21:30:00+05:30",
+ "events": [
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "all day",
+   "detail": "18 Dec is a normal NSE trading day; only Dec weekday holiday is Fri 25 Dec (broker summary of NSE list).",
+   "source": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "type": "index_change",
+   "time": "passive trade at 18 Dec close; effective 21 Dec",
+   "detail": "Sensex: SHRIRAMFIN in (Nuvama est. +$391m, ~5.2 days ADV; JM est. ~Rs 1,900 cr). Reported estimates.",
+   "source": "https://businessupturn.com/finance/stock-market/sensex-rejig-shriram-finance-set-for-about-rs3-600-crore-inflow-as-trent-faces-over-rs3-000-crore-of-selling/"
+  },
+  {
+   "symbol": "TRENT",
+   "type": "index_change",
+   "time": "passive trade at 18 Dec close; effective 21 Dec",
+   "detail": "Sensex: TRENT out (Nuvama est. -$329m, ~10.1 days ADV; JM est. ~Rs 1,000 cr).",
+   "source": "https://www.businesstoday.in/markets/stocks/story/sensex-rejig-on-december-18-shriram-finance-to-replace-trent-in-30-stock-index-573966-2026-12-17"
+  },
+  {
+   "symbol": null,
+   "type": "index_change",
+   "time": "18 Dec close",
+   "detail": "Sensex weight changes (Nuvama): up BAJFINANCE +$40m, SUNPHARMA +$13m, TITAN +$11m, ULTRACEMCO +$10m; down BHARTIARTL -$46m, M&M -$17m, ICICIBANK -$10m.",
+   "source": "https://businessupturn.com/finance/stock-market/sensex-rejig-shriram-finance-set-for-about-rs3-600-crore-inflow-as-trent-faces-over-rs3-000-crore-of-selling/"
+  },
+  {
+   "symbol": null,
+   "type": "index_change",
+   "time": "after close 18 Dec, effective 21 Dec",
+   "detail": "FTSE GEIS December review executes; India adds/deletes not found (unverified Zee headline mentions Vedanta, Paytm, Groww inflows).",
+   "source": "https://research.ftserussell.com/products/index-notices/home/getnotice/?id=2622506"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "before open",
+   "detail": "F&O ban 17 Dec: SAIL 111.6%, KAYNES 95.6%, AMBUJACEM 92.0%, MANAPPURAM 90.8%; near: LICHSGFIN 94.1%, BANDHANBNK 94.0%, APLAPOLLO 91.1%. 18 Dec list not found.",
+   "source": "https://www.angelone.in/news/market-updates/sensex-weekly-expiry-ambuja-cements-kaynes-technology-india-and-others-under-f-o-ban-on-december-17-2026"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "Tue 22 Dec / Thu 24 Dec / Tue 29 Dec",
+   "detail": "Nifty weekly 22 Dec, Sensex weekly 24 Dec, Nifty/stock monthly 29 Dec (stock monthly unverified). No expiry 18 Dec.",
+   "source": "https://www.incredmoney.com/blog/nifty-december-2026-expiry-date/"
+  },
+  {
+   "symbol": null,
+   "type": "results",
+   "time": "n/a",
+   "detail": "No F&O results, board meetings, ex-dates or AGMs found for 18 Dec (aggregators; NSE calendar not opened).",
+   "source": "https://trendlyne.com/equity/calendar-v1/all/all/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "~08:00-09:00 IST (no fixed time); presser ~12:00 IST",
+   "detail": "BoJ decision; policy 1.25%, most economists (Reuters poll, reported) expect hike to 1.5%.",
+   "source": "https://www.financecalendar.com/event/bank-of-japan-rate-decision-december-2026/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "18 Dec, likely ~17:00 IST",
+   "detail": "RBI MPC minutes of 2-4 Dec meeting (repo raised 50bp to 6.00%, 'calibrated tightening').",
+   "source": "https://www.corplawupdates.in/updates/rbi-mpc-repo-rate-6-percent-december-2026"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "~17:00 IST",
+   "detail": "India forex reserves w/e 11 Dec (prior $698.59bn, -$802m).",
+   "source": "https://www.business-standard.com/finance/news/india-s-forex-kitty-drops-by-802-million-to-698-59-billion-rbi-data-126121100874_1.html"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "20:30 IST",
+   "detail": "US UMich sentiment (final Dec), Conference Board LEI; US PCE is 23 Dec not 18 Dec. Japan Nov CPI before India open.",
+   "source": "https://www.kiplinger.com/investing/economy/this-weeks-economic-calendar"
+  },
+  {
+   "symbol": null,
+   "type": "monthly_data",
+   "time": "Mon 21 Dec ~17:00 IST",
+   "detail": "India core sector Nov; China LPR 21 Dec; US PCE/GDP/durables 23 Dec; India holiday 25 Dec.",
+   "source": "https://zerodha.com/markets/calendar/"
+  }
+ ],
+ "expectations": [
+  {
+   "symbol": "PATANJALI",
+   "reports": "reported TODAY 11:18 (buyback, not results)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "BusinessToday",
+     "url": "https://www.businesstoday.in/markets/stocks/story/patanjali-foods-shares-decline-9-after-board-approves-rs965-crore-buyback-573908-2026-12-17",
+     "published": "2026-12-17 11:14 IST"
+    }
+   ],
+   "watch": "Open-market buyback up to Rs 965 cr at max Rs 400 (2.41 cr shares, 2.22%); promoters excluded; stock fell ~9% intraday to Rs 300 despite it.",
+   "valuation": "not found",
+   "analysts": "not found",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "PAYTM",
+   "reports": "reported TODAY evening (court stay, not results)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Sahi",
+     "url": "https://www.sahi.com/news/one-97-communications-joint-venture-secures-stay-on-703-66-crore-gst-demand",
+     "published": "2026-12-17 20:51 IST"
+    }
+   ],
+   "watch": "Rs 703.66 cr GST demand on non-consolidated JV First Games stayed; company says no incremental impact.",
+   "valuation": "not found",
+   "analysts": "not found",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  }
+ ],
+ "official": [
+  {
+   "symbol": "ZYDUSLIFE",
+   "kind": "usfda",
+   "headline": "EIR for Moraiya plant, VAI classification (inspection 5-13 Oct)",
+   "published": "2026-12-17 10:56 IST",
+   "url": "https://www.business-standard.com/companies/news/zydus-lifesciences-receives-usfda-eir-for-ahmedabad-manufacturing-plant-126121700414_1.html",
+   "direction_hint": "UP",
+   "size": "plant ~30% of US exports (reported); stock +6.4-6.7% intraday, already traded"
+  },
+  {
+   "symbol": "GLENMARK",
+   "kind": "usfda",
+   "headline": "Ichnos Glenmark gets USFDA 'Study May Proceed' for ISB 2301 IND",
+   "published": "2026-12-17 intraday (BS 13:21 IST)",
+   "url": "https://www.business-standard.com/markets/news/glenmark-hits-new-peak-soars-24-in-1-month-what-s-driving-pharma-stock-126121700485_1.html",
+   "direction_hint": "UP",
+   "size": "early-stage; stock +5.3% to new high, already traded"
+  },
+  {
+   "symbol": "AMBUJACEM",
+   "kind": "court",
+   "headline": "NCLT Ahmedabad sanctions Orient Cement merger into Ambuja",
+   "published": "2026-12-17 ~11:06 IST (media); filing 18:47 IST",
+   "url": "https://www.sahi.com/news/ambuja-cements-secures-nclt-ahmedabad-approval-for-orient-cement-merger",
+   "direction_hint": "NONE",
+   "size": "33 Ambuja per 100 Orient; Ambuja held 72.66%; appointed date 1 May 2025"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "kind": "court",
+   "headline": "NCLT Cuttack sanctions amalgamation of wholly owned Neelachal Ispat into Tata Steel",
+   "published": "order 14 Dec; filing 2026-12-17 19:51 IST",
+   "url": "https://businessupturn.com/business/tata-steel-receives-nclt-approval-for-amalgamation-scheme-with-neelachal-ispat-nigam/",
+   "direction_hint": "NONE",
+   "size": "no share swap (WOS)"
+  },
+  {
+   "symbol": "PAYTM",
+   "kind": "court",
+   "headline": "Allahabad HC stays Rs 703.66 cr GST demand on JV First Games",
+   "published": "2026-12-17 20:25 IST",
+   "url": "https://www.sahi.com/news/one-97-communications-joint-venture-secures-stay-on-703-66-crore-gst-demand",
+   "direction_hint": "UP",
+   "size": "Rs 703.66 cr (Taxscan cites Rs 1,081 cr, possibly incl. penalty - unverified); no incremental impact per company"
+  },
+  {
+   "symbol": "CUMMINSIND",
+   "kind": "court",
+   "headline": "CGST Pune-II order with penalty",
+   "published": "2026-12-17 14:24 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/CUMMINSIND_17122026142359_SEIntimationGSTOrderandPenalty17122026.pdf",
+   "direction_hint": "NONE",
+   "size": "amount not found"
+  },
+  {
+   "symbol": "PIIND",
+   "kind": "rating",
+   "headline": "CRISIL downgrades long-term rating AA+/Stable to AA/Stable",
+   "published": "2026-12-16 ~17:41 IST",
+   "url": "https://blog.perivis.com/2026/12/16/pi-industries-credit-rating-update/",
+   "direction_hint": "DOWN",
+   "size": "one notch; already in 16 Dec prep, traded 17 Dec"
+  },
+  {
+   "symbol": "CUB",
+   "kind": "rating",
+   "headline": "CARE upgrades to AA/Stable from AA-/Positive",
+   "published": "2026-12-16 morning",
+   "url": "https://blog.perivis.com/2026/12/16/city-union-bank-credit-rating-update/",
+   "direction_hint": "UP",
+   "size": "one notch; already traded"
+  },
+  {
+   "symbol": "KARURVYSYA",
+   "kind": "rating",
+   "headline": "ICRA rating filing - action not found (likely reaffirmation, unverified)",
+   "published": "2026-12-17 13:48 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/KARURVYSYA_17122026134816_NSE_BSE_CR_ICRA_DSC.pdf",
+   "direction_hint": "NONE",
+   "size": "not found"
+  },
+  {
+   "symbol": "BEL",
+   "kind": "tender",
+   "headline": "Fresh defence orders ~Rs 755 cr",
+   "published": "2026-12-17 10:44 IST",
+   "url": "https://whispersinthecorridors.com/news/bel-bags-fresh-defence-orders-worth-755-crore",
+   "direction_hint": "NONE",
+   "size": "Rs 755 cr, routine for BEL"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "PAYTM",
+   "category": "regulatory",
+   "headline": "Allahabad HC stays GST demand on JV First Games",
+   "published": "2026-12-17 20:25 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/PAYTM_17122026202534_SEDisclosureFGfilingStayonGSTDemandOrdersd.pdf",
+   "substance": "Interim stay on Rs 703.66 cr GST demand (FY19-23) on non-consolidated JV; original SCN Rs 5,712 cr; company: no incremental financial impact.",
+   "expected_vs_actual": "Overhang removal; demand already off-books and reduced in Oct, so little new.",
+   "context": "mixed trend, +18.0% vs 200d, 10d into news -5.5%, OI5d short build-up, options day move 1.84%",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Gap above 1% holding above 1,650 with short covering; else fades.",
+   "linked": [
+    "POLICYBZR",
+    "ETERNAL"
+   ]
+  },
+  {
+   "symbol": "JIOFIN",
+   "category": "deal",
+   "headline": "Rs 101 cr rights subscription in Jio BlackRock Investment Advisers JV",
+   "published": "2026-12-17 18:27 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/JIOFINANCIAL_17122026182744_JFSL.pdf",
+   "substance": "JFSL invests Rs 101 cr (50:50 JV, stake unchanged); cumulative Rs 334 cr. Immaterial vs market cap.",
+   "expected_vs_actual": "Routine capital infusion; nothing new.",
+   "context": "mixed trend, -10.1% vs 200d, 10d into news -4.0%, OI5d long unwinding, options day move 1.42%",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore unless sub-210 support breaks.",
+   "linked": [
+    "RELIANCE",
+    "HDFCAMC",
+    "NAM-INDIA"
+   ]
+  },
+  {
+   "symbol": "AMBUJACEM",
+   "category": "deal",
+   "headline": "NCLT order sanctioning Orient Cement amalgamation",
+   "published": "2026-12-17 18:47 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_17122026184730_AcL_Disclosure_NCLT_Order_17122026.pdf",
+   "substance": "Swap 33:100; Ambuja held 72.66% of Orient; small dilution; record date TBA. Approval reported in media at 11:06 IST.",
+   "expected_vs_actual": "Expected after 99.98% shareholder approval; already public intraday.",
+   "context": "mixed trend, -15.2% vs 200d, 10d into news -7.4%, OI5d long unwinding, options day move 2.14%; in F&O ban",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Downtrend near 341 52w low; news no catalyst. Check ban status.",
+   "linked": [
+    "ULTRACEMCO",
+    "SHREECEM",
+    "ADANIENT"
+   ]
+  },
+  {
+   "symbol": "TATASTEEL",
+   "category": "regulatory",
+   "headline": "NCLT Cuttack sanctions Neelachal Ispat amalgamation",
+   "published": "2026-12-17 19:51 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/SAKSHIKAPUR_17122026195051_BSENSE.pdf",
+   "substance": "Wholly owned subsidiary merged; no swap; appointed date reportedly 1 Oct 2025; order dated 14 Dec.",
+   "expected_vs_actual": "Internal simplification, long expected.",
+   "context": "down trend, -14.6% vs 200d, 10d into news +0.5%, OI5d long unwinding, options day move 1.47%",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Trades with metals/BoJ; not this news.",
+   "linked": [
+    "JSWSTEEL",
+    "JINDALSTEL",
+    "SAIL"
+   ]
+  },
+  {
+   "symbol": "TMPV",
+   "category": "other",
+   "headline": "PV price hike up to Rs 35,000 from Jan 2027",
+   "published": "2026-12-17 15:57 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/TATAMOTORSSJS_17122026155446_NSEBSEPriceHike.pdf",
+   "substance": "Up to Rs 35,000 across ICE and EV models from Jan 2027 to offset input costs; % not given.",
+   "expected_vs_actual": "Seasonal January hike, in line with peers.",
+   "context": "no dossier",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "No reaction expected.",
+   "linked": [
+    "MARUTI",
+    "M&M",
+    "HYUNDAI"
+   ]
+  },
+  {
+   "symbol": "LTM",
+   "category": "other",
+   "headline": "Demise of founder chairman A.M. Naik",
+   "published": "2026-12-17 17:29 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/LTI_17122026172657_Stockexchangeintimation_Signed.pdf",
+   "substance": "Died 16 Dec aged 84 (public 16 Dec 20:34 IST); no management or ownership change.",
+   "expected_vs_actual": "Sentiment only; already public.",
+   "context": "no dossier; IT sector -2.1% on 17 Dec",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Trades with IT/US tech rebound.",
+   "linked": [
+    "LT"
+   ]
+  },
+  {
+   "symbol": "BSE",
+   "category": "other",
+   "headline": "Revision in transaction charges and throttle limits from 1 Jan 2027",
+   "published": "2026-12-17 18:14 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/BSE1_17122026181430_NSEIntimation.pdf",
+   "substance": "Equity cash, Sensex/Bankex options and MPS fees revised; old and new rates not found.",
+   "expected_vs_actual": "Direction of change unknown (rates not read).",
+   "context": "no dossier",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Gap >2% either way tells direction of fee change.",
+   "linked": [
+    "MCX",
+    "ANGELONE",
+    "CDSL"
+   ]
+  },
+  {
+   "symbol": "FORTIS",
+   "category": "fundraise",
+   "headline": "NCD listing approval due to restructuring",
+   "published": "2026-12-17 19:16 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/FORTIS_17122026191544_listingapproval.pdf",
+   "substance": "Details not found; Rs 421.6 cr NCD voluntary redemption due 18 Dec (reported) - likely refinancing.",
+   "expected_vs_actual": "Routine debt housekeeping.",
+   "context": "up trend, +0.2% vs 200d, 10d into news +10.2%, OI5d short covering, options day move 1.72%",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No news effect; 917.6 resistance.",
+   "linked": []
+  },
+  {
+   "symbol": "PERSISTENT",
+   "category": "other",
+   "headline": "ESOP trust secondary-market purchase",
+   "published": "2026-12-17 17:20 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/PERSISTENTUSER1_17122026172024_IntimationofscheduledpurchasefromthesecondarymarketDec172026signed.pdf",
+   "substance": "Earlier plan up to 50,000 shares through 31 Dec (reported); today's filing not read.",
+   "expected_vs_actual": "Small, known support.",
+   "context": "no dossier",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Trades with IT.",
+   "linked": []
+  },
+  {
+   "symbol": "OIL",
+   "category": "other",
+   "headline": "Oil India/IOC/OVL on Venezuela Carabobo-1 project",
+   "published": "2026-12-17 15:55 IST",
+   "url": "https://nsearchives.nseindia.in/corporate/OIL_17122026155536_CoveringPR_signed.pdf",
+   "substance": "OVL, Reliance, Repsol one-third each; target 210k bpd from ~7k; OIL/IOC minority in OVL sub. Media 11:59 IST.",
+   "expected_vs_actual": "Already public midday.",
+   "context": "no dossier",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Trades with crude.",
+   "linked": [
+    "ONGC",
+    "IOC",
+    "RELIANCE"
+   ]
+  }
+ ],
+ "regime": "Risk-off on rate fears easing: 17 Dec Nifty flat 25,660 after 3 falls; IT punished (-2.1%, -2.7% 16 Dec), pharma (+1.4%), FMCG, private banks rewarded; mid/small outperform; FIIs net buyers 4 days (~+Rs 6,267 cr 14-17 Dec, provisional); VIX 14.16.",
+ "global": "US rallying on Nvidia/tech (S&P +1.4%, Nasdaq +1.9% early); US 10y ~4.95%; WTI +2.7% ~$80 on tanker attacks; ECB hiked 25bp, BoE surprise hold 5-4; BoJ decision ~08:00-09:00 IST Fri (hike expected); GIFT Nifty +42 vs spot at 16:42.",
+ "notes": "No F&O results 18 Dec. Check first: (1) IT open vs US tech rally after -2% day (INFY, TCS, HCLTECH); (2) SHRIRAMFIN/TRENT passive trade at close; (3) BoJ outcome around 08:00-09:00 IST; (4) 18 Dec ban list (LICHSGFIN, BANDHANBNK at risk); (5) PATANJALI behaviour vs Rs 400 buyback cap after -9% day; (6) PAYTM stay. Data conflict: dossier shows ICICIBANK chg1 -2.05% but media report +1.60% on 17 Dec - verify. ICICIBANK 15:41 and BSE fee filings not read (NSE archive blocked to agents). FTSE India changes not found."
+}
