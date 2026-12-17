@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-17",
+ "generated": "13:32",
+ "rules_version": "news-1",
+ "run": "1330",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "VMM",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "n/a",
+   "headline": "Unusual +6% in 40 min to 12:05 (vol 4.2x); now +7.1%, relvol 8.2, at day high. Possible investor store visit in Delhi today (reported, unconfirmed link)",
+   "news_time": "",
+   "reason_skipped": "No confirmed cause found; investor visit is a scheduled event, not news; fade candidate only"
+  },
+  {
+   "symbol": "NYKAA",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "n/a",
+   "headline": "Unusual +1.8% at 12:05; follow-through on Dec 16 19:46 deal: 55% of 82E for up to Rs 40.4 cr",
+   "news_time": "2026-12-16 19:46",
+   "reason_skipped": "Stale (previous evening) and immaterial size; relvol 1.2"
+  },
+  {
+   "symbol": "IDFCFIRSTB",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "n/a",
+   "headline": "Unusual +2.1% at 12:10; now +3.4%, relvol 1.2",
+   "news_time": "",
+   "reason_skipped": "No cause found today (Investec note was Dec 8); fade candidate only"
+  },
+  {
+   "symbol": "SUPREMEIND",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "n/a",
+   "headline": "Unusual +2% bounce at 12:20, still -1.5% on day, relvol 5.8",
+   "news_time": "",
+   "reason_skipped": "No cause found; broker downgrades undated; not a news pick"
+  },
+  {
+   "symbol": "VBL",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "n/a",
+   "headline": "Flagged UP 11:55 (+5%) then DOWN 12:45 (-1.9%); now +2.8%, below VWAP",
+   "news_time": "",
+   "reason_skipped": "No cause found today; reversal under way; fade candidate only"
+  },
+  {
+   "symbol": "IOC",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "n/a",
+   "headline": "Board meeting 23-Dec to consider dividend",
+   "news_time": "2026-12-17 12:39",
+   "reason_skipped": "Routine intimation, immaterial"
+  },
+  {
+   "symbol": "LICI",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "n/a",
+   "headline": "Trading window closure",
+   "news_time": "2026-12-17 12:42",
+   "reason_skipped": "Noise"
+  }
+ ]
+}
