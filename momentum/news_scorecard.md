@@ -1,61 +1,65 @@
 # News picks scorecard (news-1)
 
-Sessions: 13. Moves are measured in the pick's direction from the minute the report was published. Seen-not-picked items with a direction are the control group: if they do as well as the picks, the judgement adds nothing. Do not judge a group before about 30 entries.
+Sessions: 14. Moves are measured in the pick's direction from the minute the report was published. Seen-not-picked items with a direction are the control group: if they do as well as the picks, the judgement adds nothing. Do not judge a group before about 30 entries.
 
 | Group | n | Right on day 1 (90% range) | Day 1 | Day 1 vs Nifty | Day 3 | Day 5 | Size reached |
 |---|---|---|---|---|---|---|---|
-| Picks | 1 | 0% (0-73) | -0.12% | -0.07% | -2.32% | -4.57% | 0% |
-| Seen, not picked | 277 | 46% (41-51) | -0.09% | -0.10% | +0.14% | +0.13% | - |
+| Picks | 2 | 50% (12-88) | +1.55% | +1.41% | -2.32% | -4.57% | 50% |
+| Seen, not picked | 304 | 46% (41-51) | -0.07% | -0.10% | +0.11% | +0.18% | - |
 
 ## Speed
 
-News picks with a news time: 1. Average move in the pick's direction from the news to the report: +3.35%; from the report to the close: -0.12%. Median minutes from news to report: 887.
-Material filings measured: 357 (125 in market hours). Median minutes from filing to our capture (market hours): 2. Median share of the day's move already done when we saw it: 0.16. The move kept going after we saw it: 42% of the time.
+News picks with a news time: 2. Average move in the pick's direction from the news to the report: +2.24%; from the report to the close: +1.55%. Median minutes from news to report: 462.
+Material filings measured: 387 (131 in market hours). Median minutes from filing to our capture (market hours): 2. Median share of the day's move already done when we saw it: 0.16. The move kept going after we saw it: 45% of the time.
 
 ## By run
 
 | Group | n | Right on day 1 (90% range) | Day 1 | Day 1 vs Nifty | Day 3 | Day 5 | Size reached |
 |---|---|---|---|---|---|---|---|
 | 0930 | 1 | 0% (0-73) | -0.12% | -0.07% | -2.32% | -4.57% | 0% |
+| 1130 | 1 | 100% (27-100) | +3.22% | +2.88% | - | - | 100% |
 
 ## By news type
 
 | Group | n | Right on day 1 (90% range) | Day 1 | Day 1 vs Nifty | Day 3 | Day 5 | Size reached |
 |---|---|---|---|---|---|---|---|
 | policy | 1 | 0% (0-73) | -0.12% | -0.07% | -2.32% | -4.57% | 0% |
+| regulatory | 1 | 100% (27-100) | +3.22% | +2.88% | - | - | 100% |
 
 ## By surprise
 
 | Group | n | Right on day 1 (90% range) | Day 1 | Day 1 vs Nifty | Day 3 | Day 5 | Size reached |
 |---|---|---|---|---|---|---|---|
-| medium | 1 | 0% (0-73) | -0.12% | -0.07% | -2.32% | -4.57% | 0% |
+| medium | 2 | 50% (12-88) | +1.55% | +1.41% | -2.32% | -4.57% | 50% |
 
 ## By expected move
 
 | Group | n | Right on day 1 (90% range) | Day 1 | Day 1 vs Nifty | Day 3 | Day 5 | Size reached |
 |---|---|---|---|---|---|---|---|
-| medium | 1 | 0% (0-73) | -0.12% | -0.07% | -2.32% | -4.57% | 0% |
+| medium | 2 | 50% (12-88) | +1.55% | +1.41% | -2.32% | -4.57% | 50% |
 
 ## By priced in
 
 | Group | n | Right on day 1 (90% range) | Day 1 | Day 1 vs Nifty | Day 3 | Day 5 | Size reached |
 |---|---|---|---|---|---|---|---|
-| partly | 1 | 0% (0-73) | -0.12% | -0.07% | -2.32% | -4.57% | 0% |
+| partly | 2 | 50% (12-88) | +1.55% | +1.41% | -2.32% | -4.57% | 50% |
 
 ## By agreement
 
 | Group | n | Right on day 1 (90% range) | Day 1 | Day 1 vs Nifty | Day 3 | Day 5 | Size reached |
 |---|---|---|---|---|---|---|---|
-| with | 1 | 0% (0-73) | -0.12% | -0.07% | -2.32% | -4.57% | 0% |
+| with | 2 | 50% (12-88) | +1.55% | +1.41% | -2.32% | -4.57% | 50% |
 
 ## By horizon
 
 | Group | n | Right on day 1 (90% range) | Day 1 | Day 1 vs Nifty | Day 3 | Day 5 | Size reached |
 |---|---|---|---|---|---|---|---|
 | days | 1 | 0% (0-73) | -0.12% | -0.07% | -2.32% | -4.57% | 0% |
+| today | 1 | 100% (27-100) | +3.22% | +2.88% | - | - | 100% |
 
 ## By conviction
 
 | Group | n | Right on day 1 (90% range) | Day 1 | Day 1 vs Nifty | Day 3 | Day 5 | Size reached |
 |---|---|---|---|---|---|---|---|
 | low | 1 | 0% (0-73) | -0.12% | -0.07% | -2.32% | -4.57% | 0% |
+| low-medium | 1 | 100% (27-100) | +3.22% | +2.88% | - | - | 100% |
