@@ -1,0 +1,15 @@
+{"date": "2026-12-17", "generated": "11:34", "rules_version": "news-1", "run": "1130",
+ "picks": [{"symbol": "ZYDUSLIFE", "direction": "UP", "news_type": "regulatory", "surprise": "medium", "expected_move": "medium", "priced_in": "partly", "agreement": "with", "horizon": "today", "conviction": "low-medium",
+  "headline": "USFDA EIR for Moraiya plant, inspection 5-13 Oct (5 obs) classified VAI and closed; clears the site issue cited in the 26-Nov saroglitazar CRL",
+  "source": "https://nsearchives.nseindia.in/corporate/Cadilahc_17122026105450_PressRelease17122026_1.pdf",
+  "news_time": "2026-12-17 10:56",
+  "edge": "The market is mispricing this because a VAI removes the binary risk blocking the saroglitazar US launch (guided Mar-Apr 2027), yet the move (+2.9%) is still below the stock's 3.9% median news-day move.",
+  "context": "Uptrend, 15.7% above 200-day; breaking 52w/60d high 1274.3, range_pos 0.98, 1.5% above VWAP; relvol only 1.6; options day move 1.62%; 5d short covering.",
+  "ref_price": 1289.1, "stop": 1272.0, "target": 1314.8}],
+ "seen": [
+  {"symbol": "ANANDRATHI", "direction": "NONE", "news_type": "other", "surprise": "none", "priced_in": "n/a", "agreement": "n/a", "headline": "Unusual move +2.1% in 40 min at 3.2x volume pace, no filing", "news_time": "n/a", "reason_skipped": "No cause found; fade candidate only"},
+  {"symbol": "BLUESTARCO", "direction": "NONE", "news_type": "other", "surprise": "none", "priced_in": "n/a", "agreement": "n/a", "headline": "Unusual move +2.0% in 40 min at 3.2x volume pace, no filing", "news_time": "n/a", "reason_skipped": "No cause found; fade candidate only"},
+  {"symbol": "KPITTECH", "direction": "NONE", "news_type": "other", "surprise": "none", "priced_in": "n/a", "agreement": "n/a", "headline": "Unusual move +2.1% in 40 min (day +4.1%) at 3.3x volume pace, no filing", "news_time": "n/a", "reason_skipped": "No cause found; fade candidate only"},
+  {"symbol": "CROMPTON", "direction": "NONE", "news_type": "other", "surprise": "none", "priced_in": "n/a", "agreement": "n/a", "headline": "Unusual move +1.9% in 40 min at 6.8x volume pace, no filing", "news_time": "n/a", "reason_skipped": "No cause found; fade candidate only"},
+  {"symbol": "BPCL", "direction": "NONE", "news_type": "deal", "surprise": "none", "priced_in": "n/a", "agreement": "n/a", "headline": "Tie-up with Maruti Suzuki for service facilities at BPCL outlets", "news_time": "2026-12-17 10:45", "reason_skipped": "Immaterial, no money terms"}
+ ]}
