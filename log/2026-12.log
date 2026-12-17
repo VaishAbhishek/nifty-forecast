@@ -3682,3 +3682,7 @@
 2026-12-17T09:00:06+05:30 momentum filings: nse_rss ok 199, nse_api ok 5, bse_api FAILED; 3 F&O matched, 1 new, 0 alerted
 2026-12-17T09:02:05+05:30 momentum filings: nse_rss ok 207, nse_api ok 5, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
 2026-12-17T09:04:05+05:30 momentum filings: nse_rss ok 207, nse_api ok 5, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-17T09:06:05+05:30 momentum filings: nse_rss ok 207, nse_api ok 5, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-17T09:08:01+05:30 momentum filings: nse_rss ok 207, nse_api ok 5, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
+2026-12-17T09:09:22+05:30 momentum preopen: indicative, 218 of 218, 0 picks
+2026-12-17T09:10:06+05:30 momentum filings: nse_rss ok 207, nse_api ok 5, bse_api FAILED; 3 F&O matched, 0 new, 0 alerted
