@@ -4004,3 +4004,20 @@
 2026-12-18T09:58:05+05:30 momentum filings: nse_rss ok 320, nse_api ok 7, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
 2026-12-18T10:00:06+05:30 momentum filings: nse_rss ok 320, nse_api ok 7, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
 2026-12-18T10:02:02+05:30 momentum filings: nse_rss ok 320, nse_api ok 7, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:04:05+05:30 momentum filings: nse_rss ok 332, nse_api ok 7, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:06:05+05:30 momentum filings: nse_rss ok 332, nse_api ok 7, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:08:05+05:30 momentum filings: nse_rss ok 332, nse_api ok 7, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:10:06+05:30 momentum filings: nse_rss ok 334, nse_api ok 7, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:12:05+05:30 momentum filings: nse_rss ok 335, nse_api ok 8, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:14:05+05:30 momentum filings: nse_rss ok 335, nse_api ok 8, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:16:05+05:30 momentum filings: nse_rss ok 335, nse_api ok 8, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:18:05+05:30 momentum filings: nse_rss ok 335, nse_api ok 8, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:20:06+05:30 momentum filings: nse_rss ok 335, nse_api ok 9, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:20:35+05:30 momentum watch: BOOK HALF PREMIERENE DOWN: 723.70 reached 2R (726.90). Sell half; trail the rest along VWAP, never below entry 760.30.
+2026-12-18T10:22:05+05:30 momentum filings: nse_rss ok 337, nse_api ok 9, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:24:05+05:30 momentum filings: nse_rss ok 337, nse_api ok 9, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:26:05+05:30 momentum filings: nse_rss ok 338, nse_api ok 10, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:28:05+05:30 momentum filings: nse_rss ok 339, nse_api ok 10, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:30:03+05:30 momentum newscheck: no news picks
+2026-12-18T10:30:04+05:30 momentum filings: nse_rss ok 339, nse_api ok 10, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-18T10:30:32+05:30 momentum snap 1030: 218 stocks
