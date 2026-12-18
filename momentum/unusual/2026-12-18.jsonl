@@ -11,3 +11,4 @@
 {"date": "2026-12-18", "day_chg": -2.1, "direction": "DOWN", "filing": null, "minutes": 40, "move": -1.78, "move_x_usual": 2.2, "price": 338.75, "symbol": "FEDERALBNK", "time": "12:30", "usual_move": 0.81, "vol_pace_x": 5.2}
 {"date": "2026-12-18", "day_chg": 2.81, "direction": "UP", "filing": null, "minutes": 40, "move": 1.66, "move_x_usual": 2.3, "price": 1563.3, "symbol": "CIPLA", "time": "12:35", "usual_move": 0.72, "vol_pace_x": 3.3}
 {"date": "2026-12-18", "day_chg": 1.96, "direction": "UP", "filing": null, "minutes": 40, "move": 2.17, "move_x_usual": 1.5, "price": 198.11, "symbol": "CUB", "time": "13:30", "usual_move": 1.43, "vol_pace_x": 4.1}
+{"date": "2026-12-18", "day_chg": 0.96, "direction": "UP", "filing": null, "minutes": 40, "move": 2.07, "move_x_usual": 1.8, "price": 330.3, "symbol": "KARURVYSYA", "time": "14:40", "usual_move": 1.18, "vol_pace_x": 4.9}
