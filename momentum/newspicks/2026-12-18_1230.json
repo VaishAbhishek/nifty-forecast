@@ -1,0 +1,108 @@
+{
+ "date": "2026-12-18",
+ "generated": "12:36",
+ "rules_version": "news-1",
+ "run": "1230",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "SBIN",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "CNBC-TV18 (via Upstox 12:17): govt considering raising foreign investment cap in PSU banks to 49% from 20% via governance bill in Winter Session; voting rights capped 10%",
+   "news_time": "2026-12-18 10:30",
+   "reason_skipped": "Sources-based report, no official confirmation (past Dec-2025 denial; unverified video mentions a denial); +1.67%, above VWAP but relvol 1.4 only; no dossier"
+  },
+  {
+   "symbol": "PNB",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "PSU bank FDI-limit-to-49% report (CNBC-TV18, sources)",
+   "news_time": "2026-12-18 10:30",
+   "reason_skipped": "Unconfirmed report; +2.77%, range_pos 0.81 but relvol 1.0, ~1 ATR already"
+  },
+  {
+   "symbol": "INDIANB",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "against",
+   "headline": "PSU bank FDI-limit-to-49% report (CNBC-TV18, sources)",
+   "news_time": "2026-12-18 10:30",
+   "reason_skipped": "Fading: from +2.83% at 11:20 to +1.68%, below VWAP"
+  },
+  {
+   "symbol": "CANBK",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "against",
+   "headline": "PSU bank FDI-limit-to-49% report (CNBC-TV18, sources)",
+   "news_time": "2026-12-18 10:30",
+   "reason_skipped": "Fading: from +2.58% to +1.65%, relvol 1.0; unconfirmed report"
+  },
+  {
+   "symbol": "BANKBARODA",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "PSU bank FDI-limit-to-49% report (CNBC-TV18, sources)",
+   "news_time": "2026-12-18 10:30",
+   "reason_skipped": "Unconfirmed; +1.44% after +1.75% at 11:20, relvol 1.0"
+  },
+  {
+   "symbol": "ALKEM",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "+3.8%, relvol 5.5, range_pos 0.9; no news, broker note or block deal found",
+   "news_time": "2026-12-18 11:45",
+   "reason_skipped": "No cause found; never a momentum pick; pharma index +1.3%"
+  },
+  {
+   "symbol": "KALYANKJIL",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "+2.5%, fut OI +3.5%; no company trigger found (background: lower gold prices, wedding demand)",
+   "news_time": "2026-12-18 11:00",
+   "reason_skipped": "No cause found"
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Completed 44.64% stake in Times Cricket LLP (RCB consortium vehicle), ~Rs 500 cr, announced 15 Dec",
+   "news_time": "2026-12-18 11:15",
+   "reason_skipped": "Routine completion of known small deal; stock -0.6%, flat"
+  },
+  {
+   "symbol": "UNITDSPR",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Completed Rs 16,660 cr sale of RCSPL (RCB) to Aditya Birla/Times/Bolt/Blackstone consortium; payout decision awaited",
+   "news_time": "2026-12-18 10:08",
+   "reason_skipped": "Deal agreed earlier and known; gapped up 2.4% then faded below open; no payout announced"
+  }
+ ]
+}
