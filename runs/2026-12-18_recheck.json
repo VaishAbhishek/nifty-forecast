@@ -1,0 +1,213 @@
+{
+ "f30_high": 25716.7,
+ "f30_low": 25543.3,
+ "f30_range": 173.40000000000146,
+ "last": 25561.05,
+ "levels": {
+  "dist20_pct": 0.19,
+  "hi20": 26150.55,
+  "hi5": 26050.2,
+  "lo20": 25104.8,
+  "lo5": 25455.9,
+  "pdc": 25660.25,
+  "pdh": 25679.65,
+  "pdl": 25455.9,
+  "pivot": 25598.6,
+  "r1": 25741.3,
+  "r2": 25822.35,
+  "s1": 25517.55,
+  "s2": 25374.85
+ },
+ "move_pct": -0.5777997323956782,
+ "move_pts": -148.54999999999927,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Opening Bell: Sensex Falls 287 Points, Nifty 50 Declines 83 Points as Auto and FMCG Stocks Weigh"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Rupee at 92.20 against dollar: Key factors to watch as oil prices recover"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Indian Stocks Open Lower as Nifty and Sensex Decline; Gold Slips"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex falls 300 points, Nifty goes below 25,600 amid renewed interest in AI stocks, rising crude prices | Business News"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "+58%, +43%, +40% while the Nifty slipped: Get your 2027 AI stock list ready"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Anjali Labtech IPO opens today: Why brokerages recommend subscribing"
+  },
+  {
+   "label": {
+    "catalyst": "earnings",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "US stock market today: Nike stock price falls over 3% post Q2 earnings miss; shares down 45% in 2026"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": -0.286,
+ "open": 25709.6,
+ "or_high": 25716.7,
+ "or_low": 25559.0,
+ "orb": 0,
+ "p_n": 232,
+ "p_range_morning": 0.252,
+ "p_range_new": 0.616,
+ "range_so_far": 173.40000000000146,
+ "reason": "the morning call was to stand aside; this update is information only",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 870.25,
+    "name": "HDFC Bank",
+    "pct": -0.83
+   },
+   {
+    "last": 1244.9,
+    "name": "Reliance",
+    "pct": 0.07
+   },
+   {
+    "last": 1647.6,
+    "name": "ICICI Bank",
+    "pct": -0.72
+   },
+   {
+    "last": 1101.7,
+    "name": "Infosys",
+    "pct": 0.59
+   },
+   {
+    "last": 2029.5,
+    "name": "Bharti Airtel",
+    "pct": -0.42
+   },
+   {
+    "last": 2490.6,
+    "name": "TCS",
+    "pct": -0.18
+   },
+   {
+    "last": 4299.8,
+    "name": "L&T",
+    "pct": 0.23
+   },
+   {
+    "last": 299.55,
+    "name": "ITC",
+    "pct": -1.59
+   },
+   {
+    "last": 1076.8,
+    "name": "SBI",
+    "pct": -0.55
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 63277.85,
+    "name": "Bank",
+    "pct": -0.47
+   },
+   {
+    "last": 28475.9,
+    "name": "Financials",
+    "pct": -0.27
+   },
+   {
+    "last": 32299.05,
+    "name": "IT",
+    "pct": 0.13
+   },
+   {
+    "last": 28299.7,
+    "name": "Auto",
+    "pct": -0.48
+   },
+   {
+    "last": 31259.85,
+    "name": "Pharma",
+    "pct": 0.09
+   },
+   {
+    "last": 11646.25,
+    "name": "Metal",
+    "pct": 0.48
+   },
+   {
+    "last": 48250.2,
+    "name": "FMCG",
+    "pct": -1.29
+   },
+   {
+    "last": 36441.85,
+    "name": "Energy",
+    "pct": -0.03
+   },
+   {
+    "last": 938.65,
+    "name": "Realty",
+    "pct": -0.89
+   }
+  ]
+ },
+ "status": "STILL NO TRADE",
+ "vix_morning": 14.43,
+ "vix_now": 14.32
+}
