@@ -1,0 +1,209 @@
+{
+ "date": "2026-12-18",
+ "generated": "09:45",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Cautious: strong US/Asia cues and BoJ hike priced; gap-up faded, Nifty -0.36% at 09:45, Brent ~$89 hurting crude users"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "INDIGO",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Brent +7.6% in 2 days on tanker attacks; Reuters: Adani in airline talks with Gangwal",
+   "news_time": "2026-12-17 19:55",
+   "reason_skipped": "Down 4.2%, near typical news move; R3; Adani report unconfirmed"
+  },
+  {
+   "symbol": "BSE",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "BSE raises Sensex options fees 9% to NSE level; IIFL, Avendus upgrade",
+   "news_time": "2026-12-17 18:14",
+   "reason_skipped": "Gap 5.6% fading below VWAP, range_pos 0.23: market rejecting"
+  },
+  {
+   "symbol": "RELIANCE",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Windfall levy on diesel exports cut Rs 8 to 0.5/l, ATF to nil",
+   "news_time": "2026-12-17 21:16",
+   "reason_skipped": "No reaction, relvol 0.6; low surprise"
+  },
+  {
+   "symbol": "PAYTM",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Allahabad HC stays Rs 703.66 cr GST demand on JV First Games",
+   "news_time": "2026-12-17 20:25",
+   "reason_skipped": "No incremental impact; stock below open and VWAP"
+  },
+  {
+   "symbol": "ADANIENT",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Reuters: Adani exploring airline with Gangwal, unconfirmed",
+   "news_time": "2026-12-17 19:55",
+   "reason_skipped": "Reported only; immaterial to ADANIENT; R1"
+  },
+  {
+   "symbol": "TECHM",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Accenture Q1 beat, FY27 EPS guide cut on FX; IT rebounds",
+   "news_time": "2026-12-18 04:30",
+   "reason_skipped": "Mixed read-across, sector bounce, low volume; R1"
+  },
+  {
+   "symbol": "INFY",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Accenture Q1 beat, FY27 EPS guide cut on FX",
+   "news_time": "2026-12-18 04:30",
+   "reason_skipped": "Mixed read-across; weak relvol; R1"
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Brent near $89 raises crude-linked input costs",
+   "news_time": "2026-12-17 22:00",
+   "reason_skipped": "Sector cost theme, no company news; R1"
+  },
+  {
+   "symbol": "HINDPETRO",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Higher crude hurts marketing margins; export levy cut offsets",
+   "news_time": "2026-12-17 21:16",
+   "reason_skipped": "Conflicting news; trading above VWAP"
+  },
+  {
+   "symbol": "ONGC",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Brent +7.6% two days; Venezuela Carabobo-1 contract",
+   "news_time": "2026-12-17 22:00",
+   "reason_skipped": "Flat, relvol 0.4; no reaction"
+  },
+  {
+   "symbol": "VOLTAS",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "AC price hikes up to 6% from Jan (reported)",
+   "news_time": "2026-12-18 09:13",
+   "reason_skipped": "Reported, cost pass-through; flat"
+  },
+  {
+   "symbol": "TMPV",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "PV price hike up to Rs 35,000 from Jan 2027",
+   "news_time": "2026-12-17 15:57",
+   "reason_skipped": "Cost pass-through; no reaction"
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Sensex inclusion, passive buying at 18 Dec close",
+   "news_time": "2026-12-17 17:00",
+   "reason_skipped": "Known event; gap fading below VWAP"
+  },
+  {
+   "symbol": "TRENT",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Sensex exclusion, passive selling at 18 Dec close",
+   "news_time": "2026-12-17 17:00",
+   "reason_skipped": "Known event, already traded"
+  },
+  {
+   "symbol": "HDFCAMC",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Structured Credit Fund I final close over Rs 1,800 cr",
+   "news_time": "2026-12-18 08:03",
+   "reason_skipped": "Immaterial"
+  },
+  {
+   "symbol": "JIOFIN",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs 101 cr into Jio BlackRock advisers JV",
+   "news_time": "2026-12-17 18:27",
+   "reason_skipped": "Immaterial routine infusion"
+  },
+  {
+   "symbol": "AMBUJACEM",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "against",
+   "headline": "NCLT sanctions Orient Cement merger",
+   "news_time": "2026-12-17 18:47",
+   "reason_skipped": "Expected; in F&O ban"
+  },
+  {
+   "symbol": "TATASTEEL",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "NCLT sanctions Neelachal Ispat amalgamation",
+   "news_time": "2026-12-17 19:51",
+   "reason_skipped": "Wholly owned sub; no value change"
+  }
+ ]
+}
