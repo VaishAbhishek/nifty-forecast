@@ -1,0 +1,75 @@
+{
+ "date": "2026-12-18",
+ "generated": "13:33",
+ "rules_version": "news-1",
+ "run": "1330",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "BHARTIARTL",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "DoT Karnataka LSA penalty Rs 2.18 lakh for subscriber-verification lapses; will pay, not contest (filing 12:03)",
+   "news_time": "2026-12-18 12:03",
+   "reason_skipped": "Immaterial (~Rs 0.02 cr); fall (-1.86%, relvol 2.9, below VWAP) not explained by filing; possible block deal unverified; no cause found"
+  },
+  {
+   "symbol": "CIPLA",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "+4.14%, relvol 2.9, range_pos 0.85, above VWAP; USFDA/broker headlines found but undated, not confirmed as today",
+   "news_time": "2026-12-18 12:35",
+   "reason_skipped": "No confirmed cause; never a momentum pick; pharma index +1.44%"
+  },
+  {
+   "symbol": "FEDERALBNK",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "-1.55%, -2.11% from open, relvol 1.1; no news found",
+   "news_time": "2026-12-18 12:30",
+   "reason_skipped": "No cause found; low relvol"
+  },
+  {
+   "symbol": "MANAPPURAM",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "-1.64%, range_pos 0.16, relvol 0.7; no news found",
+   "news_time": "2026-12-18 12:20",
+   "reason_skipped": "No cause found; low relvol"
+  },
+  {
+   "symbol": "ADANIENSOL",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "General Updates filing (12:47), flagged non-material",
+   "news_time": "2026-12-18 12:47",
+   "reason_skipped": "Not material"
+  },
+  {
+   "symbol": "ALKEM",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "+3.64%, relvol 5.2, range_pos 0.87; still no cause found",
+   "news_time": "2026-12-18 11:45",
+   "reason_skipped": "No cause found; never a momentum pick"
+  }
+ ]
+}
