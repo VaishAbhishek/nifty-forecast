@@ -4166,3 +4166,32 @@
 2026-12-18T14:54:05+05:30 momentum filings: nse_rss FAILED, nse_api ok 118, bse_api FAILED; 16 F&O matched, 1 new, 0 alerted
 2026-12-18T14:56:05+05:30 momentum filings: nse_rss ok 684, nse_api ok 122, bse_api FAILED; 22 F&O matched, 0 new, 0 alerted
 2026-12-18T14:58:02+05:30 momentum filings: nse_rss ok 685, nse_api ok 122, bse_api FAILED; 22 F&O matched, 0 new, 0 alerted
+2026-12-18T15:00:03+05:30 momentum newscheck: no news picks
+2026-12-18T15:00:03+05:30 momentum filings: nse_rss ok 686, nse_api ok 122, bse_api FAILED; 22 F&O matched, 0 new, 0 alerted
+2026-12-18T15:00:34+05:30 momentum watch: 15:00 EXIT PREMIERENE DOWN: rest out at 708.25 (end of day). Trade +2.6R.
+2026-12-18T15:02:05+05:30 momentum filings: nse_rss ok 687, nse_api ok 122, bse_api FAILED; 22 F&O matched, 0 new, 0 alerted
+2026-12-18T15:04:05+05:30 momentum filings: nse_rss ok 688, nse_api ok 123, bse_api FAILED; 22 F&O matched, 0 new, 0 alerted
+2026-12-18T15:06:05+05:30 momentum filings: nse_rss ok 691, nse_api ok 123, bse_api FAILED; 22 F&O matched, 0 new, 0 alerted
+2026-12-18T15:08:05+05:30 momentum filings: nse_rss ok 693, nse_api ok 125, bse_api FAILED; 22 F&O matched, 0 new, 0 alerted
+2026-12-18T15:10:06+05:30 momentum filings: nse_rss ok 696, nse_api ok 125, bse_api FAILED; 22 F&O matched, 0 new, 0 alerted
+2026-12-18T15:12:05+05:30 momentum filings: nse_rss ok 698, nse_api ok 126, bse_api FAILED; 22 F&O matched, 0 new, 0 alerted
+2026-12-18T15:14:05+05:30 momentum filings: nse_rss ok 701, nse_api ok 128, bse_api FAILED; 22 F&O matched, 0 new, 0 alerted
+2026-12-18T15:16:06+05:30 momentum filings: nse_rss ok 702, nse_api ok 129, bse_api FAILED; 23 F&O matched, 1 new, 1 alerted
+2026-12-18T15:18:05+05:30 momentum filings: nse_rss ok 705, nse_api ok 131, bse_api FAILED; 23 F&O matched, 0 new, 0 alerted
+2026-12-18T15:20:06+05:30 momentum filings: nse_rss ok 708, nse_api ok 132, bse_api FAILED; 23 F&O matched, 0 new, 0 alerted
+2026-12-18T15:22:05+05:30 momentum filings: nse_rss ok 711, nse_api ok 133, bse_api FAILED; 23 F&O matched, 0 new, 0 alerted
+2026-12-18T15:24:06+05:30 momentum filings: nse_rss ok 713, nse_api ok 134, bse_api FAILED; 23 F&O matched, 0 new, 0 alerted
+2026-12-18T15:26:06+05:30 momentum filings: nse_rss ok 716, nse_api ok 136, bse_api FAILED; 23 F&O matched, 0 new, 0 alerted
+2026-12-18T15:28:05+05:30 momentum filings: nse_rss ok 717, nse_api ok 137, bse_api FAILED; 23 F&O matched, 0 new, 0 alerted
+2026-12-18T15:30:06+05:30 momentum filings: nse_rss ok 720, nse_api ok 139, bse_api FAILED; 24 F&O matched, 1 new, 0 alerted
+2026-12-18T15:32:05+05:30 momentum filings: nse_rss ok 724, nse_api ok 142, bse_api FAILED; 25 F&O matched, 1 new, 0 alerted
+2026-12-18T15:34:05+05:30 momentum filings: nse_rss ok 725, nse_api ok 143, bse_api FAILED; 25 F&O matched, 0 new, 0 alerted
+2026-12-18T15:36:02+05:30 momentum filings: nse_rss ok 728, nse_api ok 144, bse_api FAILED; 25 F&O matched, 0 new, 0 alerted
+2026-12-18T15:38:05+05:30 momentum filings: nse_rss ok 728, nse_api ok 144, bse_api FAILED; 25 F&O matched, 0 new, 0 alerted
+2026-12-18T15:40:06+05:30 momentum filings: nse_rss ok 732, nse_api ok 146, bse_api FAILED; 27 F&O matched, 2 new, 0 alerted
+2026-12-18T15:42:05+05:30 momentum filings: nse_rss ok 734, nse_api ok 148, bse_api FAILED; 27 F&O matched, 0 new, 0 alerted
+2026-12-18T15:44:05+05:30 momentum filings: nse_rss ok 739, nse_api ok 152, bse_api FAILED; 28 F&O matched, 1 new, 0 alerted
+2026-12-18T15:45:02+05:30 score: filled 2026-12-18, 26 sessions in total
+2026-12-18T15:46:06+05:30 momentum filings: nse_rss ok 740, nse_api ok 152, bse_api FAILED; 28 F&O matched, 0 new, 0 alerted
+2026-12-18T15:48:06+05:30 momentum filings: nse_rss ok 742, nse_api ok 153, bse_api FAILED; 28 F&O matched, 0 new, 0 alerted
+2026-12-18T15:50:06+05:30 momentum filings: nse_rss ok 745, nse_api ok 155, bse_api FAILED; 29 F&O matched, 1 new, 0 alerted
