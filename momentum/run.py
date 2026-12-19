@@ -671,6 +671,29 @@ def cmd_check(args, label):
     return 0
 
 
+def backfill_shadow(rows):
+    """Shadow-filter flags for engine trades that lack them (including those logged before the filters existed)."""
+    cache = {}
+    for r in rows:
+        if r.get("shadow") is not None and r.get("shadow_version") == calc.SHADOW_VERSION:
+            continue
+        d = r["date"]
+        if d not in cache:
+            cache[d] = (store.read_json(D + "trades/%s.json" % d) or {},
+                        (store.read_json(D + "watch/%s.json" % d) or {}).get("engine") or {})
+        eng, wst = cache[d]
+        t = next((x for x in eng.get("trades") or [] if x["symbol"] == r["symbol"]), None)
+        if not t:
+            continue
+        st = wst.get(r["symbol"]) or {}
+        r.setdefault("gap", t.get("gap"))
+        r.setdefault("nifty_from_open", eng.get("nifty_from_open"))
+        r.setdefault("entry_t", st.get("entry_t"))
+        r["shadow"] = calc.shadow_flags(t, eng.get("nifty_from_open")) + (["timing"] if calc.shadow_timing_fails(r.get("entry_t")) else [])
+        r["shadow_version"] = calc.SHADOW_VERSION
+    return rows
+
+
 def run_engine(today, now, in_play, relvol, rows, nifty_q, universe, feats, args):
     """Rules v3, 09:20: every in-play stock through the five gates; passes become TRADE alerts."""
     watch = {p["symbol"]: p for p in load_picks(today) if p["horizon"] in ("intraday", "both") and p["symbol"] in universe}
@@ -707,8 +730,11 @@ def run_engine(today, now, in_play, relvol, rows, nifty_q, universe, feats, args
         d["pass"] = False
         d["gates"].append({"gate": "theme", "ok": False, "why": "same theme as a higher-ranked trade"})
     watch_only = [p for s, p in watch.items() if s not in {e["symbol"] for e in evaluated}]
+    nifty_move = calc.r2(calc.pct(nifty_q["last"], nifty_q["open"])) if nifty_q.get("open") and nifty_q.get("last") else None
+    for t in trades:
+        t["shadow"] = calc.shadow_flags(t, nifty_move)
     eng = {"date": today, "time": now.strftime("%H:%M"), "rules_version": calc.RULES_VERSION, "risk_per_trade": RISK_PER_TRADE,
-           "nifty_from_open": calc.r2(calc.pct(nifty_q["last"], nifty_q["open"])) if nifty_q.get("open") and nifty_q.get("last") else None,
+           "shadow_version": calc.SHADOW_VERSION, "nifty_from_open": nifty_move,
            "trades": trades, "rejected": [e for e in evaluated if not e["pass"]],
            "watchlist_not_in_play": [{"symbol": p["symbol"], "direction": p["direction"],
                                       "relvol": calc.r2(relvol.get(p["symbol"]), 1)} for p in watch_only]}
@@ -856,8 +882,7 @@ def cmd_watch(args):
             alerts.append("DAILY STOP: today's trades are at %+.1fR. No new entries today." % calc.day_r(eng))
     write_compact(path, state)
     if alerts:
-        telegram.send("<b>Pick alert</b> %s\n%s\n<i>Advisory only.</i>" % (now.strftime("%H:%M"),
-                      "\n".join(telegram.esc(a) for a in alerts)), args.dry_run)
+        telegram.send(brief.alert_message(now.strftime("%H:%M"), alerts), args.dry_run)
         store.log("momentum watch: " + " | ".join(alerts))
     return 0
 
@@ -1003,9 +1028,13 @@ def cmd_eod(args):
                 "risk": t["risk"], "relvol": t["relvol"], "news": t.get("news"), "fresh": t.get("fresh"),
                 "theme": t.get("theme"), "rules_version": t.get("rules_version"),
                 "result": (wst.get(t["symbol"]) or {}).get("result") or (wst.get(t["symbol"]) or {}).get("stage", "not watched"),
-                "r": (wst.get(t["symbol"]) or {}).get("r")}
+                "r": (wst.get(t["symbol"]) or {}).get("r"),
+                "entry_t": (wst.get(t["symbol"]) or {}).get("entry_t"), "gap": t.get("gap"),
+                "nifty_from_open": eng.get("nifty_from_open")}
                for t in eng.get("trades") or [] if (today, t["symbol"]) not in done]
-        store.append(new, D + "trades.jsonl")
+        tl += new
+        backfill_shadow(tl)
+        store.rewrite(tl, D + "trades.jsonl")
         checks.append({"name": "engine_trades", "ok": True, "detail": "%d logged, day %+.1fR" % (len(new), calc.day_r(wst))})
     except Exception as e:
         checks.append({"name": "engine_trades", "ok": False, "detail": redact(str(e))[:120]})
@@ -1039,6 +1068,7 @@ def cmd_eod(args):
     write_text(D + "scorecard.md", brief.render_scorecard(sc, ip_tally, n_days) + brief.render_engine(store.load(D + "trades.jsonl"))
                + brief.render_learned(learned))
     msg = {"date": now.strftime("%d %b"), "today": todays, "scorecard": sc, "inplay": ip_tally if ip_tally and ip_tally["n"] else None,
+           "shadow": calc.shadow_summary(store.load(D + "trades.jsonl")),
            "note": None if todays else ("Today's picks were already scored." if load_picks(today) else "No picks file was logged today.")}
     telegram.send(brief.eod_message(msg), args.dry_run)
     if news_msg:

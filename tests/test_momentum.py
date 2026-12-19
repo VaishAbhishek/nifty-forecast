@@ -451,6 +451,39 @@ class Calculations(unittest.TestCase):
                                {"TATASTEEL": {"name": "TATA STEEL LIMITED"}})
         self.assertEqual([x["symbol"] for x in m], ["TATASTEEL"])
 
+    def test_shadow_filters(self):
+        from datetime import time as t_
+        up = {"symbol": "A", "direction": "UP", "gap": 1.2}
+        self.assertEqual(calc.shadow_flags(up, 0.05), ["gap", "market"])
+        self.assertEqual(calc.shadow_flags(dict(up, fresh=True), 0.3), [])
+        self.assertEqual(calc.shadow_flags({"direction": "DOWN", "gap": -0.2}, -0.2), [])
+        self.assertEqual(calc.shadow_flags({"direction": "DOWN", "gap": -0.9}, 0.0), ["gap", "market"])
+        self.assertEqual(calc.shadow_flags({"direction": "UP", "gap": 0.1}, None), ["market"])
+        self.assertTrue(calc.shadow_timing_fails("09:21"))
+        self.assertFalse(calc.shadow_timing_fails("09:22"))
+        self.assertFalse(calc.shadow_timing_fails(None))
+        t = {"symbol": "ABC", "direction": "UP", "entry": 101, "stop": 99.8, "risk": 1.2, "half": 103.4, "shadow": ["gap"]}
+        st = {}
+        msg = calc.trade_step(t, 101.2, None, t_(9, 21), st)[0]
+        self.assertIn("SHADOW WARNING: fails gap, timing", msg)
+        self.assertEqual(st["shadow"], ["gap", "timing"])
+        st = {}
+        self.assertIn("Passes all three", calc.trade_step(dict(t, shadow=[]), 101.2, None, t_(9, 30), st)[0])
+        s = calc.shadow_summary([{"r": 1.5, "shadow": []}, {"r": -1.0, "shadow": ["gap", "timing"]}, {"r": None, "shadow": []}])
+        self.assertEqual(s["all"], {"n": 2, "won": 1, "r": 0.5})
+        self.assertEqual(s["pass all"]["r"], 1.5)
+        self.assertEqual(s["fail timing"]["n"], 1)
+        m = brief.alert_message("09:21", [msg, "STOP ABC UP: 99.7 hit the stop 99.80. Exit (-1R)."])
+        self.assertTrue(m.startswith("\U0001f6a8 <b>TRADE ALERT</b>"))
+        self.assertIn("<b>SHADOW WARNING</b>", m)
+        self.assertIn("\U0001f6d1 <b>STOP ABC UP</b>", m)
+        e = {"date": "2026-12-21", "rules_version": 3, "nifty_from_open": 0.05, "risk_per_trade": 20000, "rejected": [],
+             "trades": [dict(t, gap=1.2, relvol=5, or_atr=0.5, option=None)]}
+        em = brief.engine_message(e)
+        self.assertIn("09:20 TRADE CALLS: 1 TRADE", em)
+        self.assertIn("SHADOW WARNING: fails GAP filter", em)
+        self.assertIn("NO TRADE", brief.engine_message(dict(e, trades=[])))
+
     def test_scorecard(self):
         rows = [{"tier": "best", "conviction": "high", "horizon": "intraday", "direction": "UP", "evidence": ["catalyst", "volume"],
                  "right": True, "ret": 1.0, "alpha": 0.5, "trade": {"status": "target", "r": 2.0}},

@@ -67,6 +67,10 @@ A second set of jobs in `momentum/`, separate from the Nifty forecast above and 
 
 The report's picks arrive as `momentum/picks/<date>.json` on the `data` branch. Without that file the jobs still run and send the gap and in-play lists.
 
+### Shadow filters (from 21 Dec 2026, tracked, not acted on)
+
+Every 09:20 trade is flagged against three filters taken from the first 17 trades: **gap** (already gapped 0.7%+ the trade's way, no fresh news), **market** (Nifty not 0.15%+ the trade's way at 09:20), **timing** (breakout before 09:22). Trades are still sent; the 09:20 message and the ENTRY alert carry a highlighted SHADOW WARNING, and `trades.jsonl`, the scorecard and the 16:05 message compare trades that pass all three with those that fail. Old trades are backfilled. Thresholds live in `calc.SHADOW_*` (`SHADOW_VERSION`); they become rules v4 only if they hold over about 30-40 trades.
+
 ### Rules version 3 (from 25 Nov 2026): prepare before the open, decide after it
 
 - **08:10 filings**: BSE corporate announcements since the last close, matched to F&O stocks, saved to `momentum/news/<date>.json` with a `fresh` flag (published after 15:30). The morning report reads this first. If BSE refuses the VM, the report's web search is the fallback.

@@ -242,6 +242,33 @@ def _tally_line(name, t):
                                                ("%d trades, %s R each" % (t["trades"], num(t["avg_r"], "%+.2f"))) if t["trades"] else "")
 
 
+def alert_message(hhmm, alerts):
+    """Live watcher alerts. Entries and exits stand out; shadow warnings are marked."""
+    icons = {"ENTRY": "\U0001f6a8", "BOOK HALF": "\U0001f4b0", "TARGET": "\U0001f4b0", "STOP": "\U0001f6d1",
+             "TRAIL EXIT": "\U0001f3c1", "15:00 EXIT": "\U0001f3c1", "CANCELLED": "\u26aa", "EXPIRED": "\u26aa",
+             "DAILY STOP": "\u26d4", "OPTION STOP": "\U0001f6d1", "OPTION TARGET": "\U0001f4b0"}
+    out = []
+    for a in alerts:
+        icon = next((v for k, v in sorted(icons.items(), key=lambda kv: -len(kv[0])) if a.startswith(k)), "\U0001f514")
+        head, _, tail = a.partition(":")
+        text = "%s <b>%s</b>:%s" % (icon, esc(head), esc(tail)) if tail else "%s %s" % (icon, esc(a))
+        text = text.replace("| SHADOW WARNING", "\n   \u26a0\ufe0f <b>SHADOW WARNING</b>").replace("| Passes all three", "\n   \u2705 Passes all three")
+        out.append(text)
+    top = "\U0001f6a8 <b>TRADE ALERT</b>" if any(a.startswith(("ENTRY", "STOP", "BOOK HALF", "DAILY STOP")) for a in alerts) else "\U0001f514 <b>Trade update</b>"
+    return "%s %s\n%s\n<i>Advisory only.</i>" % (top, hhmm, "\n".join(out))
+
+
+def shadow_lines(s):
+    if not s or not s.get("all", {}).get("n"):
+        return []
+    rows = ["%-12s %3s %4s %7s" % ("SHADOW", "n", "won", "total R")]
+    for k in ("all", "pass all", "fail any", "fail gap", "fail market", "fail timing"):
+        v = s.get(k) or {}
+        if v.get("n"):
+            rows.append("%-12s %3d %4d %+7.1f" % (k, v["n"], v["won"], v["r"]))
+    return rows
+
+
 def eod_message(d):
     lines = ["<b>Momentum picks: results</b> %s" % d["date"]]
     if d["today"]:
@@ -269,6 +296,9 @@ def eod_message(d):
     if d.get("inplay"):
         t = d["inplay"]
         lines.append("In-play breakout test (logged only): %d signals, %d trades, %s R each." % (t["n"], t["trades"], num(t["avg_r"], "%+.2f")))
+    sl = shadow_lines(d.get("shadow"))
+    if sl:
+        lines += ["<b>09:20 engine vs shadow filters</b> (gap, market, timing)", _pre(sl)]
     return "\n".join(lines)
 
 
@@ -310,10 +340,16 @@ def render_engine(trades):
     total = sum(t["r"] for t in done)
     out.append("%d trades, %d with a result, %d won, total %+.1f R, average %s R. Do not read much into fewer than about 30 trades."
                % (len(trades), len(done), wins, total, num(total / len(done) if done else None, "%+.2f")))
-    out += ["", "| Date | Stock | Dir | Entry | Stop | Result | R |", "|---|---|---|---|---|---|---|"]
+    sl = shadow_lines(__import__("momentum.calc", fromlist=["x"]).shadow_summary(trades))
+    if sl:
+        out += ["", "### Shadow filters (tracked, not acted on)", "",
+                "gap = already gapped 0.7%+ the trade's way without fresh news; market = Nifty not 0.15%+ the trade's way at 09:20;"
+                " timing = breakout before 09:22. Rules change only if this holds over about 30-40 trades.", "", "```"] + sl + ["```"]
+    out += ["", "| Date | Stock | Dir | Entry | Stop | Result | R | Shadow fails |", "|---|---|---|---|---|---|---|---|"]
     for t in trades[-15:]:
-        out.append("| %s | %s | %s | %s | %s | %s | %s |" % (t.get("date"), t.get("symbol"), t.get("direction"), t.get("entry"),
-                                                       t.get("stop"), t.get("result"), num(t.get("r"), "%+.2f")))
+        out.append("| %s | %s | %s | %s | %s | %s | %s | %s |" % (t.get("date"), t.get("symbol"), t.get("direction"), t.get("entry"),
+                                                            t.get("stop"), t.get("result"), num(t.get("r"), "%+.2f"),
+                                                            ", ".join(t.get("shadow") or []) or ("-" if t.get("shadow") is not None else "")))
     return "\n".join(out) + "\n"
 
 
@@ -336,16 +372,35 @@ def render_learned(L):
     return "\n".join(out) + "\n"
 
 
+def _shadow_line(fl):
+    if fl is None:
+        return None
+    if not fl:
+        return "\u2705 <b>Passes the gap and market shadow filters</b> (timing checked at entry)."
+    from .calc import SHADOW_TEXT
+    return "\u26a0\ufe0f <b>SHADOW WARNING: fails %s filter</b> - %s. Lost more often in the first 17 trades; still sent while we measure." % (
+        " + ".join(f.upper() for f in fl), esc("; ".join(SHADOW_TEXT[f] for f in fl)))
+
+
 def engine_message(e):
     """09:20 decision: trades that passed all five gates, and why the rest did not."""
-    lines = ["<b>09:20 TRADE CALLS</b> %s (rules v%s)" % (e["date"], e["rules_version"])]
+    n = len(e["trades"])
+    if n:
+        lines = ["\U0001f6a8\U0001f6a8 <b>09:20 TRADE CALLS: %d TRADE%s</b> \U0001f6a8\U0001f6a8" % (n, "" if n == 1 else "S"),
+                 "%s (rules v%s)" % (e["date"], e["rules_version"])]
+    else:
+        lines = ["\u26aa <b>09:20 TRADE CALLS: NO TRADE</b>", "%s (rules v%s)" % (e["date"], e["rules_version"])]
     if e.get("nifty_from_open") is not None:
         lines.append("Nifty %+.2f%% from its open" % e["nifty_from_open"])
     if not e["trades"]:
         lines.append("<b>No trade.</b> Nothing passed all five gates. Sitting out is a position.")
     for t in e["trades"]:
         word = "BUY above" if t["direction"] == "UP" else "SELL below"
-        lines.append("\n<b>TRADE %s %s</b>%s" % (esc(t["symbol"]), t["direction"], "  (fresh news)" if t.get("fresh") else "  (news)" if t.get("news") else ""))
+        icon = "\U0001f7e2" if t["direction"] == "UP" else "\U0001f534"
+        lines.append("\n%s <b>TRADE %s %s</b>%s" % (icon, esc(t["symbol"]), t["direction"], "  (fresh news)" if t.get("fresh") else "  (news)" if t.get("news") else ""))
+        sl = _shadow_line(t.get("shadow"))
+        if sl:
+            lines.append(sl)
         lines.append("%s %.2f (5-min range), stop %.2f, book half at %.2f (2R), trail rest on VWAP, out by 15:00. Entry valid till 10:15."
                      % (word, t["entry"], t["stop"], t["half"]))
         lines.append("Volume %.1fx usual, gap %+.2f%%, range %.2f ATR." % (t["relvol"] or 0, t["gap"] or 0, t["or_atr"] or 0))

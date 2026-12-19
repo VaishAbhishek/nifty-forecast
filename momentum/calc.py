@@ -707,6 +707,62 @@ def _hm(t):
     return (t.hour, t.minute)
 
 
+# ------------------------------------------------------------------ shadow filters (tracked, not acted on)
+#
+# From the first 17 engine trades (25 Nov - 18 Dec 2026): long trades that had already
+# gapped up 0.7%+ lost 5 of 5; losers clustered on days Nifty was flat at 09:20; and
+# breakouts in the first minute after the range won 1 of 7 against 6 of 8 later. Too few
+# trades to change the rules, so each trade is flagged and the scorecard compares
+# trades that pass all three with those that fail. If they hold up over ~30-40 trades
+# they become rules version 4.
+
+SHADOW_VERSION = 1
+SHADOW_GAP_MAX = 0.7        # % gap already in the trade's direction (skipped unless fresh news)
+SHADOW_NIFTY_MIN = 0.15     # % Nifty must have moved from its open in the trade's direction
+SHADOW_EARLIEST = (9, 22)   # a breakout before 09:22 (the first minute after the range) is "chasing"
+
+
+def shadow_flags(t, nifty_from_open):
+    """Filters a trade fails at 09:20: "gap" and/or "market". [] means it passes both."""
+    up = t.get("direction") == "UP"
+    flags = []
+    g = t.get("gap") or 0
+    if (g >= SHADOW_GAP_MAX if up else g <= -SHADOW_GAP_MAX) and not t.get("fresh"):
+        flags.append("gap")
+    m = nifty_from_open
+    if m is None or (m < SHADOW_NIFTY_MIN if up else m > -SHADOW_NIFTY_MIN):
+        flags.append("market")
+    return flags
+
+
+def shadow_timing_fails(entry_t):
+    """True when the breakout came before 09:22. entry_t is "HH:MM" or None (never entered)."""
+    if not entry_t:
+        return False
+    h, m = (int(x) for x in str(entry_t).split(":")[:2])
+    return (h, m) < SHADOW_EARLIEST
+
+
+SHADOW_TEXT = {"gap": "already gapped %.1f%%+ its way (no fresh news)" % SHADOW_GAP_MAX,
+               "market": "Nifty not moving %.2f%%+ its way" % SHADOW_NIFTY_MIN,
+               "timing": "breakout in the first minute after the range (chasing)"}
+
+
+def shadow_summary(trades):
+    """Entered trades split by the shadow filters: {group: {"n", "won", "r"}}."""
+    groups = {"all": [], "pass all": [], "fail any": [], "fail gap": [], "fail market": [], "fail timing": []}
+    for t in trades:
+        if t.get("r") is None or t.get("shadow") is None:
+            continue
+        groups["all"].append(t)
+        fl = t["shadow"]
+        groups["pass all" if not fl else "fail any"].append(t)
+        for f in fl:
+            groups["fail " + f].append(t)
+    return {k: {"n": len(v), "won": sum(1 for t in v if t["r"] > 0), "r": round(sum(t["r"] for t in v), 2)}
+            for k, v in groups.items()}
+
+
 def trade_step(t, last, vwap, now_t, st):
     """Advance one engine trade from its latest price. Mutates st; returns alert texts.
 
@@ -739,8 +795,12 @@ def trade_step(t, last, vwap, now_t, st):
                 st["stage"] = "entered"
                 st["entry_px"] = last
                 st["entry_t"] = now_t.strftime("%H:%M")
+                fl = list(t.get("shadow") or []) + (["timing"] if shadow_timing_fails(st["entry_t"]) else [])
+                st["shadow"] = fl
                 out.append("ENTRY %s: %.2f broke the opening range %.2f. Stop %.2f, book half at %.2f (2R)."
-                           % (name, last, entry, stop, t["half"]))
+                           % (name, last, entry, stop, t["half"])
+                           + (" | SHADOW WARNING: fails %s filter (%s)" % (", ".join(fl), "; ".join(SHADOW_TEXT[f] for f in fl)) if fl else
+                              " | Passes all three shadow filters."))
         elif _hm(now_t) > ENTRY_TILL:
             st["stage"] = "done"
             st["result"] = "expired"
