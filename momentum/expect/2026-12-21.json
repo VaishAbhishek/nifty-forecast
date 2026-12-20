@@ -1,0 +1,554 @@
+{
+ "date": "2026-12-21",
+ "generated": "2026-12-20T21:03:14+05:30",
+ "events": [
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "unknown",
+   "detail": "No F&O company results found for 21-24 Dec (Trendlyne calendar shows only small caps). 25 Dec Christmas holiday: 4-session week.",
+   "source": "https://trendlyne.com/equity/calendar-v1/all/all/"
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "type": "index_change",
+   "time": "before open",
+   "detail": "Enters Sensex from 21 Dec replacing TRENT; passive buying (Nuvama ~$391M, JM ~Rs1,900cr) expected at 18 Dec close. JM prefers Trent over Shriram for 10 sessions.",
+   "source": "https://businesstoday.in/markets/stocks/story/sensex-rejig-on-december-18-shriram-finance-to-replace-trent-in-30-stock-index-573966-2026-12-17"
+  },
+  {
+   "symbol": "TRENT",
+   "type": "index_change",
+   "time": "before open",
+   "detail": "Exits Sensex from 21 Dec; passive selling ~$329M (Nuvama) at 18 Dec close. Weight changes: BAJFINANCE +$40M, BHARTIARTL -$46M, M&M -$17M (Nuvama).",
+   "source": "https://businesstoday.in/markets/stocks/story/sensex-rejig-on-december-18-shriram-finance-to-replace-trent-in-30-stock-index-573966-2026-12-17"
+  },
+  {
+   "symbol": null,
+   "type": "index_change",
+   "time": "unknown",
+   "detail": "FTSE adds incl. Shriram Finance; reported inflows PAYTM ~$39M (low-quality source, effective date not stated).",
+   "source": "https://www.feedzop.com/en-us/news/business-and-economy/indian-stocks-sensex-ftse-rebalancing-triggers-big-flows"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "~06:30-07:30 IST",
+   "detail": "China December loan prime rate (moved to Mon 21 Dec as 20th is Sunday).",
+   "source": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "19:00 IST",
+   "detail": "US Chicago Fed National Activity Index (Nov).",
+   "source": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "unknown",
+   "detail": "Parliament Winter Session begins; Banking Corporate Governance Reforms Bill 2026, GST amendments on agenda (reported).",
+   "source": "https://upstox.com/news/market-news/trading/week-ahead-us-inflation-crude-oil-prices-nifty-50-weekly-expiry-and-fi-is-activity-among-key-market-triggers-to-watch/article-205320/"
+  },
+  {
+   "symbol": "BANKBARODA",
+   "type": "agm",
+   "time": "unknown",
+   "detail": "EGM scheduled 21 Dec (reported, agenda not checked).",
+   "source": "https://www.psuconnect.in/bank-news/bank-of-baroda-announces-3-senior-management-changes-check-new-appointments/69732"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "Tue 22 Dec",
+   "detail": "Nifty weekly expiry Tue 22 Dec; Sensex weekly Thu 24 Dec; NSE monthly Tue 29 Dec.",
+   "source": "https://www.venturasecurities.com/blog/fo-expiry-dates-in-december-2026-nse-bse-and-mcx-calendar/"
+  },
+  {
+   "symbol": "GAIL",
+   "type": "ex_date",
+   "time": "Tue 22 Dec",
+   "detail": "Interim dividend Rs5/share, record/ex-date 22 Dec.",
+   "source": "https://thefifthskill.com/dividends-stock-split-bonus-issue-gail-among-3-stocks-turning-ex-record-date-this-christmas-week-do-you-own-any/"
+  },
+  {
+   "symbol": "VEDL",
+   "type": "board_meeting",
+   "time": "Tue 22 Dec",
+   "detail": "Vedanta Aluminium Metal (demerged, not F&O) board considers first buyback; VEDL sentiment.",
+   "source": "https://www.angelone.in/news/stocks/vedanta-aluminium-metal-announces-board-meeting-for-share-buyback-proposal-on-december-22-2026"
+  },
+  {
+   "symbol": "BOSCHLTD",
+   "type": "ex_date",
+   "time": "Wed 23 Dec",
+   "detail": "1:5 split plus 3:1 bonus (1 share becomes 20), record date 23 Dec.",
+   "source": "https://insights.dsij.in/dsijarticledetail/bosch-bonus-issue-1-share-to-become-20-record-date-december-23-61067"
+  },
+  {
+   "symbol": "IOC",
+   "type": "board_meeting",
+   "time": "Wed 23 Dec",
+   "detail": "Board considers FY27 interim dividend; record date not found.",
+   "source": "https://upstox.com/news/market-news/stocks/indian-oil-board-to-mull-interim-dividend-on-december-23-shares-decline-14-year-to-date/article-205212/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "Wed 23 Dec 19:00 IST",
+   "detail": "US Q3 GDP final, Nov PCE/core PCE, personal income/spending, durable goods; 20:30 new home sales. Tue 22 Dec 20:30 Conf Board confidence.",
+   "source": "https://investrade.com/weekly-event-calendar-12-21-2026-12-25-2026/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "Thu 24 Dec",
+   "detail": "US jobless claims 19:00 IST; US stocks close early 23:30 IST. BoJ Oct minutes Wed 05:20 IST.",
+   "source": "https://www.newsquawk.com/daily/5914-week-in-focus-21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "before open",
+   "detail": "F&O ban list for 21 Dec not found; 17 Dec list was AMBUJACEM, KAYNES, MANAPPURAM, SAIL.",
+   "source": "https://www.angelone.in/news/market-updates/sensex-weekly-expiry-ambuja-cements-kaynes-technology-india-and-others-under-f-o-ban-on-december-17-2026"
+  }
+ ],
+ "expectations": [
+  {
+   "symbol": "DRREDDY",
+   "reports": "reported TODAY evening",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Business Today (Nuvama: abatacept approval key near-term trigger, goal date Dec-26)",
+     "url": "https://www.businesstoday.in/markets/stocks/story/dr-reddys-shares-nuvama-sees-abatacept-approval-semaglutide-relaunch-as-key-triggers-check-target-price-546764-2026-08-03",
+     "published": "2026-08-03"
+    },
+    {
+     "name": "stockanalysis.com forecast (stale, updated 26 Oct)",
+     "url": "https://stockanalysis.com/quote/nse/DRREDDY/forecast/",
+     "published": "2026-10-26"
+    }
+   ],
+   "watch": "Not a results event. Market expected abatacept biosimilar approval in Dec; CRL (no reasons/timeline) delays US launch. Watch ADR, reasons, resubmission class.",
+   "valuation": "P/E 41.3 vs peer median 33.2 (screener); 5-yr average not found.",
+   "analysts": "37: 21 buy, 7 hold, 9 sell; avg target Rs1,359 (stale Oct) vs close Rs1,385.7",
+   "holdings": "Sep qtr: promoter flat 26.63%, FII -0.37pp, DII +0.12pp; MF not found",
+   "past_reactions": "Q1 23 Jul -1.4%; Q2 26 Oct +3.8%; others not found"
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "reports": "reported TODAY evening",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Perivis filing summary",
+     "url": "https://blog.perivis.com/2026/12/19/kotak-mahindra-bank-board-meeting-highlights/",
+     "published": "2026-12-19"
+    }
+   ],
+   "watch": "RBI ok for up to 9.99% in INDUSINDBK (min 5% within a year) and UJJIVANSFB; Rs50,000cr FY28 debt enabler (no equity). Market may price M&A optionality.",
+   "valuation": "P/E 24.4, P/B 2.66x (screener); 5-yr avg/peers not found.",
+   "analysts": "37: 30 buy, 6 hold, 1 sell; avg target Rs466 stale (Jul) and below close Rs520.85 - unreliable",
+   "holdings": "Sep qtr: promoter -0.01pp, FII -0.56pp, DII +0.83pp; MF not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "reports": "reported TODAY evening",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Angel One",
+     "url": "https://www.angelone.in/news/stocks/aurobindo-pharma-arm-acquires-70-stake-in-us-based-lightning-intermediate-i-llc",
+     "published": "2026-12-19"
+    }
+   ],
+   "watch": "70% of US DTC supplements firm, EV $165M (~1.9x sales, ~34% EBITDA margin), EPS accretion ~Rs2.8 yr1, internal accruals. Small vs market cap.",
+   "valuation": "P/E 27.4 (screener); 5-yr avg/peers not found.",
+   "analysts": "not found",
+   "holdings": "Sep qtr: promoter flat 51.88%, FII +1.03pp, DII -0.68pp",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "TECHM",
+   "reports": "reported TODAY evening",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Perivis",
+     "url": "https://blog.perivis.com/2026/12/19/tech-mahindra-pininfarina-acquisition-update/",
+     "published": "2026-12-19"
+    }
+   ],
+   "watch": "Pininfarina stake to 98.05% for EUR5.1M, delisting - immaterial. Stock driven by IT sector (-4.4% week, AI fears) vs Nasdaq +5.5% week.",
+   "valuation": "P/E 33.0 (screener); 5-yr avg/peers not found.",
+   "analysts": "not found",
+   "holdings": "Sep qtr: promoter flat, FII +2.10pp, DII -1.24pp",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "MAHABANK",
+   "reports": "reported TODAY evening",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Gulf News",
+     "url": "https://gulfnews.com/business/banking/rs9254-million-lost-in-bank-of-maharashtra-cyberattack-1.500789603",
+     "published": "2026-12-20"
+    }
+   ],
+   "watch": "Cyber incident: filing says no material impact; police cite Rs92.5cr siphoned 14-17 Dec. Watch RBI response, any further disclosure.",
+   "valuation": "not found",
+   "analysts": "not found",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  }
+ ],
+ "official": [
+  {
+   "symbol": "DRREDDY",
+   "kind": "usfda",
+   "headline": "USFDA Complete Response Letter (dated 18 Dec) on abatacept biosimilar BLA DRL_AB; no reasons or timeline disclosed",
+   "published": "2026-12-19 09:11",
+   "url": "https://businessupturn.com/business/dr-reddys-laboratories-receives-complete-response-letter-from-usfda-for-abatacept-biosimilar-application/",
+   "direction_hint": "DOWN",
+   "size": "revenue impact not disclosed"
+  },
+  {
+   "symbol": "INDUSINDBK",
+   "kind": "insider",
+   "headline": "RBI approves Kotak group to acquire up to 9.99% of IndusInd Bank within one year (min 5%)",
+   "published": "2026-12-18 ~19:49-20:55",
+   "url": "https://www.businesstoday.in/latest/corporate/story/rbi-clears-kotak-mahindra-banks-proposal-to-acquire-up-to-9-99-stake-in-indusind-bank-574473-2026-12-18",
+   "direction_hint": "UP",
+   "size": "up to 9.99%"
+  },
+  {
+   "symbol": "UJJIVANSFB",
+   "kind": "insider",
+   "headline": "RBI approves Kotak group to acquire up to 9.99% of Ujjivan SFB, valid one year",
+   "published": "2026-12-18 20:54",
+   "url": "https://www.angelone.in/news/stocks/kotak-mahindra-bank-gets-rbi-approval-to-acquire-up-to-9-99-stake-in-ujjivan-small-finance-bank",
+   "direction_hint": "UP",
+   "size": "up to 9.99%"
+  },
+  {
+   "symbol": "PATANJALI",
+   "kind": "insider",
+   "headline": "Board halts Rs965cr buyback (up to Rs400/share) to revisit terms citing price decline",
+   "published": "2026-12-18 ~22:00",
+   "url": "https://www.angelone.in/news/stocks/patanjali-foods-limited-halts-rs-965-crore-share-buyback-to-revisit-terms",
+   "direction_hint": "DOWN",
+   "size": "Rs965cr; close Rs311.40"
+  },
+  {
+   "symbol": "BPCL",
+   "kind": "court",
+   "headline": "Five Tamil Nadu VAT show cause notices propose penalty for FY21-25; BPCL to contest, hearing 30 Dec",
+   "published": "2026-12-18 16:37",
+   "url": "https://businessupturn.com/business/corporates/bpcl-receives-tax-notices-over-proposed-rs-3-306-crore-penalty-from-tamil-nadu-tax-department-for-fy21-25/",
+   "direction_hint": "DOWN",
+   "size": "Rs3,306cr proposed"
+  },
+  {
+   "symbol": "AMBUJACEM",
+   "kind": "court",
+   "headline": "NCLT Ahmedabad sanctions ACC amalgamation (328 Ambuja per 100 ACC), appointed date 1 Jan 2026; separate CGST demand+penalty Rs5.03cr each",
+   "published": "2026-12-18 18:27 / 19:17",
+   "url": "https://www.livelawbiz.com/company-law/nclt-ahmedabad-approves-acc-orient-cement-mergers-with-ambuja-cements-563156",
+   "direction_hint": "UP",
+   "size": "swap 328:100; tax ~Rs10cr"
+  },
+  {
+   "symbol": "INDHOTEL",
+   "kind": "court",
+   "headline": "Bombay HC interim order on BMC property tax: deposit Rs36.08cr of Rs217.44cr demand, no coercive steps",
+   "published": "2026-12-18 15:56",
+   "url": "https://news.tulsian.ai/news/regulation-legal/indian-hotels-court-orders-36-08-cr-deposit.html",
+   "direction_hint": "NONE",
+   "size": "Rs217.44cr demand"
+  },
+  {
+   "symbol": "BANKINDIA",
+   "kind": "rating",
+   "headline": "CRISIL upgrades infra and Tier II bonds AA+ to AAA, Tier I AA to AA+ (stable)",
+   "published": "2026-12-18 18:27",
+   "url": "https://blog.perivis.com/2026/12/18/bank-of-india-credit-rating-update-4/",
+   "direction_hint": "UP",
+   "size": "one-notch upgrade"
+  },
+  {
+   "symbol": "SBIN",
+   "kind": "rating",
+   "headline": "ICRA AAA and CARE AAA assigned to new bond programmes",
+   "published": "2026-12-19 14:52",
+   "url": "https://blog.perivis.com/2026/12/19/state-bank-of-india-credit-rating-highlights/",
+   "direction_hint": "NONE",
+   "size": "Rs10,000cr + Rs10,000cr"
+  },
+  {
+   "symbol": "SOLARINDS",
+   "kind": "rating",
+   "headline": "CRISIL keeps AA+ on Watch Developing on Rs12,951cr Omnia acquisition",
+   "published": "2026-12-18 17:41",
+   "url": "https://blog.perivis.com/2026/12/18/solar-industries-india-credit-rating-update/",
+   "direction_hint": "NONE",
+   "size": "Rs1,514cr rated"
+  },
+  {
+   "symbol": "SUNPHARMA",
+   "kind": "rating",
+   "headline": "Moody's assigns Baa2 stable to Organon (now Sun-owned), 2-notch parent uplift",
+   "published": "2026-12-18 19:51",
+   "url": "https://blog.perivis.com/2026/12/18/sun-pharma-organon-credit-rating-update/",
+   "direction_hint": "NONE",
+   "size": "Organon deal $11.75bn"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "DRREDDY",
+   "category": "regulatory",
+   "headline": "USFDA CRL for abatacept biosimilar",
+   "published": "2026-12-19 09:11",
+   "url": "https://nsearchives.nseindia.in/corporate/DRREDDY_19122026091128_DRL_SE_intimation_Abatacept_CRL_19122026_signed.pdf",
+   "substance": "CRL dated 18 Dec on BLA for IV abatacept biosimilar DRL_AB; no reasons, resubmission timeline or impact given; company says other products unaffected.",
+   "expected_vs_actual": "Nuvama and others expected Dec-26 approval as a key trigger; refusal is a clear negative surprise vs expectation.",
+   "context": "Close Rs1,385.7 (-0.67% Fri) after pharma +4.9% week; above stale avg target; dossier empty, options move not available.",
+   "surprise": "medium",
+   "direction_hint": "DOWN",
+   "watch_at_open": "Gap below ~1,370 that holds 15 min confirms; flat/green open means already discounted.",
+   "linked": [
+    "BIOCON",
+    "SUNPHARMA",
+    "CIPLA",
+    "ZYDUSLIFE"
+   ]
+  },
+  {
+   "symbol": "INDUSINDBK",
+   "category": "regulatory",
+   "headline": "RBI approves Kotak to acquire up to 9.99%",
+   "published": "2026-12-18 19:49",
+   "url": "https://nsearchives.nseindia.in/corporate/INDUSINDBK3_18122026194854_SE_RBIapproval_Kotak18122026_signed.pdf",
+   "substance": "RBI letter 18 Dec: Kotak group may buy up to 9.99%, must reach 5% within one year or lapse. No purchase yet.",
+   "expected_vs_actual": "Not anticipated in published sources found; a strategic buyer of up to 9.99% is new.",
+   "context": "Close Rs1,015.45, +3.02% Friday (before filing); bank index weak (-1% week).",
+   "surprise": "medium",
+   "direction_hint": "UP",
+   "watch_at_open": "Gap up held above Friday high confirms; fade below 1,015 rejects.",
+   "linked": [
+    "KOTAKBANK",
+    "AXISBANK",
+    "UJJIVANSFB"
+   ]
+  },
+  {
+   "symbol": "UJJIVANSFB",
+   "category": "deal",
+   "headline": "RBI approval for Kotak to acquire up to 9.99%",
+   "published": "2026-12-18 20:54",
+   "url": "https://nsearchives.nseindia.in/corporate/UJJIVANBANK_18122026205153_130_Intimation_RBI_Approval_Kotak_18122026.pdf",
+   "substance": "Kotak, subsidiaries and their funds together may hold up to 9.99%; approval valid one year from 18 Dec.",
+   "expected_vs_actual": "Not anticipated in sources found; approval to 9.99%, not a major shareholding.",
+   "context": "Close Rs51.91 (-0.35% Fri).",
+   "surprise": "medium",
+   "direction_hint": "UP",
+   "watch_at_open": "Open above 53 with volume confirms; quick fade to 52 rejects.",
+   "linked": [
+    "KOTAKBANK",
+    "AUBANK"
+   ]
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "category": "fundraise",
+   "headline": "Board approves up to Rs50,000cr debt raise FY28; RBI approvals for IndusInd/Ujjivan stakes",
+   "published": "2026-12-19 14:08",
+   "url": "https://nsearchives.nseindia.in/corporate/KMBLTAB_19122026140648_KMBLBMOutcomeDec2026.pdf",
+   "substance": "Unsecured NCDs/bonds by private placement, subject to shareholders; no equity dilution. Plus RBI ok for up to 9.99% in INDUSINDBK and UJJIVANSFB.",
+   "expected_vs_actual": "Debt enabler routine; stake approvals new but small capital use.",
+   "context": "Close Rs520.85 (+0.38% Fri).",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Reaction to M&A read: weakness below 515 signals market dislikes IndusInd move.",
+   "linked": [
+    "INDUSINDBK",
+    "UJJIVANSFB"
+   ]
+  },
+  {
+   "symbol": "PATANJALI",
+   "category": "other",
+   "headline": "Buyback of Rs965cr halted to revisit terms",
+   "published": "2026-12-18 ~22:00",
+   "url": "https://www.angelone.in/news/stocks/patanjali-foods-limited-halts-rs-965-crore-share-buyback-to-revisit-terms",
+   "substance": "Board halts buyback (up to Rs400/share, ~2.41cr shares) citing sudden volatility and price decline; terms to be revisited.",
+   "expected_vs_actual": "Buyback at Rs400 cap was support after -9% day; halt removes it - negative surprise.",
+   "context": "Close Rs311.40 after sharp fall this week; trading window closed 19 Dec.",
+   "surprise": "high",
+   "direction_hint": "DOWN",
+   "watch_at_open": "Gap down that fails to reclaim 311 confirms; recovery above 311 means market reads better terms coming.",
+   "linked": []
+  },
+  {
+   "symbol": "BPCL",
+   "category": "regulatory",
+   "headline": "Tamil Nadu VAT show cause notices, Rs3,306cr proposed penalty",
+   "published": "2026-12-18 16:37",
+   "url": "https://nsearchives.nseindia.in/corporate/BPCL26_18122026163714_stexinimationtaxscn181226sd.pdf",
+   "substance": "Five SCNs for FY21-25 on fuel sold to other OMCs; proposed penalty Rs3,306cr; BPCL to contest; hearing 30 Dec.",
+   "expected_vs_actual": "Unexpected; only proposed, contestable.",
+   "context": "Brent ~$89 (+5% week) already a headwind for OMCs.",
+   "surprise": "low",
+   "direction_hint": "DOWN",
+   "watch_at_open": "Underperformance vs IOC/HINDPETRO in first 30 min confirms.",
+   "linked": [
+    "IOC",
+    "HINDPETRO"
+   ]
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "category": "deal",
+   "headline": "70% of US supplements firm Lightning Intermediate for $115.5M",
+   "published": "2026-12-19 09:15",
+   "url": "https://nsearchives.nseindia.in/corporate/AUROPHARMA_19122026091425_LtrToSEsUSAcquisiiton19122026.pdf",
+   "substance": "EV $165M; target revenue ~$85.5M FY26E, EBITDA margin ~34%; EPS accretion ~Rs2.8 yr1; internal accruals; seller keeps 30% with put.",
+   "expected_vs_actual": "Unexpected, small and accretive.",
+   "context": "Close Rs1,929.4 (+0.69% Fri), pharma sector strong.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Outperformance vs Nifty Pharma confirms; otherwise ignore.",
+   "linked": []
+  },
+  {
+   "symbol": "LUPIN",
+   "category": "deal",
+   "headline": "Sale of Brazil subsidiary MedQuimica to Biolab",
+   "published": "2026-12-18 15:38",
+   "url": "https://nsearchives.nseindia.in/corporate/Lupin2_18122026153711_SE_Intimation_with_PR_Sale_of_Subsidiary.pdf",
+   "substance": "Reported $40M, cash-free/debt-free; MedQuimica FY26 turnover Rs698cr (2.5% of consolidated), negative net worth Rs207cr; CADE approval, close by Jun 2027.",
+   "expected_vs_actual": "Exit of loss-making unit, unexpected; small.",
+   "context": "Close Rs2,285 (+3.76% Fri, before filing).",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Hold above 2,285 confirms; gap fill below rejects.",
+   "linked": []
+  },
+  {
+   "symbol": "MAHABANK",
+   "category": "regulatory",
+   "headline": "Cyber security incident disclosed",
+   "published": "2026-12-19 14:07",
+   "url": "https://nsearchives.nseindia.in/corporate/MAHABANK_19122026140726_LettertoSE_Cyber_breach_incident_19122026.pdf",
+   "substance": "Bank: preliminary view no material impact. Pune police (reported): Rs92.54cr siphoned 14-17 Dec via online banking loopholes; FIR 18 Dec.",
+   "expected_vs_actual": "Unexpected; amount small vs profit but reputational/regulatory risk.",
+   "context": "Close Rs94.00; PSU banks -2.7% week.",
+   "surprise": "medium",
+   "direction_hint": "DOWN",
+   "watch_at_open": "Gap down below 93 with volume confirms; flat open rejects.",
+   "linked": [
+    "BANKINDIA",
+    "PNB"
+   ]
+  },
+  {
+   "symbol": "AMBUJACEM",
+   "category": "deal",
+   "headline": "NCLT sanctions ACC amalgamation; Rs5cr tax penalty",
+   "published": "2026-12-18 18:27",
+   "url": "https://nsearchives.nseindia.in/corporate/AMBUJACEM_18122026182529_ACL_Disclosure_NCLT_Order.pdf",
+   "substance": "Swap 328 Ambuja per 100 ACC, appointed date 1 Jan 2026, record date to be fixed; CGST demand Rs5.03cr plus equal penalty, will appeal.",
+   "expected_vs_actual": "Approval expected; timing removes overhang; penalty immaterial.",
+   "context": "Close Rs341 (-1.12% Fri); cement -3.1% week; was in F&O ban 17 Dec.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Check ban status; ACC-Ambuja swap arbitrage spread narrowing.",
+   "linked": [
+    "ULTRACEMCO",
+    "SHREECEM"
+   ]
+  },
+  {
+   "symbol": "INDIGO",
+   "category": "other",
+   "headline": "Board clears CFM LEAP-1A engine deal (>1,000 engines) and Bengaluru MRO",
+   "published": "2026-12-19 20:10",
+   "url": "https://nsearchives.nseindia.in/corporate/Indigo1_19122026201045_SE_Disclosure_CFM.pdf",
+   "substance": "Engines for 510 A320neo-family aircraft plus dedicated MRO; value not disclosed; MoU from Jul 2026.",
+   "expected_vs_actual": "MoU already known since Jul; formalisation only.",
+   "context": "-4.1% week on Brent ~$89 and Gangwal-Adani airline rumours.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Trades with crude; no news read-through expected.",
+   "linked": []
+  },
+  {
+   "symbol": "TECHM",
+   "category": "deal",
+   "headline": "Pininfarina tender complete, stake 98.05%",
+   "published": "2026-12-19 08:43",
+   "url": "https://nsearchives.nseindia.in/corporate/TECHM_19122026084445_Pininfarina__SE_Intimation_TenderCompletion_S.pdf",
+   "substance": "Bought 5.44% at EUR1.20 for EUR5.14M; delisting from Borsa Italiana pursued.",
+   "expected_vs_actual": "Immaterial.",
+   "context": "+3.15% Friday; IT -4.4% week; Nasdaq strong Friday.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Trades with IT sector, not the filing.",
+   "linked": [
+    "M&M"
+   ]
+  },
+  {
+   "symbol": "MOTHERSON",
+   "category": "regulatory",
+   "headline": "Yachiyo Brazil tax assessment",
+   "published": "2026-12-19 22:01",
+   "url": "https://nsearchives.nseindia.in/corporate/MOTHERSON_19122026220122_Stock_Exchange_Disclosure_Yachiyo_19122026.pdf",
+   "substance": "Sao Paulo tax assessment and fine BRL308,109 (~Rs50 lakh), pre-acquisition; no material impact.",
+   "expected_vs_actual": "Immaterial.",
+   "context": "n/a",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Ignore.",
+   "linked": []
+  }
+ ],
+ "regime": "Week 14-18 Dec: Nifty -0.75%, Bank Nifty -1%; pharma (+4.9%), capital markets, small/midcaps rewarded; IT (-4.4%, AI fears), cement, PSU banks punished; FIIs net buyers all week (+Rs10,394cr), DIIs sellers.",
+ "global": "Fri 18 Dec US: S&P +1.46%, Nasdaq +1.92% (week +5.5%), quad witching; Brent ~$89 (+5% week); BoJ and ECB hiked last week; US yields reported near 5%.",
+ "notes": "Check first: (1) DRREDDY open after CRL and ADR on Friday night if any; (2) INDUSINDBK/UJJIVANSFB on Kotak 9.99% RBI approval; (3) PATANJALI after buyback halt (not in VM filings - board met ~21:30-22:00 Fri); (4) SHRIRAMFIN/TRENT post-Sensex rejig reversal (JM: Trent over Shriram); (5) MAHABANK cyber; (6) IT vs strong Nasdaq after -4.4% week; (7) F&O ban list for 21 Dec not found. No F&O results this week. Dossier 2026-12-20_2040 was empty, so no options-priced move or positioning context. Analyst targets for DRREDDY/KOTAKBANK are stale."
+}
