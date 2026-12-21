@@ -117,7 +117,7 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "36 items",
+    "detail": "39 items",
     "name": "nse_rss",
     "ok": true
    },
@@ -136,7 +136,7 @@
   "matched": 1,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-21T09:10:06+05:30"
+  "ts": "2026-12-21T09:20:06+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
@@ -239,17 +239,17 @@
  "morning": {
   "checks": [
    {
-    "detail": "782 days to 2026-12-17",
+    "detail": "780 days to 2026-12-18",
     "name": "upstox_history",
     "ok": true
    },
    {
-    "detail": "25709.6 via quote",
+    "detail": "25730.15 via quote",
     "name": "open_price",
     "ok": true
    },
    {
-    "detail": "14.16",
+    "detail": "13.39",
     "name": "vix",
     "ok": true
    },
@@ -259,7 +259,7 @@
     "ok": true
    },
    {
-    "detail": "{'expiry': '2026-12-22', 'atm_strike': 25700.0, 'straddle': 297.0, 'pcr': 0.68, 'sessions_left': 3, 'implied_day_move': ",
+    "detail": "{'expiry': '2026-12-22', 'atm_strike': 25750.0, 'straddle': 201.1, 'pcr': 0.92, 'sessions_left': 2, 'implied_day_move': ",
     "name": "options",
     "ok": true
    },
@@ -269,7 +269,7 @@
     "ok": true
    },
    {
-    "detail": "38 headlines, 16 drivers, 7 sources",
+    "detail": "45 headlines, 19 drivers, 8 sources",
     "name": "news",
     "ok": true
    },
@@ -284,68 +284,68 @@
     "ok": true
    }
   ],
-  "code": "619c492dfc",
+  "code": "972d3ce1ad",
   "feeds": [
    {
     "error": null,
     "items": 50,
     "name": "ET Markets",
-    "newest_h": 0.7,
+    "newest_h": 0.4,
     "ok": true
    },
    {
     "error": null,
     "items": 50,
     "name": "ET Stocks",
-    "newest_h": 0.7,
+    "newest_h": 0.8,
     "ok": true
    },
    {
     "error": null,
     "items": 100,
     "name": "Moneycontrol (via Google News)",
-    "newest_h": 0.6,
+    "newest_h": 0.4,
     "ok": true
    },
    {
     "error": null,
     "items": 35,
     "name": "Mint Markets",
-    "newest_h": 0.2,
+    "newest_h": 0.1,
     "ok": true
    },
    {
     "error": null,
     "items": 35,
     "name": "Business Standard Markets",
-    "newest_h": 0.6,
+    "newest_h": 1.2,
     "ok": true
    },
    {
     "error": null,
     "items": 100,
     "name": "Google News: Nifty",
-    "newest_h": 0.3,
+    "newest_h": 0.1,
     "ok": true
    },
    {
-    "error": "HTTP 429 for https://news.google.com/rss/search: <html><head><meta http-equiv=\"content-type\" content=\"text/html; charset=utf-8\"/><title>Sorry...</title><style> ",
-    "items": 0,
+    "error": null,
+    "items": 10,
     "name": "Google News: FII DII",
-    "newest_h": null,
-    "ok": false
+    "newest_h": 0.4,
+    "ok": true
    },
    {
     "error": null,
     "items": 100,
     "name": "Google News: global cues",
-    "newest_h": 0.3,
+    "newest_h": 0.7,
     "ok": true
    }
   ],
   "ok": true,
-  "seconds": 4.4,
-  "ts": "2026-12-18T09:16:06+05:30",
+  "seconds": 5.4,
+  "ts": "2026-12-21T09:16:07+05:30",
   "verdict": "NO_TRADE"
  },
  "recheck": {
