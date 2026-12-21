@@ -1,0 +1,235 @@
+{
+ "f30_high": 25761.15,
+ "f30_low": 25581.05,
+ "f30_range": 180.10000000000218,
+ "last": 25611.25,
+ "levels": {
+  "dist20_pct": 0.42,
+  "hi20": 26150.55,
+  "hi5": 26050.2,
+  "lo20": 25343.85,
+  "lo5": 25455.9,
+  "pdc": 25728.55,
+  "pdh": 25819.6,
+  "pdl": 25543.3,
+  "pivot": 25697.15,
+  "r1": 25851.0,
+  "r2": 25973.45,
+  "s1": 25574.7,
+  "s2": 25420.85
+ },
+ "move_pct": -0.4621037965188755,
+ "move_pts": -118.90000000000146,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Outlook: Sustaining Above 25,800 May Trigger Rally Towards 26,100 - Jainam"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Stock Market Today: Sensex, Nifty Decline In Early Trade"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex Falls 321 Points, Nifty 50 Slips Below 25,650; Midcap and Smallcap Stocks Under Pressure"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex falls over 300 points, Nifty below 25,600 as oil jumps back above $90. What lies ahead?"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty, Sensex open lower as crude surges above USD 90 per barrel"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Rupee edges lower to 92.35 against dollar; what lies ahead"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian Stocks Open Lower as Oil Prices Rise"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: FII DII",
+   "title": "Daily Market Update Report 21th December 2026 by Ventura Securities Ltd"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Sensex & Nifty 50 | Stock Market Live Updates Today: Sensex, Nifty 50 Eye Muted Opening; Crude Oil and FII Flows in Focus"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": -0.6,
+ "open": 25730.15,
+ "or_high": 25761.15,
+ "or_low": 25581.05,
+ "orb": 0,
+ "p_n": 231,
+ "p_range_morning": 0.204,
+ "p_range_new": 0.654,
+ "range_so_far": 180.10000000000218,
+ "reason": "the morning call was to stand aside; this update is information only",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 871.3,
+    "name": "HDFC Bank",
+    "pct": -0.59
+   },
+   {
+    "last": 1236.8,
+    "name": "Reliance",
+    "pct": -0.74
+   },
+   {
+    "last": 1630.7,
+    "name": "ICICI Bank",
+    "pct": -0.34
+   },
+   {
+    "last": 1119.9,
+    "name": "Infosys",
+    "pct": 1.91
+   },
+   {
+    "last": 2000.7,
+    "name": "Bharti Airtel",
+    "pct": -0.08
+   },
+   {
+    "last": 2512.0,
+    "name": "TCS",
+    "pct": -1.1
+   },
+   {
+    "last": 4322.7,
+    "name": "L&T",
+    "pct": -0.05
+   },
+   {
+    "last": 302.3,
+    "name": "ITC",
+    "pct": -0.89
+   },
+   {
+    "last": 1095.5,
+    "name": "SBI",
+    "pct": -1.48
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 63239.9,
+    "name": "Bank",
+    "pct": -1.05
+   },
+   {
+    "last": 28552.25,
+    "name": "Financials",
+    "pct": -0.54
+   },
+   {
+    "last": 32748.3,
+    "name": "IT",
+    "pct": 0.17
+   },
+   {
+    "last": 28350.8,
+    "name": "Auto",
+    "pct": -0.16
+   },
+   {
+    "last": 31483.9,
+    "name": "Pharma",
+    "pct": -0.66
+   },
+   {
+    "last": 11526.8,
+    "name": "Metal",
+    "pct": -0.96
+   },
+   {
+    "last": 48571.1,
+    "name": "FMCG",
+    "pct": -1.09
+   },
+   {
+    "last": 36401.45,
+    "name": "Energy",
+    "pct": -0.45
+   },
+   {
+    "last": 918.65,
+    "name": "Realty",
+    "pct": -1.19
+   }
+  ]
+ },
+ "status": "STILL NO TRADE",
+ "vix_morning": 13.88,
+ "vix_now": 13.98
+}
