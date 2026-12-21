@@ -939,6 +939,23 @@ class Filings(unittest.TestCase):
             store.DATA_DIR, f.fetch_all, api.load_universe, api.quotes, fake_now = saved
             shutil.rmtree(tmp, ignore_errors=True)
 
+    def test_news_move_confirmation(self):
+        from momentum import filings as f
+        tz = run.now_ist().tzinfo
+        p = {"symbol": "ZYD", "category": "regulatory", "headline": "USFDA approval", "published": "2026-12-17T10:56:00+05:30",
+             "seen": "2026-12-17T10:58:00+05:30", "px": 1000.0, "vol": 100000, "usual_move": 1.5}
+        at = lambda h, m: datetime(2026, 12, 17, h, m, tzinfo=tz)
+        self.assertIsNone(f.confirm_check(p, {"last": 1010, "volume": 200000}, at(11, 0)))       # too soon
+        self.assertIsNone(f.confirm_check(p, {"last": 1005, "volume": 300000}, at(11, 10)))      # moved too little
+        self.assertIsNone(f.confirm_check(p, {"last": 1012, "volume": 102000}, at(11, 10)))      # no volume
+        s = f.confirm_check(p, {"last": 1012, "volume": 140000}, at(11, 10))   # 40k in 12 min vs 100k in 103 min
+        self.assertEqual((s["direction"], s["stop"], s["target"]), ("UP", 1000.0, 1036.0))
+        s2 = f.confirm_check(dict(p, px=1000.0), {"last": 990, "volume": 140000}, at(11, 10))
+        self.assertEqual((s2["direction"], s2["stop"]), ("DOWN", 1000.0))
+        txt = f.newsmove_text([dict(s, filing=p, option=None)])
+        self.assertIn("NEWS + MOVE CONFIRMED", txt)
+        self.assertIn("BUY near 1012.00", txt)
+
     def test_snap_labels(self):
         from momentum import newstrack as nt
         self.assertEqual([nt.snap_label(dtime(*t)) for t in ((9, 30), (9, 45), (11, 30), (13, 30), (9, 52))],

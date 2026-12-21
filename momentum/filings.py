@@ -352,7 +352,7 @@ def cmd_filings(args, now_fn, telegram):
                 e = q.get(universe[r["symbol"]]["eq"]) or {}
                 if e.get("last") and e.get("prev"):
                     h = hist.get(r["symbol"]) or {}
-                    quotes[r["symbol"]] = {"last": e["last"], "chg": calc.r2(calc.pct(e["last"], e["prev"])),
+                    quotes[r["symbol"]] = {"last": e["last"], "chg": calc.r2(calc.pct(e["last"], e["prev"])), "volume": e.get("volume"),
                                            "from_open": calc.r2(calc.pct(e["last"], e["open"])) if e.get("open") else None,
                                            "usual_move": h.get("usual_move"), "news_day_move": h.get("median_move"),
                                            "continued_pct": h.get("next_day_continued_pct")}
@@ -367,6 +367,19 @@ def cmd_filings(args, now_fn, telegram):
     store.write_json(SEEN, seen)
     if alert and not getattr(args, "no_telegram", False):
         telegram.send(alert_text(alert, quotes, before_open=before_open), args.dry_run)
+    if not before_open:
+        try:
+            pend = store.read_json(PENDING, {}) or {}
+            for r in alert:
+                q = quotes.get(r["symbol"]) or {}
+                if q.get("last") and r["symbol"] not in {v["symbol"] for v in pend.values() if v.get("date") == today}:
+                    pend[r["id"]] = {"date": today, "symbol": r["symbol"], "category": r["category"], "headline": r["headline"][:200],
+                                     "published": r.get("published"), "seen": r["seen"], "px": q["last"], "vol": q.get("volume"),
+                                     "usual_move": q.get("usual_move")}
+            store.write_json(PENDING, pend)
+            confirm_pass(now, universe, pend, args, telegram)
+        except Exception as ex:
+            store.log("momentum filings: confirmation pass failed: %s" % ex)
     # one digest of everything material since the last close, just before the pre-open auction
     if now.weekday() < 5 and DIGEST_AT[0] <= now.time() <= DIGEST_AT[1] and not getattr(args, "no_telegram", False):
         sent = store.read_json(DIGEST_SENT, {}) or {}
@@ -384,6 +397,156 @@ def cmd_filings(args, now_fn, telegram):
               % (", ".join("%s %s" % (k, "ok %d" % v["n"] if v["ok"] else "FAILED") for k, v in health.items()),
                  len(rows), len(new), len(alert)))
     return 0
+
+
+# ------------------------------------------------------------------ news + move confirmation
+#
+# A filing on its own is not a trade: of 100 market-hours filings in Dec 2026 only 7 moved 2%+
+# by the close, and the category did not say which. The ones that did (ZYDUSLIFE, APARINDS,
+# JUBLFOOD) started moving on heavy volume within minutes. So after each filing alert the stock is
+# watched for up to an hour; when price runs away from the filing price on 2x+ volume, a
+# NEWS + MOVE alert goes out with entry, stop at the filing price and a 2R target. Every alert is
+# logged to momentum/newsmove/<date>.jsonl and scored at the end of the day (score_newsmove).
+
+PENDING = "cache/filings_pending.json"
+CONFIRM_WINDOW = timedelta(minutes=60)
+CONFIRM_MIN_MIN = 4             # give the market a few minutes
+CONFIRM_MOVE = 0.8              # % from the filing price, at least
+CONFIRM_MOVE_X_USUAL = 0.4      # ... and at least 0.4x the stock's usual whole-day move
+CONFIRM_PACE = 2.0              # volume since the filing vs the day's pace before it
+CONFIRM_LAST_ENTRY = dtime(14, 30)
+MIN_RISK_PCT = 0.5
+
+
+def confirm_check(p, q, now):
+    """None, or a signal dict when the stock has moved away from its filing price on heavy volume."""
+    seen = parse_time(p["seen"])
+    mins = (now - seen).total_seconds() / 60
+    if mins < CONFIRM_MIN_MIN or not q.get("last") or not p.get("px"):
+        return None
+    move = calc.pct(q["last"], p["px"])
+    need = max(CONFIRM_MOVE, CONFIRM_MOVE_X_USUAL * (p.get("usual_move") or 0))
+    if abs(move) < need:
+        return None
+    open_dt = datetime.combine(seen.date(), dtime(9, 15), seen.tzinfo)
+    before_min = max(5.0, (seen - open_dt).total_seconds() / 60)
+    pace = None
+    if p.get("vol") and q.get("volume"):
+        rate_before = p["vol"] / before_min
+        rate_after = (q["volume"] - p["vol"]) / max(1.0, mins)
+        pace = rate_after / rate_before if rate_before > 0 else None
+    if pace is None or pace < CONFIRM_PACE:
+        return None
+    up = move > 0
+    entry = q["last"]
+    stop = p["px"]
+    if abs(entry - stop) / entry * 100 < MIN_RISK_PCT:
+        stop = entry * (1 - MIN_RISK_PCT / 100) if up else entry * (1 + MIN_RISK_PCT / 100)
+    risk = abs(entry - stop)
+    return {"symbol": p["symbol"], "direction": "UP" if up else "DOWN", "entry": calc.r2(entry), "stop": calc.r2(stop),
+            "target": calc.r2(entry + 2 * risk if up else entry - 2 * risk), "risk": calc.r2(risk),
+            "move": calc.r2(move), "minutes": round(mins), "pace": calc.r2(pace, 1), "need": calc.r2(need)}
+
+
+def confirm_pass(now, universe, pend, args, telegram):
+    if not market_hours(now):
+        return
+    today = now.date().isoformat()
+    live = {k: v for k, v in pend.items() if v.get("date") == today and not v.get("done")
+            and now - parse_time(v["seen"]) <= CONFIRM_WINDOW and v["symbol"] in universe}
+    if not live:
+        return
+    q = api.quotes([universe[v["symbol"]]["eq"] for v in live.values()])
+    sigs = []
+    for k, p in live.items():
+        e = q.get(universe[p["symbol"]]["eq"]) or {}
+        s = confirm_check(p, e, now)
+        if s and now.time() <= CONFIRM_LAST_ENTRY:
+            s.update(filing=p, time=now.strftime("%H:%M"), date=today)
+            pend[k]["done"] = True
+            sigs.append(s)
+    if not sigs:
+        store.write_json(PENDING, pend)
+        return
+    try:
+        from . import run as _run
+        feats = (store.read_json("momentum/latest.json") or {}).get("stocks") or {}
+        for s in sigs:
+            try:
+                s["option"] = _run.plan_option({"symbol": s["symbol"], "direction": s["direction"], "confirm": s["entry"],
+                                                "cancel": s["stop"]}, universe, feats)
+            except Exception as ex:
+                s["option"] = None
+                store.log("momentum filings: option for %s failed: %s" % (s["symbol"], ex))
+    except Exception as ex:
+        store.log("momentum filings: option planning unavailable: %s" % ex)
+    store.write_json(PENDING, pend)
+    path = store._path("momentum/newsmove/%s.jsonl" % today)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with open(path, "a") as fh:
+        for s in sigs:
+            fh.write(json.dumps(s, sort_keys=True, default=str) + "\n")
+    if not getattr(args, "no_telegram", False):
+        telegram.send(newsmove_text(sigs), args.dry_run)
+
+
+def newsmove_text(sigs):
+    from . import brief
+    lines = ["\U0001f680\U0001f680 <b>NEWS + MOVE CONFIRMED</b> \U0001f680\U0001f680"]
+    for s in sigs:
+        icon = "\U0001f7e2" if s["direction"] == "UP" else "\U0001f534"
+        word = "BUY" if s["direction"] == "UP" else "SELL"
+        f = s["filing"]
+        lines.append("\n%s <b>%s %s</b>: %+.1f%% in %d min since the filing, volume %.1fx the day's pace"
+                     % (icon, s["symbol"], s["direction"], s["move"], s["minutes"], s["pace"] or 0))
+        lines.append("<i>%s (%s, filed %s)</i>" % (esc(f["headline"][:150]), f["category"], (f.get("published") or "")[11:16]))
+        lines.append("%s near %.2f, stop %.2f (the price when the filing came out), target %.2f (2R), out by 15:00."
+                     % (word, s["entry"], s["stop"], s["target"]))
+        if s.get("option"):
+            lines.append(esc(brief.option_line(s["symbol"], s["option"])))
+    lines.append("<i>New alert type (Dec 2026), scored every evening; not yet proven. Advisory only.</i>")
+    return "\n".join(lines)
+
+
+def score_newsmove(today, universe, sleep=0.0):
+    """End of day: walk each NEWS + MOVE alert through the 1-minute bars: stop, 2R target or 15:00 exit."""
+    import time as _t
+    path = "momentum/newsmove/%s.jsonl" % today
+    rows = store.load(path)
+    out = []
+    for s in rows:
+        if s.get("result"):
+            out.append(s)
+            continue
+        try:
+            bars = [b for b in api.intraday(universe[s["symbol"]]["eq"], 1) if b["date"] == today]
+            h, m = (int(x) for x in s["time"].split(":"))
+            after = [b for b in bars if (b["ts"].hour, b["ts"].minute) > (h, m)]
+            up = s["direction"] == "UP"
+            res, px = "15:00 exit", None
+            for b in after:
+                if (b["ts"].hour, b["ts"].minute) >= (15, 0):
+                    px = b["o"]
+                    break
+                if (b["l"] <= s["stop"]) if up else (b["h"] >= s["stop"]):
+                    res, px = "stop", s["stop"]
+                    break
+                if (b["h"] >= s["target"]) if up else (b["l"] <= s["target"]):
+                    res, px = "target", s["target"]
+                    break
+            if px is None and after:
+                px = after[-1]["c"]
+            if px is not None:
+                s["result"], s["exit"] = res, calc.r2(px)
+                s["r"] = calc.r2((px - s["entry"]) / s["risk"] * (1 if up else -1)) if s.get("risk") else None
+        except Exception as ex:
+            store.log("momentum newsmove score %s failed: %s" % (s.get("symbol"), ex))
+        out.append(s)
+        if sleep:
+            _t.sleep(sleep)
+    if rows:
+        store.rewrite(out, path)
+    return out
 
 
 def cmd_probe(args, now_fn):

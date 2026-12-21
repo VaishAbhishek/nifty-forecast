@@ -1042,6 +1042,16 @@ def cmd_eod(args):
     # 5. the news reports' picks and the speed of material filings (separate files; a failure here never stops the rest)
     news_msg = None
     try:
+        nm = filings.score_newsmove(today, universe, sleep=api.PACE_S)
+        done = [x for x in nm if x.get("r") is not None]
+        checks.append({"name": "news_move", "ok": True, "detail": "%d alerts, %s R" % (len(nm), "%+.1f" % sum(x["r"] for x in done) if done else "-")})
+        if nm:
+            telegram.send("<b>NEWS + MOVE alerts today</b>\n" + "\n".join(
+                "%s %s: %s %s" % (x["symbol"], x["direction"], x.get("result") or "not scored",
+                                  ("%+.1fR" % x["r"]) if x.get("r") is not None else "") for x in nm), args.dry_run)
+    except Exception as e:
+        checks.append({"name": "news_move", "ok": False, "detail": redact(str(e))[:120]})
+    try:
         n = filings.speed(today, latest.get("session") or today, universe,
                           (store.read_json(D + "eod_latest.json") or {}).get("stocks") or {}, sleep=api.PACE_S)
         checks.append({"name": "filings_speed", "ok": True, "detail": "%d filings measured" % n})
