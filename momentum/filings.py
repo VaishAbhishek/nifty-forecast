@@ -62,8 +62,16 @@ AMOUNT = re.compile(r"(?:rs\.?|inr|₹)\s*([\d,]+(?:\.\d+)?)\s*(crores?|cr\.?|la
 AMOUNT2 = re.compile(r"([\d,]+(?:\.\d+)?)\s*(crores?|cr\.?)\b", re.I)
 
 
+# Legal boilerplate in almost every filing ("disclosure under Regulation 30 of SEBI (LODR) ...").
+# It contains "sebi", so without this nearly every routine filing was classed as regulatory.
+BOILERPLATE = re.compile(
+    r"sebi\s*\((?:listing obligations\s*(?:and|&)\s*disclosure requirements?|lodr|prohibition of insider trading|"
+    r"substantial acquisition of shares and takeovers|sast|depositories and participants)\)\s*(?:regulations?)?,?\s*(?:20\d\d)?"
+    r"|(?:under\s+)?regulations?\s*\d+[a-z]?(?:\s*\(\d+\))*(?:\s*(?:and|&|,)\s*\d+[a-z]?(?:\s*\(\d+\))*)*\s*(?:of\s+)?", re.I)
+
+
 def classify(headline, category=""):
-    text = "%s %s" % (str(headline or "").lower(), str(category or "").lower())
+    text = BOILERPLATE.sub(" ", "%s %s" % (str(headline or "").lower(), str(category or "").lower()))
     for cat, words in RULES:
         for w in words:
             if re.search(r"(?<![a-z0-9])%s(?![a-z0-9])" % re.escape(w), text):
@@ -205,12 +213,14 @@ def market_hours(now):
     return dtime(9, 15) <= now.time() <= dtime(15, 30)
 
 
-def alert_text(rows, quotes):
-    lines = ["<b>New filings (F&O)</b>"]
+def alert_text(rows, quotes, before_open=False):
+    lines = (["\U0001f4f0 <b>NEWS BEFORE THE OPEN (F&O filings)</b>",
+              "<i>Filed after the close: the market has not traded this yet. It will show up in the 09:15 gap.</i>"]
+             if before_open else ["\U0001f4f0 <b>NEW FILING, market open</b> (seen about 2 min after filing)"])
     for r in rows[:10]:
         q = quotes.get(r["symbol"]) or {}
-        px = (" | now %+.1f%% on the day" % q["chg"]) if q.get("chg") is not None else ""
-        if q.get("from_open") is not None:
+        px = ((" | closed %+.1f%% today" if before_open else " | now %+.1f%% on the day") % q["chg"]) if q.get("chg") is not None else ""
+        if q.get("from_open") is not None and not before_open:
             px += ", %+.1f%% since the open" % q["from_open"]
         ctx = []
         if q.get("usual_move"):
@@ -238,6 +248,68 @@ def esc(s):
 
 WINDOW = (dtime(7, 0), dtime(22, 0))
 ALERT_MAX_AGE = timedelta(minutes=60)     # do not alert on old filings caught late (e.g. the first run of the day)
+# Outside market hours: alert the filings most likely to gap the stock, as soon as they are seen
+# (evenings until 22:00 and from 07:00), so they arrive before the 09:15 open, not after it.
+OFF_HOURS_ALWAYS = {"results", "regulatory"}
+RATING_MOVE = re.compile(r"upgrad|downgrad|negative|watch|outlook revised|revised", re.I)   # plain "Credit Rating" filings are mostly reaffirmations
+OFF_HOURS_SIZED = {"order", "deal", "fundraise"}     # only when the filing names Rs 500 crore or more
+OFF_HOURS_MIN_CR = 500.0
+
+
+def alert_off_hours(r):
+    """Worth a ping in the evening or early morning; everything else waits for the 08:50 digest."""
+    c = r.get("category")
+    if c == "rating":
+        return bool(RATING_MOVE.search(r.get("headline") or ""))
+    return c in OFF_HOURS_ALWAYS or c in OFF_HOURS_SIZED and (r.get("amount_cr") or 0) >= OFF_HOURS_MIN_CR
+OFF_HOURS_MAX_AGE = timedelta(hours=12)   # the 07:00 run picks up what was filed overnight
+DIGEST_AT = (dtime(8, 45), dtime(9, 5))   # one overnight digest before the pre-open auction (09:00-09:08)
+DIGEST_SENT = "cache/filings_digest.json"
+_PRIORITY = ["results", "deal", "order", "regulatory", "rating", "fundraise", "insider", "management", "operations"]
+
+
+def last_close(now):
+    """15:30 of the previous weekday (holidays are ignored: a slightly longer window does no harm)."""
+    d = now.date() - timedelta(days=1)
+    while d.weekday() >= 5:
+        d -= timedelta(days=1)
+    return datetime.combine(d, dtime(15, 30), now.tzinfo)
+
+
+def overnight(now):
+    """Material F&O filings published since the last close, one line per filing, highest-impact first."""
+    lo = last_close(now)
+    rows, ids = [], set()
+    for k in range(6):
+        for r in store.load("momentum/filings/%s.jsonl" % (now.date() - timedelta(days=k)).isoformat()):
+            pub = parse_time(r.get("published"))
+            if r.get("material") and pub and lo <= pub <= now and r["id"] not in ids:
+                ids.add(r["id"])
+                rows.append(r)
+    rank = {c: i for i, c in enumerate(_PRIORITY)}
+    rows.sort(key=lambda r: (rank.get(r["category"], 99), -(r.get("amount_cr") or 0), r["symbol"]))
+    return rows
+
+
+def digest_text(rows, now):
+    lines = ["\U0001f305 <b>OVERNIGHT NEWS DIGEST</b> %s" % now.strftime("%d %b"),
+             "Material F&O filings since yesterday's 15:30 close, before the 09:00 pre-open. Biggest kinds first."]
+    if not rows:
+        lines.append("No material filings overnight.")
+    by = {}
+    for r in rows:
+        by.setdefault(r["symbol"], []).append(r)
+    for sym, rs in list(by.items())[:15]:
+        bits = []
+        for r in rs[:3]:
+            amt = (" Rs %s cr" % "{:,.0f}".format(r["amount_cr"])) if r.get("amount_cr") else ""
+            bits.append("%s%s (%s): %s" % (r["category"], amt, (r.get("published") or "")[11:16], esc(r["headline"][:120])))
+        lines.append("<b>%s</b> - %s" % (sym, "\n   ".join(bits)))
+    if len(by) > 15:
+        lines.append("... and %d more stocks in momentum/filings" % (len(by) - 15))
+    lines.append("<i>Overnight news moves the 09:15 gap. In Dec 2026 many big overnight gaps reversed after the open: "
+                 "wait for the 09:20 trade calls before acting.</i>")
+    return "\n".join(lines)
 
 
 def cmd_filings(args, now_fn, telegram):
@@ -257,10 +329,15 @@ def cmd_filings(args, now_fn, telegram):
     cutoff = (now - timedelta(days=10)).date().isoformat()
     seen = {k: v for k, v in seen.items() if v >= cutoff}
     alert = []
-    if market_hours(now):
-        for r in new:
-            pub = parse_time(r.get("published"))
-            if r["material"] and pub and now - pub <= ALERT_MAX_AGE:
+    before_open = not market_hours(now)
+    for r in new:
+        pub = parse_time(r.get("published"))
+        if not (r["material"] and pub):
+            continue
+        if not before_open and now - pub <= ALERT_MAX_AGE:
+            alert.append(r)
+        elif before_open:
+            if alert_off_hours(r) and now - pub <= OFF_HOURS_MAX_AGE and pub >= last_close(now) - timedelta(minutes=30):
                 alert.append(r)
     quotes = {}
     if alert:
@@ -289,7 +366,16 @@ def cmd_filings(args, now_fn, telegram):
                 f.write(json.dumps(r, sort_keys=True) + "\n")
     store.write_json(SEEN, seen)
     if alert and not getattr(args, "no_telegram", False):
-        telegram.send(alert_text(alert, quotes), args.dry_run)
+        telegram.send(alert_text(alert, quotes, before_open=before_open), args.dry_run)
+    # one digest of everything material since the last close, just before the pre-open auction
+    if now.weekday() < 5 and DIGEST_AT[0] <= now.time() <= DIGEST_AT[1] and not getattr(args, "no_telegram", False):
+        sent = store.read_json(DIGEST_SENT, {}) or {}
+        if sent.get("date") != today:
+            try:
+                telegram.send(digest_text(overnight(now), now), args.dry_run)
+                store.write_json(DIGEST_SENT, {"date": today, "at": now.isoformat(timespec="seconds")})
+            except Exception as ex:
+                store.log("momentum filings: digest failed: %s" % ex)
     ok = any(h["ok"] for h in health.values())
     store.set_status("momentum_filings", ok, [{"name": k, "ok": v["ok"], "detail": ("%d items" % v["n"]) if v["ok"] else v.get("error", "")}
                                               for k, v in health.items()],

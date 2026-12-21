@@ -121,7 +121,9 @@ def cmd_unusual(args, telegram):
 
 
 def message(rows):
-    lines = ["<b>Unusual moves (last ~30 min)</b>"]
+    lines = ["\u26a1 <b>PRICE MOVE ALERT</b> (the move has already started; last ~30 min)",
+             "<i>This fires because the price moved, so it always comes after the start of the move. "
+             "Filing alerts (\U0001f4f0) are the ones that come before it.</i>"]
     for r in rows[:8]:
         why = ("filing %s: %s" % ((r["filing"]["published"] or "")[11:16], r["filing"]["headline"][:100])) if r.get("filing") \
             else "no exchange filing found yet: news may be in the media, or no news (moves without news often fade)"

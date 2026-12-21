@@ -909,11 +909,32 @@ class Filings(unittest.TestCase):
             self.assertEqual(f.cmd_filings(args, now, tg), 0)
             self.assertEqual(len(store.load("momentum/filings/2026-11-30.jsonl")), 3)
             self.assertEqual(len(sent), 1)
+            # evening: a results filing is alerted as news before the open; a CFO exit is not
+            eve = lambda: datetime(2026, 11, 30, 18, 10, tzinfo=run.now_ist().tzinfo)
+            items += [{"source": "nse_api", "symbol_hint": "ABC", "company": "Abc Industries Limited", "category": "Financial Results",
+                       "headline": "Unaudited financial results for the quarter", "time": "30-Nov-2026 18:02:00", "url": "u3"},
+                      {"source": "nse_api", "symbol_hint": "XYZ", "company": "Xyz Limited", "headline": "Resignation of Company Secretary",
+                       "time": "30-Nov-2026 18:03:00"}]
+            self.assertEqual(f.cmd_filings(args, eve, tg), 0)
+            self.assertEqual(len(sent), 2)
+            self.assertIn("NEWS BEFORE THE OPEN", sent[1])
+            self.assertIn("Unaudited", sent[1])
+            self.assertNotIn("Company Secretary", sent[1])
+            # next morning 08:50: one digest with everything material since the 15:30 close, sent once
+            dig = lambda: datetime(2026, 12, 1, 8, 50, tzinfo=run.now_ist().tzinfo)
+            self.assertEqual(f.cmd_filings(args, dig, tg), 0)
+            self.assertIn("OVERNIGHT NEWS DIGEST", sent[-1])
+            self.assertIn("Unaudited", sent[-1])
+            self.assertIn("Company Secretary", sent[-1])
+            self.assertNotIn("NHAI", sent[-1])   # filed during market hours, already traded
+            n = len(sent)
+            self.assertEqual(f.cmd_filings(args, dig, tg), 0)
+            self.assertEqual(len(sent), n)
             # outside 07:00-22:00 nothing runs
             late = lambda: datetime(2026, 11, 30, 23, 0, tzinfo=run.now_ist().tzinfo)
             items.append({"source": "nse_api", "symbol_hint": "ABC", "headline": "Results", "time": "30-Nov-2026 22:50:00"})
             self.assertEqual(f.cmd_filings(args, late, tg), 0)
-            self.assertEqual(len(store.load("momentum/filings/2026-11-30.jsonl")), 3)
+            self.assertEqual(len(store.load("momentum/filings/2026-11-30.jsonl")), 5)
         finally:
             store.DATA_DIR, f.fetch_all, api.load_universe, api.quotes, fake_now = saved
             shutil.rmtree(tmp, ignore_errors=True)
