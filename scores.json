@@ -1,16 +1,16 @@
 {
  "direction": {
   "S0_coin": {
-   "calls": 26,
+   "calls": 27,
    "ci95": [
-    0.288,
-    0.645
+    0.307,
+    0.66
    ],
    "coverage": 1.0,
-   "days": 26,
-   "hit_rate": 0.462,
-   "hits": 12,
-   "p_vs_coin": 0.7214
+   "days": 27,
+   "hit_rate": 0.481,
+   "hits": 13,
+   "p_vs_coin": 0.6494
   },
   "S3_gap": {
    "calls": 14,
@@ -18,23 +18,23 @@
     0.214,
     0.674
    ],
-   "coverage": 0.538,
-   "days": 26,
+   "coverage": 0.519,
+   "days": 27,
    "hit_rate": 0.429,
    "hits": 6,
    "p_vs_coin": 0.788
   },
   "S4_trend": {
-   "calls": 26,
+   "calls": 27,
    "ci95": [
-    0.389,
-    0.745
+    0.373,
+    0.724
    ],
    "coverage": 1.0,
-   "days": 26,
-   "hit_rate": 0.577,
+   "days": 27,
+   "hit_rate": 0.556,
    "hits": 15,
-   "p_vs_coin": 0.2786
+   "p_vs_coin": 0.3506
   },
   "S5_meanrev": {
    "calls": 7,
@@ -42,8 +42,8 @@
     0.359,
     0.918
    ],
-   "coverage": 0.269,
-   "days": 26,
+   "coverage": 0.259,
+   "days": 27,
    "hit_rate": 0.714,
    "hits": 5,
    "p_vs_coin": 0.2266
@@ -54,8 +54,8 @@
     0.332,
     0.769
    ],
-   "coverage": 0.615,
-   "days": 26,
+   "coverage": 0.593,
+   "days": 27,
    "hit_rate": 0.562,
    "hits": 9,
    "p_vs_coin": 0.4018
@@ -66,8 +66,8 @@
     0.188,
     0.812
    ],
-   "coverage": 0.231,
-   "days": 26,
+   "coverage": 0.222,
+   "days": 27,
    "hit_rate": 0.5,
    "hits": 3,
    "p_vs_coin": 0.6562
@@ -78,8 +78,8 @@
     0.188,
     0.812
    ],
-   "coverage": 0.231,
-   "days": 26,
+   "coverage": 0.222,
+   "days": 27,
    "hit_rate": 0.5,
    "hits": 3,
    "p_vs_coin": 0.6562
@@ -87,39 +87,39 @@
  },
  "ensemble": {
   "big_days": 9,
-  "days": 26,
-  "no_trade": 20,
+  "days": 27,
+  "no_trade": 21,
   "quiet_calls": 0,
   "quiet_hits": 0
  },
  "first": "2026-11-12",
- "last": "2026-12-18",
+ "last": "2026-12-21",
  "probability": {
   "R1_first30": {
-   "baseline_brier": 0.2363,
-   "brier": 0.2174,
-   "n": 26,
-   "skill": 0.08
+   "baseline_brier": 0.2335,
+   "brier": 0.2252,
+   "n": 27,
+   "skill": 0.035
   },
   "S0_clim": {
-   "baseline_brier": 0.2363,
-   "brier": 0.2363,
-   "n": 26,
+   "baseline_brier": 0.2335,
+   "brier": 0.2335,
+   "n": 27,
    "skill": 0.0
   },
   "S1_vol": {
-   "baseline_brier": 0.2363,
-   "brier": 0.231,
-   "n": 26,
-   "skill": 0.023
+   "baseline_brier": 0.2335,
+   "brier": 0.2239,
+   "n": 27,
+   "skill": 0.041
   },
   "S2_compress": {
-   "baseline_brier": 0.2363,
-   "brier": 0.235,
-   "n": 26,
-   "skill": 0.006
+   "baseline_brier": 0.2335,
+   "brier": 0.228,
+   "n": 27,
+   "skill": 0.023
   }
  },
  "rule_version": "v2",
- "sessions": 26
+ "sessions": 27
 }
