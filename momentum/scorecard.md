@@ -83,29 +83,43 @@ Rules v2 (from 23 Nov 2026): the top 10 stocks at three times their usual volume
 break of the first five minutes' range in the direction of the first move, stop at the other side of the range, exit at
 the close. Rules v1 signals (stop 10% of ATR inside the range) are kept but were mostly cancelled before entry.
 
-213 signals, 148 trades, average -0.06 R, total -8.6 R.
+223 signals, 154 trades, average -0.04 R, total -6.3 R.
 
 ## 09:20 engine trades (rules v3)
 
 26 trades, 17 with a result, 10 won, total +8.8 R, average +0.52 R. Do not read much into fewer than about 30 trades.
 
-| Date | Stock | Dir | Entry | Stop | Result | R |
-|---|---|---|---|---|---|---|
-| 2026-12-04 | CUB | DOWN | 218.44 | 224.8 | 15:00 exit | +1.05 |
-| 2026-12-07 | RBLBANK | UP | 416.4 | 407.6 | 15:00 exit | +0.08 |
-| 2026-12-08 | FORTIS | UP | 917.6 | 894.8 | cancelled | - |
-| 2026-12-08 | HINDPETRO | UP | 391.5 | 384.5 | expired | - |
-| 2026-12-09 | BHARATFORG | UP | 1985.0 | 1962.6 | cancelled | - |
-| 2026-12-09 | TATAELXSI | UP | 4007.6 | 3936.0 | 15:00 exit | +2.16 |
-| 2026-12-10 | MOTHERSON | UP | 174.5 | 170.72 | cancelled | - |
-| 2026-12-11 | SWIGGY | UP | 197.35 | 191.5 | 15:00 exit | +2.59 |
-| 2026-12-11 | BIOCON | UP | 406.45 | 399.5 | expired | - |
-| 2026-12-16 | PATANJALI | UP | 333.65 | 326.75 | 15:00 exit | -0.75 |
-| 2026-12-16 | CONCOR | UP | 401.2 | 398.55 | trail | +1.75 |
-| 2026-12-17 | LTM | DOWN | 4211.9 | 4277.0 | cancelled | - |
-| 2026-12-18 | PREMIERENE | DOWN | 760.3 | 777.0 | 15:00 exit | +2.56 |
-| 2026-12-18 | PATANJALI | DOWN | 310.4 | 314.45 | cancelled | - |
-| 2026-12-18 | INDIGO | DOWN | 5472.5 | 5555.0 | stop | -1.00 |
+### Shadow filters (tracked, not acted on)
+
+gap = already gapped 0.7%+ the trade's way without fresh news; market = Nifty not 0.15%+ the trade's way at 09:20; timing = breakout before 09:22. Rules change only if this holds over about 30-40 trades.
+
+```
+SHADOW         n  won total R
+all           17   10    +8.8
+pass all       3    3    +5.5
+fail any      14    7    +3.3
+fail gap       9    3    -0.9
+fail market    9    3    +0.2
+fail timing    7    3    -0.6
+```
+
+| Date | Stock | Dir | Entry | Stop | Result | R | Shadow fails |
+|---|---|---|---|---|---|---|---|
+| 2026-12-04 | CUB | DOWN | 218.44 | 224.8 | 15:00 exit | +1.05 | timing |
+| 2026-12-07 | RBLBANK | UP | 416.4 | 407.6 | 15:00 exit | +0.08 | timing |
+| 2026-12-08 | FORTIS | UP | 917.6 | 894.8 | cancelled | - | gap, market |
+| 2026-12-08 | HINDPETRO | UP | 391.5 | 384.5 | expired | - | gap, market |
+| 2026-12-09 | BHARATFORG | UP | 1985.0 | 1962.6 | cancelled | - | market |
+| 2026-12-09 | TATAELXSI | UP | 4007.6 | 3936.0 | 15:00 exit | +2.16 | market |
+| 2026-12-10 | MOTHERSON | UP | 174.5 | 170.72 | cancelled | - | - |
+| 2026-12-11 | SWIGGY | UP | 197.35 | 191.5 | 15:00 exit | +2.59 | - |
+| 2026-12-11 | BIOCON | UP | 406.45 | 399.5 | expired | - | - |
+| 2026-12-16 | PATANJALI | UP | 333.65 | 326.75 | 15:00 exit | -0.75 | market, timing |
+| 2026-12-16 | CONCOR | UP | 401.2 | 398.55 | trail | +1.75 | market |
+| 2026-12-17 | LTM | DOWN | 4211.9 | 4277.0 | cancelled | - | gap |
+| 2026-12-18 | PREMIERENE | DOWN | 760.3 | 777.0 | 15:00 exit | +2.56 | gap |
+| 2026-12-18 | PATANJALI | DOWN | 310.4 | 314.45 | cancelled | - | - |
+| 2026-12-18 | INDIGO | DOWN | 5472.5 | 5555.0 | stop | -1.00 | gap |
 
 ## What the record says about each kind of evidence
 
