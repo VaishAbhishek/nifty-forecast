@@ -1,0 +1,198 @@
+{
+ "date": "2026-12-21",
+ "generated": "09:46",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Weak: flat open turned lower despite firm US/Asia; Nifty -0.46%, Bank -1.1%, PSU banks, pharma, rate-sensitives sold; defence and IT holding"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "HAL",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "IAF clears Tejas Mk1A induction; CLSA/Citi/Emkay raise targets",
+   "news_time": "2026-12-21 08:08",
+   "reason_skipped": "+6.7% already, beyond 90th-pct news move; part traded Friday"
+  },
+  {
+   "symbol": "DRREDDY",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "USFDA CRL on abatacept biosimilar DRL_AB; JPM, MS cut estimates",
+   "news_time": "2026-12-19 09:11",
+   "reason_skipped": "Move beyond typical; back at VWAP by 09:45; hit unquantified"
+  },
+  {
+   "symbol": "ADANIENT",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "against",
+   "headline": "Block deal ~4.94cr shares at Rs2,250 at open; seller not disclosed",
+   "news_time": "2026-12-21 09:15",
+   "reason_skipped": "Seller unknown; block absorbed, price back above VWAP"
+  },
+  {
+   "symbol": "INDUSINDBK",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "medium",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "RBI lets Kotak group buy up to 9.99% within a year",
+   "news_time": "2026-12-18 19:49",
+   "reason_skipped": "Market rejecting: -1.8% at 09:45, no follow-through"
+  },
+  {
+   "symbol": "UJJIVANSFB",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "medium",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "RBI lets Kotak group buy up to 9.99%",
+   "news_time": "2026-12-18 20:54",
+   "reason_skipped": "Market rejecting: -1.3%, at day low"
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "RBI nod for IndusInd/Ujjivan stakes; Rs50,000cr FY28 debt enabler",
+   "news_time": "2026-12-19 14:08",
+   "reason_skipped": "Not material for Kotak; flat"
+  },
+  {
+   "symbol": "PATANJALI",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "against",
+   "headline": "Rs965cr buyback halted; board to revisit terms on 4 Jan",
+   "news_time": "2026-12-18 22:00",
+   "reason_skipped": "Gap-down partly bought; sitting at VWAP, no trend"
+  },
+  {
+   "symbol": "MAHABANK",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "against",
+   "headline": "Cybersecurity incident disclosed; no material impact expected",
+   "news_time": "2026-12-19 14:07",
+   "reason_skipped": "Low surprise; -4.9% gap recovering above VWAP"
+  },
+  {
+   "symbol": "INDIGO",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Ministry proposes 5% airport slots for new airlines; Nomura Buy Rs6,200",
+   "news_time": "2026-12-18 17:13",
+   "reason_skipped": "Proposal only, low surprise; volume light"
+  },
+  {
+   "symbol": "BPCL",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Tamil Nadu VAT notices propose Rs3,306cr penalty; BPCL to contest",
+   "news_time": "2026-12-18 16:37",
+   "reason_skipped": "Proposed, contested; stock flat, no reaction"
+  },
+  {
+   "symbol": "LUPIN",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Sells Brazil unit MedQuimica for $40M (~2.5% of revenue)",
+   "news_time": "2026-12-18 15:38",
+   "reason_skipped": "Immaterial; stock -2% below VWAP"
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Arm buys 70% of US DTC supplements firm, EV ~$165M",
+   "news_time": "2026-12-19 09:15",
+   "reason_skipped": "Small vs market cap; gap fading below VWAP"
+  },
+  {
+   "symbol": "AMBUJACEM",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "against",
+   "headline": "NCLT sanctions ACC amalgamation, 328:100 swap",
+   "news_time": "2026-12-18 18:27",
+   "reason_skipped": "Expected; F&O ban; stock at day low"
+  },
+  {
+   "symbol": "TECHM",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Pininfarina tender complete, holding 98.05%",
+   "news_time": "2026-12-18 21:43",
+   "reason_skipped": "Immaterial"
+  },
+  {
+   "symbol": "SBILIFE",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Goldman Buy, target Rs2,955 (figure unverified)",
+   "news_time": "2026-12-21 08:08",
+   "reason_skipped": "Target looks like a typo; stock fading"
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Enters Sensex today replacing Trent (announced 20 Nov)",
+   "news_time": "2026-11-20 18:00",
+   "reason_skipped": "Old news, flows done at Friday close"
+  },
+  {
+   "symbol": "CUB",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "-6.7% on 7.7x volume, no news found",
+   "news_time": "2026-12-21 09:15",
+   "reason_skipped": "No identifiable news"
+  }
+ ]
+}
