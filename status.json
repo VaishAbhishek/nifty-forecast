@@ -117,12 +117,12 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "830 items",
+    "detail": "928 items",
     "name": "nse_rss",
     "ok": true
    },
    {
-    "detail": "176 items",
+    "detail": "226 items",
     "name": "nse_api",
     "ok": true
    },
@@ -133,17 +133,17 @@
    }
   ],
   "code": "fd355ef3ee",
-  "matched": 39,
+  "matched": 49,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-22T14:58:03+05:30"
+  "ts": "2026-12-22T15:48:05+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
   "code": "fd355ef3ee",
   "ok": true,
   "skipped": "no news picks today",
-  "ts": "2026-12-22T12:00:03+05:30"
+  "ts": "2026-12-22T15:00:03+05:30"
  },
  "momentum_preopen": {
   "checks": [
@@ -234,7 +234,7 @@
   ],
   "code": "fd355ef3ee",
   "ok": true,
-  "ts": "2026-12-22T14:55:06+05:30"
+  "ts": "2026-12-22T15:25:06+05:30"
  },
  "morning": {
   "checks": [
@@ -374,15 +374,15 @@
  "score": {
   "checks": [
    {
-    "detail": "2026-12-21",
+    "detail": "2026-12-22",
     "name": "scored_dates",
     "ok": true
    }
   ],
-  "code": "972d3ce1ad",
+  "code": "fd355ef3ee",
   "ok": true,
-  "sessions": 27,
-  "ts": "2026-12-21T15:45:02+05:30"
+  "sessions": 28,
+  "ts": "2026-12-22T15:45:02+05:30"
  },
  "selftest": {
   "checks": [
