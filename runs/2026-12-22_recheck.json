@@ -1,0 +1,279 @@
+{
+ "f30_high": 25609.55,
+ "f30_low": 25419.15,
+ "f30_range": 190.39999999999782,
+ "last": 25429.45,
+ "levels": {
+  "dist20_pct": -0.21,
+  "hi20": 26150.55,
+  "hi5": 26050.2,
+  "lo20": 25343.85,
+  "lo5": 25455.9,
+  "pdc": 25562.55,
+  "pdh": 25761.15,
+  "pdl": 25532.85,
+  "pivot": 25618.85,
+  "r1": 25704.85,
+  "r2": 25847.15,
+  "s1": 25476.55,
+  "s2": 25390.55
+ },
+ "move_pct": -0.5531678587769719,
+ "move_pts": -141.45000000000073,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex and Nifty close at one-month lows as banks and drugmakers fall"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty slipped back into the red on Monday, declining roughly ~0.7% (166 points) to settle near the 25,563 - ICICI Direct"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Outlook: Weak Technical Setup, Cautious Bias Below 25,800 - Tradebulls Securities Pvt Ltd"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Outlook: Bearish Bias Below 25,500, Recovery Above 25,800 - Jainam"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Quick Heal shares fall 5% after Rs 16-crore block deals at discount; stock still up 90% in a month"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Business Standard Markets",
+   "title": "Supreet Chemicals IPO opens today: Should investors subscribe?"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: FII DII",
+   "title": "Daily Market Update Report 22nd December 2026 by Ventura Securities Ltd"
+  },
+  {
+   "label": {
+    "catalyst": "earnings",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "HDFC Bank Q3 results date 2026: Check earnings schedule, share price history, dividend news, more; up 17% in 3 months"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Business Standard Markets",
+   "title": "Sebi board to meet today: FPI relief, SME IPO reforms among key proposals"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Titagarh Rail Systems among 4 stocks showing RSI Trending Up. Do you own any?"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Business Standard Markets",
+   "title": "Acko files draft papers for \u20b91,250 crore IPO, plans fresh share issue"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Multibagger count climbs to 215 in 2026 even as 64% of stocks remain in red"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian Stocks Edge Higher as Oil Prices Ease"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": 0.143,
+ "open": 25570.9,
+ "or_high": 25609.55,
+ "or_low": 25448.85,
+ "orb": -1,
+ "p_n": 232,
+ "p_range_morning": 0.206,
+ "p_range_new": 0.711,
+ "range_so_far": 190.39999999999782,
+ "reason": "the morning call was to stand aside; this update is information only",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 862.6,
+    "name": "HDFC Bank",
+    "pct": -0.67
+   },
+   {
+    "last": 1226.9,
+    "name": "Reliance",
+    "pct": -0.7
+   },
+   {
+    "last": 1620.4,
+    "name": "ICICI Bank",
+    "pct": -0.25
+   },
+   {
+    "last": 1110.0,
+    "name": "Infosys",
+    "pct": -0.45
+   },
+   {
+    "last": 1999.8,
+    "name": "Bharti Airtel",
+    "pct": -0.85
+   },
+   {
+    "last": 2508.2,
+    "name": "TCS",
+    "pct": -0.22
+   },
+   {
+    "last": 4277.6,
+    "name": "L&T",
+    "pct": -0.29
+   },
+   {
+    "last": 300.55,
+    "name": "ITC",
+    "pct": -0.15
+   },
+   {
+    "last": 1080.4,
+    "name": "SBI",
+    "pct": -0.24
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 62532.2,
+    "name": "Bank",
+    "pct": -0.6
+   },
+   {
+    "last": 28281.25,
+    "name": "Financials",
+    "pct": -0.56
+   },
+   {
+    "last": 32576.5,
+    "name": "IT",
+    "pct": -0.5
+   },
+   {
+    "last": 28074.9,
+    "name": "Auto",
+    "pct": -0.59
+   },
+   {
+    "last": 31227.95,
+    "name": "Pharma",
+    "pct": 0.0
+   },
+   {
+    "last": 11427.4,
+    "name": "Metal",
+    "pct": -0.2
+   },
+   {
+    "last": 48345.25,
+    "name": "FMCG",
+    "pct": -0.44
+   },
+   {
+    "last": 36029.9,
+    "name": "Energy",
+    "pct": -0.77
+   },
+   {
+    "last": 915.8,
+    "name": "Realty",
+    "pct": -1.43
+   }
+  ]
+ },
+ "status": "STILL NO TRADE",
+ "vix_morning": 13.51,
+ "vix_now": 13.47
+}
