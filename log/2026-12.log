@@ -4656,3 +4656,7 @@
 2026-12-22T08:20:05+05:30 momentum filings: nse_rss ok 183, nse_api ok 3, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
 2026-12-22T08:30:05+05:30 momentum filings: nse_rss ok 183, nse_api ok 3, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
 2026-12-22T08:40:05+05:30 momentum filings: nse_rss ok 183, nse_api ok 3, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-22T08:50:06+05:30 momentum filings: nse_rss ok 183, nse_api ok 3, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-22T09:00:06+05:30 momentum filings: nse_rss ok 184, nse_api ok 4, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-22T09:02:05+05:30 momentum filings: nse_rss ok 185, nse_api ok 5, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-22T09:04:05+05:30 momentum filings: nse_rss ok 185, nse_api ok 5, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
