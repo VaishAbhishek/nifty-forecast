@@ -1,0 +1,8 @@
+{"date": "2026-12-22", "generated": "11:34", "rules_version": "news-1", "run": "1130",
+ "market": {"tone": "Weak: Nifty 50 -0.64% at 25,400 (11:30 snap); FII selling, US 10y >5%, crude ~$90; Realty -1.5%, Energy -1.1%, Bank -0.9%; VIX 13.4."},
+ "picks": [],
+ "seen": [
+  {"symbol": "SRF", "direction": "DOWN", "news_type": "other", "surprise": "none", "priced_in": "no", "agreement": "with", "headline": "Unusual fall -4.75% on 5.6x volume, no filing and no cause found; broke 10d support 2594.8, sitting on 50-day avg 2512", "news_time": "", "reason_skipped": "No cause found: never a momentum pick; fade not supported (below VWAP, range_pos 0.25, fut OI +2.7%)"},
+  {"symbol": "APARINDS", "direction": "DOWN", "news_type": "other", "surprise": "none", "priced_in": "no", "agreement": "with", "headline": "Top loser -8.35% on 4.5x volume, range_pos 0.05, well below VWAP; no filing or cause found in quick search", "news_time": "", "reason_skipped": "No cause found; not flagged by VM, unresearched beyond one search"},
+  {"symbol": "WAAREEENER", "direction": "DOWN", "news_type": "policy", "surprise": "low", "priced_in": "yes", "agreement": "with", "headline": "MNRE closed PM Surya Ghar portal to new applications after 1 crore target; stock -3.4% on 10.4x volume, -17% in a week", "news_time": "2026-12-22 10:07", "reason_skipped": "Halt first reported Friday; not fresh, already down 17% in a week, low surprise"}
+ ]}
