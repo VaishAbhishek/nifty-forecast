@@ -221,3 +221,13 @@
 {"atr": 85.42, "date": "2026-12-21", "direction": "DOWN", "or_high": 2217.0, "or_low": 2165.4, "relvol": 6.9, "rules_version": 3, "symbol": "PHOENIXLTD", "trade": {"status": "cancelled"}}
 {"atr": 7.24, "date": "2026-12-21", "direction": "UP", "or_high": 298.6, "or_low": 294.3, "relvol": 6.6, "rules_version": 3, "symbol": "BPCL", "trade": {"entry": 298.6, "entry_i": 29, "exit_i": 379, "r": -0.37, "status": "closed"}}
 {"atr": 45.65, "date": "2026-12-21", "direction": "DOWN", "or_high": 1959.7, "or_low": 1943.8, "relvol": 5.2, "rules_version": 3, "symbol": "AUROPHARMA", "trade": {"status": "cancelled"}}
+{"atr": 39.67, "date": "2026-12-22", "direction": "UP", "or_high": 1278.2, "or_low": 1217.0, "relvol": 16.6, "rules_version": 3, "symbol": "ADANIENSOL", "trade": null}
+{"atr": 53.66, "date": "2026-12-22", "direction": "DOWN", "or_high": 2214.9, "or_low": 2144.7, "relvol": 12.6, "rules_version": 3, "symbol": "LUPIN", "trade": null}
+{"atr": 10.93, "date": "2026-12-22", "direction": "UP", "or_high": 199.43, "or_low": 194.5, "relvol": 9.8, "rules_version": 3, "symbol": "CUB", "trade": null}
+{"atr": 76.43, "date": "2026-12-22", "direction": "DOWN", "or_high": 2008.9, "or_low": 1979.4, "relvol": 7.6, "rules_version": 3, "symbol": "WAAREEENER", "trade": null}
+{"atr": 28.48, "date": "2026-12-22", "direction": "DOWN", "or_high": 699.4, "or_low": 687.75, "relvol": 6.6, "rules_version": 3, "symbol": "PREMIERENE", "trade": null}
+{"atr": 83.32, "date": "2026-12-22", "direction": "UP", "or_high": 2814.7, "or_low": 2711.6, "relvol": 6.3, "rules_version": 3, "symbol": "LAURUSLABS", "trade": null}
+{"atr": 69.13, "date": "2026-12-22", "direction": "DOWN", "or_high": 2285.0, "or_low": 2263.2, "relvol": 5.0, "rules_version": 3, "symbol": "ADANIENT", "trade": null}
+{"atr": 20.21, "date": "2026-12-22", "direction": "UP", "or_high": 558.0, "or_low": 539.0, "relvol": 4.4, "rules_version": 3, "symbol": "PGEL", "trade": null}
+{"atr": 147.57, "date": "2026-12-22", "direction": "DOWN", "or_high": 5806.5, "or_low": 5712.0, "relvol": 3.9, "rules_version": 3, "symbol": "HAL", "trade": null}
+{"atr": 3.3, "date": "2026-12-22", "direction": "DOWN", "or_high": 84.9, "or_low": 83.16, "relvol": 3.5, "rules_version": 3, "symbol": "VMM", "trade": null}

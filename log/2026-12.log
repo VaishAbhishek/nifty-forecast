@@ -4670,3 +4670,6 @@
 2026-12-22T09:16:06+05:30 morning: NO_TRADE logged (morning), net votes +0, p_range300 0.206
 2026-12-22T09:18:05+05:30 momentum filings: nse_rss ok 214, nse_api ok 6, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
 2026-12-22T09:20:07+05:30 momentum filings: nse_rss ok 215, nse_api ok 7, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-22T09:20:20+05:30 momentum check5: 10 in play, 0 picks
+2026-12-22T09:22:05+05:30 momentum filings: nse_rss ok 215, nse_api ok 7, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-22T09:24:05+05:30 momentum filings: nse_rss ok 215, nse_api ok 7, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
