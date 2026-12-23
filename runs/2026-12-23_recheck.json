@@ -1,0 +1,213 @@
+{
+ "f30_high": 25451.65,
+ "f30_low": 25354.6,
+ "f30_range": 97.05000000000291,
+ "last": 25412.35,
+ "levels": {
+  "dist20_pct": -0.53,
+  "hi20": 26150.55,
+  "hi5": 25880.4,
+  "lo20": 25247.85,
+  "lo5": 25247.85,
+  "pdc": 25465.2,
+  "pdh": 25609.55,
+  "pdl": 25247.85,
+  "pivot": 25440.87,
+  "r1": 25633.88,
+  "r2": 25802.57,
+  "s1": 25272.18,
+  "s2": 25079.17
+ },
+ "move_pct": 0.010822681191360746,
+ "move_pts": 2.75,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Oil Declines After Trump Says No Immediate Plan to Strike Iran"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Bosch shares jump 5% after 1:5 stock split, 3:1 bonus issue adjustment"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Opening Bell: Sensex Falls 180 Points, Nifty 50 Slips 54 Points; Auto and Private Bank Stocks Drag"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex, Nifty open lower as oil above $93 dents sentiment | Business News"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "BT Opening Bell: Sensex falls 100 pts, Nifty below 25,450; Tech Mahindra, IndiGo, Asian Paints top losers"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "NIFTY50 and SENSEX open in red; oil sensitive stocks lose as Brent crude jumps 4%"
+  },
+  {
+   "label": {
+    "catalyst": "fed",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Gold holds steady around $3,600 as traders look to US inflation data for Fed rate cues"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": 0.0,
+ "open": 25409.6,
+ "or_high": 25448.3,
+ "or_low": 25354.6,
+ "orb": 0,
+ "p_n": 232,
+ "p_range_morning": 0.21,
+ "p_range_new": 0.129,
+ "range_so_far": 97.05000000000291,
+ "reason": "price has not committed either way (+0.01% from the open)",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 861.25,
+    "name": "HDFC Bank",
+    "pct": -0.4
+   },
+   {
+    "last": 1231.8,
+    "name": "Reliance",
+    "pct": -0.26
+   },
+   {
+    "last": 1627.0,
+    "name": "ICICI Bank",
+    "pct": 0.43
+   },
+   {
+    "last": 1113.0,
+    "name": "Infosys",
+    "pct": -0.46
+   },
+   {
+    "last": 1981.1,
+    "name": "Bharti Airtel",
+    "pct": -0.45
+   },
+   {
+    "last": 2529.5,
+    "name": "TCS",
+    "pct": -0.14
+   },
+   {
+    "last": 4254.0,
+    "name": "L&T",
+    "pct": -0.12
+   },
+   {
+    "last": 303.05,
+    "name": "ITC",
+    "pct": 0.38
+   },
+   {
+    "last": 1086.4,
+    "name": "SBI",
+    "pct": 0.02
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 62740.35,
+    "name": "Bank",
+    "pct": 0.0
+   },
+   {
+    "last": 28310.45,
+    "name": "Financials",
+    "pct": 0.21
+   },
+   {
+    "last": 32662.1,
+    "name": "IT",
+    "pct": -0.34
+   },
+   {
+    "last": 28215.4,
+    "name": "Auto",
+    "pct": 0.37
+   },
+   {
+    "last": 31638.05,
+    "name": "Pharma",
+    "pct": 0.56
+   },
+   {
+    "last": 11443.75,
+    "name": "Metal",
+    "pct": 0.23
+   },
+   {
+    "last": 48242.35,
+    "name": "FMCG",
+    "pct": -0.1
+   },
+   {
+    "last": 36184.8,
+    "name": "Energy",
+    "pct": 0.15
+   },
+   {
+    "last": 934.4,
+    "name": "Realty",
+    "pct": 1.08
+   }
+  ]
+ },
+ "status": "UNCONFIRMED",
+ "vix_morning": 13.56,
+ "vix_now": 13.39
+}
