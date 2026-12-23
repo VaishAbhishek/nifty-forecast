@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-23",
+ "generated": "12:34",
+ "rules_version": "news-1",
+ "run": "1230",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "NBCC",
+   "direction": "NONE",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "weak",
+   "headline": "NBCC work orders Rs 1,867.69 cr (Andaman & Nicobar per file name), ~15% of annual revenue",
+   "news_time": "2026-12-23 11:17",
+   "reason_skipped": "Frequent order winner, details unverified; stock +1.7% but at VWAP (vs_vwap -0.03), range_pos 0.49, fut OI -8.4%: reaction not confirming"
+  },
+  {
+   "symbol": "IOC",
+   "direction": "NONE",
+   "news_type": "results",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "IOC interim dividend Rs 3 (record date 30 Dec); board meeting pre-announced",
+   "news_time": "2026-12-23 11:30",
+   "reason_skipped": "Expected ~2% yield payout; stock flat +0.06%, below VWAP, range_pos 0.39"
+  },
+  {
+   "symbol": "LT",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "L&T buys remaining 49% of two MHI power JVs for Rs 661.5 cr (formal Reg 30 filing)",
+   "news_time": "2026-12-22 19:17",
+   "reason_skipped": "Disclosed 22 Dec evening; ~0.1% of market cap; relvol 0.7"
+  },
+  {
+   "symbol": "RVNL",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "RVNL litigation disclosure (likely Rs 3.7 lakh GST demand; contents unverified)",
+   "news_time": "2026-12-23 11:00",
+   "reason_skipped": "Trivial amount; +1.1% at VWAP, no news-driven direction"
+  },
+  {
+   "symbol": "ONGC",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "ONGC to appeal Rs 7.60 cr GST demand (Tamil Nadu, FY23)",
+   "news_time": "2026-12-23 11:05",
+   "reason_skipped": "Immaterial; stock flat"
+  },
+  {
+   "symbol": "WAAREEENER",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "weak",
+   "headline": "Waaree press release 11:41 (contents not found); sector up on PM Surya Ghar portal reopening",
+   "news_time": "2026-12-23 11:41",
+   "reason_skipped": "Release substance unknown; +1.1% below VWAP, range_pos 0.40 despite relvol 8.6"
+  },
+  {
+   "symbol": "CAMS",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Unusual +3.4% at 10:20 on 3x volume, no cause found (investor meetings today; LTCG-scrap talk from 14 Dec)",
+   "news_time": "2026-12-23 10:20",
+   "reason_skipped": "No cause found; faded to +2.2%, below VWAP (-0.41%), off 749.5 high; no fade trigger either"
+  }
+ ]
+}
