@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-23",
+ "generated": "14:31",
+ "rules_version": "news-1",
+ "run": "1430",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "ASIANPAINT",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no cause",
+   "headline": "Unusual move flagged 13:20 (+1.79% in 35 min, vol pace 10.2x); no filing, media report, broker note or block deal found. Intraday Brent dip ~2% (TokenPost 13:24 IST) is a possible but unconfirmed driver",
+   "news_time": "2026-12-23 13:24 IST",
+   "reason_skipped": "No cause found, so never a momentum pick. Snapshot 14:30: 2536.4 (+2.07%), range_pos 0.97, +1.52% vs VWAP, relvol 2.4, fut OI +13.5%; strength holding so no fade either."
+  },
+  {
+   "symbol": "FORTIS",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no cause",
+   "headline": "Up 3.25% with 12:50 spurt; no fresh news found (only older fundraise/Gleneagles/Mohali items)",
+   "news_time": "",
+   "reason_skipped": "Already seen at 1330; still no cause. 909.6, above VWAP +0.62%, range_pos 0.84, fut OI -4.9% (short covering)."
+  },
+  {
+   "symbol": "CAMS",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no cause",
+   "headline": "Morning spurt, no cause found",
+   "news_time": "",
+   "reason_skipped": "Already seen; 735.35 below VWAP -0.41%, range_pos 0.54; faded, no fresh information."
+  }
+ ]
+}
