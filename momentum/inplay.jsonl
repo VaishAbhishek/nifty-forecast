@@ -231,3 +231,13 @@
 {"atr": 20.21, "date": "2026-12-22", "direction": "UP", "or_high": 558.0, "or_low": 539.0, "relvol": 4.4, "rules_version": 3, "symbol": "PGEL", "trade": {"status": "cancelled"}}
 {"atr": 147.57, "date": "2026-12-22", "direction": "DOWN", "or_high": 5806.5, "or_low": 5712.0, "relvol": 3.9, "rules_version": 3, "symbol": "HAL", "trade": {"entry": 5712.0, "entry_i": 33, "exit_i": 379, "r": -0.4, "status": "closed"}}
 {"atr": 3.3, "date": "2026-12-22", "direction": "DOWN", "or_high": 84.9, "or_low": 83.16, "relvol": 3.5, "rules_version": 3, "symbol": "VMM", "trade": {"entry": 83.16, "entry_i": 0, "exit_i": 379, "r": 0.51, "status": "closed"}}
+{"atr": 77.56, "date": "2026-12-23", "direction": "DOWN", "or_high": 2830.0, "or_low": 2765.0, "relvol": 68.7, "rules_version": 3, "symbol": "BOSCHLTD", "trade": null}
+{"atr": 72.37, "date": "2026-12-23", "direction": "DOWN", "or_high": 2595.0, "or_low": 2492.1, "relvol": 26.7, "rules_version": 3, "symbol": "SRF", "trade": null}
+{"atr": 1.74, "date": "2026-12-23", "direction": "UP", "or_high": 73.33, "or_low": 71.85, "relvol": 12.6, "rules_version": 3, "symbol": "NBCC", "trade": null}
+{"atr": 29.18, "date": "2026-12-23", "direction": "UP", "or_high": 723.25, "or_low": 701.25, "relvol": 10.4, "rules_version": 3, "symbol": "PREMIERENE", "trade": null}
+{"atr": 83.0, "date": "2026-12-23", "direction": "UP", "or_high": 1962.8, "or_low": 1927.2, "relvol": 8.8, "rules_version": 3, "symbol": "WAAREEENER", "trade": null}
+{"atr": 84.87, "date": "2026-12-23", "direction": "DOWN", "or_high": 3472.2, "or_low": 3441.2, "relvol": 3.9, "rules_version": 3, "symbol": "DMART", "trade": null}
+{"atr": 1.35, "date": "2026-12-23", "direction": "DOWN", "or_high": 77.5, "or_low": 76.8, "relvol": 3.5, "rules_version": 3, "symbol": "NHPC", "trade": null}
+{"atr": 4.79, "date": "2026-12-23", "direction": "UP", "or_high": 88.4, "or_low": 84.53, "relvol": 3.3, "rules_version": 3, "symbol": "MAHABANK", "trade": null}
+{"atr": 8.67, "date": "2026-12-23", "direction": "UP", "or_high": 393.5, "or_low": 388.65, "relvol": 3.2, "rules_version": 3, "symbol": "HINDPETRO", "trade": null}
+{"atr": 23.2, "date": "2026-12-23", "direction": "DOWN", "or_high": 946.6, "or_low": 935.7, "relvol": 3.2, "rules_version": 3, "symbol": "AUBANK", "trade": null}
