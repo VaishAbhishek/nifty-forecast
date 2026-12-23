@@ -1,0 +1,381 @@
+{
+ "date": "2026-12-24",
+ "generated": "2026-12-23T21:20:00+05:30",
+ "events": [
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "09:15-15:30",
+   "detail": "Last session before Christmas holiday (25 Dec closed, settlement holiday); trading resumes Mon 28 Dec.",
+   "source": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "15:30",
+   "detail": "BSE Sensex weekly options expiry (reported). NSE Nifty/BankNifty/stock monthly Tue 29 Dec; Sensex monthly/Bankex Thu 31 Dec.",
+   "source": "https://myalgomate.com/tools/fno-expiry-calendar"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "before open",
+   "detail": "F&O ban list for 24 Dec not found; 22 Dec ban was AMBUJACEM, BANDHANBNK, KAYNES, MANAPPURAM, SAIL.",
+   "source": "https://www.angelone.in/news/market-updates/nifty-weekly-expiry-today-ambuja-cements-bandhan-bank-and-others-under-f-o-ban-on-december-22-2026"
+  },
+  {
+   "symbol": "RVNL",
+   "type": "board_meeting",
+   "time": "unknown",
+   "detail": "Aggregators list interim-dividend board meeting/dividend on 24 Dec; conflicting, record date not found (reported).",
+   "source": "https://www.cruxal.in/calendar"
+  },
+  {
+   "symbol": "PIIND",
+   "type": "agm",
+   "time": "unknown",
+   "detail": "One-on-one investor meetings with Quantum AMC and Motilal Oswal in Mumbai (Reg 30 filing 21 Dec).",
+   "source": "https://www.kalkine.co.in/article/announcements/pi-industries-nsepiind-who-will-it-meet-on-december-24-2026"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "market hours",
+   "detail": "IPO bidding closes: Sagar Defence Engineering Rs3,409cr mainboard (defence peer read for BEL/BDL/DATAPATTNS), Supreet Chemicals Rs400cr, Krishna Buildspace Rs135cr.",
+   "source": "https://www.angelone.in/news/ipos/upcoming-ipos-this-week-december-21-december-25-2026-in-india-krishna-buildspace-sagar-defence-engineering-and-others"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "~10:30-11:30",
+   "detail": "RBI G-sec auction Rs33,000cr (6.57% 2033 12k, 6.20% 2029 9k, 7.63% 2056 9k, 7.50% SGrB 2056 3k); cut-offs out same day. US10Y ~5% backdrop.",
+   "source": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64231"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "19:00",
+   "detail": "US initial jobless claims (may be moved earlier); US equities close early 23:30 IST; US closed 25 Dec.",
+   "source": "https://vanderbiltreport.com/week-ahead-december-21-27-2026/"
+  },
+  {
+   "symbol": null,
+   "type": "monthly_data",
+   "time": "~17:00, date unclear",
+   "detail": "RBI forex reserves and fortnightly bank credit/deposit (listed for 25 Dec holiday; may shift to 24 or 26 Dec).",
+   "source": "https://www.business-standard.com/amp/economy/news/infrastructure-output-bank-deposit-growth-forex-reserves-december-126122100166_1.html"
+  },
+  {
+   "symbol": null,
+   "type": "monthly_data",
+   "time": "1 Jan",
+   "detail": "December auto sales (MARUTI, M&M, TVSMOTOR, BAJAJ-AUTO, EICHERMOT, HEROMOTOCO, HYUNDAI, TMPV, ASHOKLEY) and GST collections; IIP ~28 Dec (unverified).",
+   "source": "not found"
+  }
+ ],
+ "expectations": [
+  {
+   "symbol": null,
+   "reports": "none",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "alphave results calendar",
+     "url": "https://www.alphave.in/corporate-actions/results",
+     "published": "2026-12-23"
+    }
+   ],
+   "watch": "No F&O company reports on 23 Dec evening or 24 Dec; Q3 FY27 season starts mid-January.",
+   "valuation": "n/a",
+   "analysts": "n/a",
+   "holdings": "n/a",
+   "past_reactions": "n/a"
+  },
+  {
+   "symbol": "HYUNDAI",
+   "reports": "not a results event (board outcome 23 Dec evening)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "MarketScreener consensus",
+     "url": "https://in.marketscreener.com/quote/stock/HYUNDAI-MOTOR-INDIA-LIMIT-176859164/consensus/",
+     "published": "~2026-10-12"
+    }
+   ],
+   "watch": "FY27 guidance 8-10% domestic and export volume growth, EBITDA margin 11-14%, SUV launches, Dec volumes on 1 Jan.",
+   "valuation": "not found",
+   "analysts": "28 analysts, mean BUY, avg target Rs2,318 vs Rs1,833 close (+26%) (Oct data)",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "BEL",
+   "reports": "not a results event (orders 23 Dec 15:34)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Screener",
+     "url": "https://www.screener.in/company/BEL/consolidated/",
+     "published": "2026-12-23"
+    }
+   ],
+   "watch": "Order inflow pace vs FY27 guidance; order book Rs68,717cr at 1 Oct.",
+   "valuation": "P/E 48.7 vs defence peer median 79.6; own 5y avg not found",
+   "analysts": "not found",
+   "holdings": "Sep qtr: promoter 51.14% flat, FII -1.03pp to 16.99%, DII +0.84pp to 21.86%",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "NHPC",
+   "reports": "not a results event (COD 23 Dec 19:19)",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Screener",
+     "url": "https://www.screener.in/company/NHPC/consolidated/",
+     "published": "2026-12-23"
+    }
+   ],
+   "watch": "Commissioning pace of Khavda 600 MW solar and hydro projects.",
+   "valuation": "P/E 17.8 vs peer median 22.4",
+   "analysts": "not found",
+   "holdings": "Sep qtr: promoter 61.39% flat, FII +0.88pp to 13.17%, DII -0.28pp to 14.26%",
+   "past_reactions": "not found"
+  }
+ ],
+ "official": [
+  {
+   "symbol": "BEL",
+   "kind": "tender",
+   "headline": "BEL receives Rs1,035cr of orders since 10 Dec (EW systems incl. 2 Shakti for Navy, comms, tank subsystems, antenna units, EVMs)",
+   "published": "2026-12-23T15:34+05:30",
+   "url": "https://upstox.com/news/market-news/stocks/bharat-electronics-bel-shares-in-focus-as-firm-bags-second-order-this-week-worth-1-035-crore-check-details/article-205559/",
+   "direction_hint": "UP",
+   "size": "Rs1,035cr, ~1.5% of Rs68,717cr order book"
+  },
+  {
+   "symbol": "RELIANCE",
+   "kind": "rating",
+   "headline": "India Ratings reaffirms IND AAA/Stable, IND A1+ on bank loans and CP",
+   "published": "2026-12-22T21:35+05:30",
+   "url": "https://www.marketscreener.com/news/india-ratings-reaffirms-reliance-industries-credit-ratings-ce7959dadb8ff321",
+   "direction_hint": "NONE",
+   "size": "amounts not found"
+  },
+  {
+   "symbol": "ADANIENSOL",
+   "kind": "rating",
+   "headline": "Credit rating filing; agency and action not found (prior India Ratings IND AA+/Stable Aug 2026)",
+   "published": "2026-12-23T18:19+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/ADANITRANS_23122026181850_AESL_-_Credit_Rating_Intimation.pdf",
+   "direction_hint": "NONE",
+   "size": "not found"
+  },
+  {
+   "symbol": "UNIONBANK",
+   "kind": "rating",
+   "headline": "CARE rating filing; likely reaffirmation/new rating on bonds (not confirmed)",
+   "published": "2026-12-23T20:33+05:30",
+   "url": "https://nsearchives.nseindia.in/content/debt/WDM/UNIONBANK_23122026203235_CARE_RATING_23122026.pdf",
+   "direction_hint": "NONE",
+   "size": "not found"
+  },
+  {
+   "symbol": "BSE",
+   "kind": "sebi",
+   "headline": "SEBI board 22 Dec: MII MD tenure cap 8 yrs, PID age 70; AIF 75% consent; vault managers for gold/silver ETFs; FPI disclosure changes; nothing on F&O",
+   "published": "2026-12-22T evening",
+   "url": "https://upstox.com/news/personal-finance/financial-regulations/sebi-board-meeting-market-regulator-sets-75-investor-consent-rule-for-ai-fs-mandates-registered-vault-managers-for-gold-and-silver-et-fs/article-205476/",
+   "direction_hint": "NONE",
+   "size": "governance only; also CDSL, MCX"
+  },
+  {
+   "symbol": "RVNL",
+   "kind": "court",
+   "headline": "GST DRC-07 demand, UP Lucknow; no material impact",
+   "published": "2026-12-22T16:58+05:30",
+   "url": "https://www.kalkine.co.in/article/announcements/rvnl-nservnl-what-is-the-gst-demand-order-filed-against-it-in-december-2026",
+   "direction_hint": "NONE",
+   "size": "Rs3.05cr"
+  },
+  {
+   "symbol": "ADANIENT",
+   "kind": "insider",
+   "headline": "GQG entities sold 2.27% via block deals on 21 Dec (follow-through overhang)",
+   "published": "2026-12-21 evening",
+   "url": "https://www.thehansindia.com/business/gqg-partners-affiliate-sell-227-pc-stake-in-adani-enterprises-for-rs-6702-cr-1154162",
+   "direction_hint": "DOWN",
+   "size": "3.06cr shares, Rs6,702cr at Rs2,183.57"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "HYUNDAI",
+   "category": "management",
+   "headline": "Board outcome: CFO Wangdo Hur exits 31 Dec, Ilsun Yoon CFO and WTD from 1 Jan; quality and Pune plant heads change; CSR company",
+   "published": "2026-12-23T16:24+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/HMILNSE_23122026162318_OutcomeHMIL.pdf",
+   "substance": "Routine Korean-parent rotation of CFO, quality head and Pune production head; no financial items. Single aggregator source, filing not opened.",
+   "expected_vs_actual": "No results; nothing financial expected or delivered.",
+   "context": "Downtrend: -14.9% in 20d, 8% below 200DMA, near 10d support 1,820; long unwinding; up/down vol 0.26; options price 1.16%.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Hold above 1,820 support; break with volume = trend continuation, not news.",
+   "linked": [
+    "MARUTI",
+    "M&M",
+    "TMPV"
+   ]
+  },
+  {
+   "symbol": "BEL",
+   "category": "order",
+   "headline": "Orders worth Rs1,035cr since 10 Dec",
+   "published": "2026-12-23T15:34+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/BEL_23122026153135_Lettersigned.pdf",
+   "substance": "Rs1,035cr orders (EW, comms, tank subsystems, EVMs); second disclosure this week after Rs440cr MoD contract; ~1.5% of order book.",
+   "expected_vs_actual": "Routine fortnightly order flow; in line.",
+   "context": "Uptrend, +7.6% in 20d, just under 10d resistance 430.85; short covering; options price 1.17%.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Open and hold above 430.85 needed; else no news effect.",
+   "linked": [
+    "HAL",
+    "BDL",
+    "DATAPATTNS",
+    "MAZDOCK"
+   ]
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "category": "deal",
+   "headline": "Update: Zydus Hospira Oncology becomes wholly owned (50% bought from Hospira/Pfizer for US$1)",
+   "published": "2026-12-23T19:01+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_1852_WebXMLFile_20261223_190126723.xml",
+   "substance": "Completion on 22 Dec; JV FY26 revenue Rs329.8cr, Ahmedabad SEZ plant suspended after flood; consideration US$1.",
+   "expected_vs_actual": "Announced 21 Dec; completion expected; no new numbers.",
+   "context": "Strong uptrend +11.2% 20d, +10.7% into news, 22% above 200DMA, near resistance 1,357; up/down vol 2.78; options 1.18%.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Trend name near 1,357 resistance; breakout is momentum, not this filing.",
+   "linked": [
+    "SUNPHARMA",
+    "CIPLA",
+    "DRREDDY"
+   ]
+  },
+  {
+   "symbol": "NHPC",
+   "category": "operations",
+   "headline": "COD of first 50 MW of 600 MW Khavda solar from 25 Dec",
+   "published": "2026-12-23T19:19+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/NHPC_23122026191607_STX_COD_1st_part_600MW_Khavda.pdf",
+   "substance": "50 MW of 600 MW commissioned; 550 MW still under construction; tariff not found.",
+   "expected_vs_actual": "Small incremental capacity; expected.",
+   "context": "+1.9% today, short covering, at 200DMA, res 79.75; options 1.23%.",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Follow-through above 77.5 toward 79.75; fade if gap fills.",
+   "linked": [
+    "NTPC",
+    "SJVN"
+   ]
+  },
+  {
+   "symbol": "EICHERMOT",
+   "category": "deal",
+   "headline": "Up to Rs43cr for up to 4.8% of Wickedride (Bounce) EV fleet",
+   "published": "2026-12-23T17:41+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/EICHERMOT_23122026174057_SEBI_DisclosureBounce23122026Signed.pdf",
+   "substance": "Rs43cr minority stake, part of Bounce's US$27m round led by Sofina; immaterial vs Eicher's size.",
+   "expected_vs_actual": "Not expected; immaterial.",
+   "context": "Not in dossier.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No news effect expected.",
+   "linked": [
+    "TVSMOTOR",
+    "BAJAJ-AUTO",
+    "HEROMOTOCO"
+   ]
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "category": "management",
+   "headline": "Norton (UK sub) names ex-Ducati NA head Jason Chinnock CEO from 18 Jan",
+   "published": "2026-12-23T20:25+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/TVSMOTOR_23122026202423_TVSM_NORTON_CEO.pdf",
+   "substance": "Richard Arnold leaves as ED; Norton has 50+ retailers in 10 markets; India and US launches being prepared. No figures.",
+   "expected_vs_actual": "Immaterial.",
+   "context": "-4.9% in 5d, short build-up, near support 4,201.7; options 1.21%.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "Support 4,200 holds or breaks; news irrelevant.",
+   "linked": [
+    "EICHERMOT",
+    "BAJAJ-AUTO"
+   ]
+  },
+  {
+   "symbol": "RELIANCE",
+   "category": "other",
+   "headline": "Network18 becomes direct subsidiary after inter-se promoter transfer of 78.56cr shares",
+   "published": "2026-12-23T20:40+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/kavinavora_23122026203937_SE_23122026.pdf",
+   "substance": "50.94% stake moved from six promoter holdcos to RIL for ~Rs1,998cr (60d VWAP Rs25.44); announced 16 Dec; group holding unchanged.",
+   "expected_vs_actual": "Completion of announced restructuring.",
+   "context": "Not in dossier.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No news effect expected.",
+   "linked": [
+    "JIOFIN"
+   ]
+  },
+  {
+   "symbol": "ADANIENSOL",
+   "category": "rating",
+   "headline": "Credit rating intimation",
+   "published": "2026-12-23T18:19+05:30",
+   "url": "https://nsearchives.nseindia.in/corporate/ADANITRANS_23122026181850_AESL_-_Credit_Rating_Intimation.pdf",
+   "substance": "Agency and action not found.",
+   "expected_vs_actual": "Unknown.",
+   "context": "Downtrend -13.9% 20d, near 10d support 1,217; short build-up today; options 2.49%, high IV vs RV 1.3.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Check filing text; downgrade plus break of 1,217 = DOWN.",
+   "linked": [
+    "ADANIENT",
+    "ADANIGREEN",
+    "ADANIPOWER"
+   ]
+  }
+ ],
+ "regime": "Bounce day 23 Dec: Nifty +0.24% to 25,526 (close at high, ends 2-day fall, still ~-2.8% in Dec); small caps +1.2%, NBFC, realty, auto, PSU banks, cement led; IT -1.3% (TECHM -3.1%) on US chip curbs; FIIs sold Rs2,534cr on 22 Dec, 23 Dec ~flat (reported), DIIs absorbing.",
+ "global": "US 22 Dec: S&P -0.42%, Nasdaq -1.08%, SOX -4.6% (AI-chip export bill, Nvidia); 23 Dec intraday mixed, Nasdaq weak (unverified); PCE/GDP out; US10Y ~5.02%; Brent ~$90.7 after Iran de-escalation remarks; INR 92.85, 6th fall.",
+ "notes": "Check first: (1) GIFT Nifty and US close after PCE, US10Y ~5%, Brent ~$91; (2) 24 Dec F&O ban list (not found tonight); (3) Sensex weekly expiry and pre-holiday thin trade, positions shrink before 3-day break; (4) BEL vs 430.85 resistance after Rs1,035cr orders; (5) IT after Nasdaq/SOX; (6) ADANIENSOL rating filing text not read; (7) RBI Rs33,000cr auction cut-offs. NSE archive PDFs could not be opened; HYUNDAI substance from one aggregator. WAAREEENER/CROMPTON GST orders, UNOMINDA CP, CUB allotment, CANBK Tier II, PNB/OIL/PFC management changes not researched (likely immaterial). No F&O results tomorrow."
+}
