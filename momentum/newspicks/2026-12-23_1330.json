@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-23",
+ "generated": "13:31",
+ "rules_version": "news-1",
+ "run": "1330",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "FORTIS",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "price up, no news",
+   "headline": "Unusual move 12:50 (+1.8% in 35 min, vol pace 3.4x); no filing, no media/broker/block cause found",
+   "news_time": "",
+   "reason_skipped": "No cause found, so not a momentum pick. Now 910 (+3.3%), above VWAP +0.82%, range_pos 0.85, relvol 1.3: strength holding, so no fade trigger"
+  },
+  {
+   "symbol": "CAMS",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "faded",
+   "headline": "10:20 unusual move still has no cause found",
+   "news_time": "",
+   "reason_skipped": "No cause; faded to 732.7 (+1.7%), below VWAP -0.81%, range_pos 0.45; already assessed in earlier runs"
+  },
+  {
+   "symbol": "NBCC",
+   "direction": "NONE",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "weak",
+   "headline": "12:36 order filing appears to repeat Rs 1,867.69 cr Great Nicobar consultancy orders (reported 11:25 IST)",
+   "news_time": "2026-12-23 11:25",
+   "reason_skipped": "Not new; stock 72.49 (+1.6%) below VWAP, range_pos 0.43 despite relvol 5.6"
+  }
+ ]
+}
