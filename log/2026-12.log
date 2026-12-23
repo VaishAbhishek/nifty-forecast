@@ -4974,3 +4974,9 @@
 2026-12-23T09:47:02+05:30 momentum check30: 10 in play, 0 picks
 2026-12-23T09:48:05+05:30 momentum filings: nse_rss ok 224, nse_api ok 6, bse_api FAILED; 1 F&O matched, 1 new, 0 alerted
 2026-12-23T09:50:07+05:30 momentum filings: nse_rss ok 268, nse_api ok 6, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-23T09:52:05+05:30 momentum filings: nse_rss ok 269, nse_api ok 6, bse_api FAILED; 2 F&O matched, 1 new, 0 alerted
+2026-12-23T09:54:05+05:30 momentum filings: nse_rss ok 269, nse_api ok 6, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-23T09:56:05+05:30 momentum filings: nse_rss ok 269, nse_api ok 6, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-23T09:58:05+05:30 momentum filings: nse_rss ok 269, nse_api ok 6, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-23T10:00:06+05:30 momentum filings: nse_rss ok 269, nse_api ok 6, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
+2026-12-23T10:02:02+05:30 momentum filings: nse_rss ok 270, nse_api ok 6, bse_api FAILED; 2 F&O matched, 0 new, 0 alerted
