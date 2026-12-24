@@ -83,7 +83,7 @@ Rules v2 (from 23 Nov 2026): the top 10 stocks at three times their usual volume
 break of the first five minutes' range in the direction of the first move, stop at the other side of the range, exit at
 the close. Rules v1 signals (stop 10% of ATR inside the range) are kept but were mostly cancelled before entry.
 
-243 signals, 169 trades, average -0.06 R, total -10.6 R.
+252 signals, 172 trades, average -0.07 R, total -12.7 R.
 
 ## 09:20 engine trades (rules v3)
 
