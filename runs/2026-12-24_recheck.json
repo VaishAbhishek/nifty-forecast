@@ -1,0 +1,213 @@
+{
+ "f30_high": 25496.25,
+ "f30_low": 25412.65,
+ "f30_range": 83.59999999999854,
+ "last": 25414.25,
+ "levels": {
+  "dist20_pct": -0.27,
+  "hi20": 26150.55,
+  "hi5": 25819.6,
+  "lo20": 25247.85,
+  "lo5": 25247.85,
+  "pdc": 25526.0,
+  "pdh": 25526.0,
+  "pdl": 25312.4,
+  "pivot": 25454.8,
+  "r1": 25597.2,
+  "r2": 25668.4,
+  "s1": 25383.6,
+  "s2": 25241.2
+ },
+ "move_pct": -0.2989354836811462,
+ "move_pts": -76.20000000000073,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "NIFTY 50 dips below 25,500, SENSEX falls 140 points; FMCG, Media, Auto among top sectoral losers"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty, Sensex open flat ahead of Christmas holiday amid subdued activity of FIIs"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Opening Bell: Sensex Falls 134 Points, Nifty 50 Declines 97 Points; Realty Gains While FMCG Slips"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex falls over 200 pts; Nifty slips below 25,500 as Christmas cheer fails to lift D-St. What lies ahead"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "Bosch among 3 stocks closed crossing above VWAP. Do you own any?"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Outlook: Positive Recovery Faces Resistance at 25,700 - Geojit Investments Ltd"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "Eternal among 3 stocks flashing White Marubozu pattern"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": 0.0,
+ "open": 25490.45,
+ "or_high": 25496.25,
+ "or_low": 25418.25,
+ "orb": -1,
+ "p_n": 232,
+ "p_range_morning": 0.202,
+ "p_range_new": 0.065,
+ "range_so_far": 83.59999999999854,
+ "reason": "price has moved 0.30% against the call",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 858.1,
+    "name": "HDFC Bank",
+    "pct": -0.8
+   },
+   {
+    "last": 1230.5,
+    "name": "Reliance",
+    "pct": -0.36
+   },
+   {
+    "last": 1626.8,
+    "name": "ICICI Bank",
+    "pct": -0.32
+   },
+   {
+    "last": 1102.8,
+    "name": "Infosys",
+    "pct": -0.29
+   },
+   {
+    "last": 1953.8,
+    "name": "Bharti Airtel",
+    "pct": -1.82
+   },
+   {
+    "last": 2490.6,
+    "name": "TCS",
+    "pct": -0.38
+   },
+   {
+    "last": 4240.7,
+    "name": "L&T",
+    "pct": -1.04
+   },
+   {
+    "last": 300.65,
+    "name": "ITC",
+    "pct": -1.07
+   },
+   {
+    "last": 1088.4,
+    "name": "SBI",
+    "pct": -0.31
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 62886.2,
+    "name": "Bank",
+    "pct": -0.17
+   },
+   {
+    "last": 28295.05,
+    "name": "Financials",
+    "pct": -0.29
+   },
+   {
+    "last": 32138.0,
+    "name": "IT",
+    "pct": -0.66
+   },
+   {
+    "last": 28147.2,
+    "name": "Auto",
+    "pct": -0.83
+   },
+   {
+    "last": 31499.55,
+    "name": "Pharma",
+    "pct": -0.48
+   },
+   {
+    "last": 11462.7,
+    "name": "Metal",
+    "pct": 0.26
+   },
+   {
+    "last": 48044.5,
+    "name": "FMCG",
+    "pct": -1.12
+   },
+   {
+    "last": 36247.6,
+    "name": "Energy",
+    "pct": 0.11
+   },
+   {
+    "last": 930.2,
+    "name": "Realty",
+    "pct": -0.4
+   }
+  ]
+ },
+ "status": "INVALIDATED",
+ "vix_morning": 12.93,
+ "vix_now": 13.1
+}

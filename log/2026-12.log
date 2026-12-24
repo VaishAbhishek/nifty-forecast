@@ -5252,3 +5252,8 @@
 2026-12-24T09:42:05+05:30 momentum filings: nse_rss ok 255, nse_api ok 11, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
 2026-12-24T09:44:05+05:30 momentum filings: nse_rss ok 256, nse_api ok 12, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
 2026-12-24T09:45:03+05:30 momentum snap 0945: 218 stocks
+2026-12-24T09:46:03+05:30 momentum filings: nse_rss ok 257, nse_api ok 12, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-24T09:46:06+05:30 recheck: INVALIDATED (price has moved 0.30% against the call)
+2026-12-24T09:47:02+05:30 momentum check30: 10 in play, 0 picks
+2026-12-24T09:48:06+05:30 momentum filings: nse_rss ok 301, nse_api ok 12, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
+2026-12-24T09:50:07+05:30 momentum filings: nse_rss ok 301, nse_api ok 12, bse_api FAILED; 1 F&O matched, 0 new, 0 alerted
