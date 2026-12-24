@@ -241,3 +241,12 @@
 {"atr": 4.79, "date": "2026-12-23", "direction": "UP", "or_high": 88.4, "or_low": 84.53, "relvol": 3.3, "rules_version": 3, "symbol": "MAHABANK", "trade": {"entry": 88.4, "entry_i": 0, "exit_i": 379, "r": 0.39, "status": "closed"}}
 {"atr": 8.67, "date": "2026-12-23", "direction": "UP", "or_high": 393.5, "or_low": 388.65, "relvol": 3.2, "rules_version": 3, "symbol": "HINDPETRO", "trade": {"status": "cancelled"}}
 {"atr": 23.2, "date": "2026-12-23", "direction": "DOWN", "or_high": 946.6, "or_low": 935.7, "relvol": 3.2, "rules_version": 3, "symbol": "AUBANK", "trade": {"entry": 935.7, "entry_i": 21, "exit_i": 305, "r": -1.0, "status": "stopped"}}
+{"atr": 105.6, "date": "2026-12-24", "direction": "UP", "or_high": 3135.0, "or_low": 2955.0, "relvol": 278.3, "rules_version": 3, "symbol": "BOSCHLTD", "trade": null}
+{"atr": 31.9, "date": "2026-12-24", "direction": "DOWN", "or_high": 1366.0, "or_low": 1263.1, "relvol": 36.9, "rules_version": 3, "symbol": "UNITDSPR", "trade": null}
+{"atr": 80.7, "date": "2026-12-24", "direction": "DOWN", "or_high": 1950.0, "or_low": 1900.5, "relvol": 7.9, "rules_version": 3, "symbol": "WAAREEENER", "trade": null}
+{"atr": 25.11, "date": "2026-12-24", "direction": "UP", "or_high": 931.95, "or_low": 903.5, "relvol": 7.3, "rules_version": 3, "symbol": "FORTIS", "trade": null}
+{"atr": 1.19, "date": "2026-12-24", "direction": "DOWN", "or_high": 42.6, "or_low": 40.4, "relvol": 6.8, "rules_version": 3, "symbol": "SAGILITY", "trade": null}
+{"atr": 43.9, "date": "2026-12-24", "direction": "DOWN", "or_high": 1628.6, "or_low": 1580.2, "relvol": 6.5, "rules_version": 3, "symbol": "PAYTM", "trade": null}
+{"atr": 71.55, "date": "2026-12-24", "direction": "UP", "or_high": 2104.4, "or_low": 2082.3, "relvol": 5.4, "rules_version": 3, "symbol": "COROMANDEL", "trade": null}
+{"atr": 29.63, "date": "2026-12-24", "direction": "DOWN", "or_high": 711.05, "or_low": 698.65, "relvol": 4.2, "rules_version": 3, "symbol": "PREMIERENE", "trade": null}
+{"atr": 34.6, "date": "2026-12-24", "direction": "DOWN", "or_high": 1065.4, "or_low": 1040.9, "relvol": 3.3, "rules_version": 3, "symbol": "ADANIGREEN", "trade": null}
