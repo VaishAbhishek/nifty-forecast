@@ -1,0 +1,394 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-24T21:02:36+05:30",
+ "events": [
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "09:15",
+   "detail": "First session after 3-day Christmas break (NSE shut Fri 25 Dec); prices Thu/Fri US sessions and weekend news.",
+   "source": "https://www.kotakneo.com/news/market-news/stock-market-holiday-2026-nse-bse-closed-on-december-25-for-christmas-december-trading-schedule/"
+  },
+  {
+   "symbol": null,
+   "type": "results",
+   "time": "unknown",
+   "detail": "No F&O company results listed 26-29 Dec (Q3 FY27 season starts mid-Jan). KOTAKBANK board 23 Jan, ANGELONE 14 Jan (filed 24 Dec).",
+   "source": "https://trendlyne.com/equity/calendar-v1/upcoming-board-meetings/"
+  },
+  {
+   "symbol": null,
+   "type": "expiry",
+   "time": "Tue 29 Dec 15:30",
+   "detail": "NSE December monthly expiry (Nifty, BankNifty, FinNifty, Midcap, stock F&O) Tue 29 Dec; BSE Sensex/Bankex monthly Thu 31 Dec. Rollover week: 28 Dec is expiry-minus-1 (reported).",
+   "source": "https://dhan.co/blog/news/upcoming-f-and-o-expiry-dec-26/"
+  },
+  {
+   "symbol": "POLYCAB",
+   "type": "index_change",
+   "time": "after 29 Dec",
+   "detail": "POLYCAB and INOXWIND exit F&O after Dec expiry (no Jan contracts, no roll); 7 stocks (Groww, Lenskart, Lloyds Metals, Wockhardt, HBL, TD Power, Cupid) added 30 Dec (reported, NSE circular 9 Dec).",
+   "source": "https://www.multibagg.ai/market-pulse/articles/nse-adds-seven-fo-stocks-cmxhi9ptf000q2gph838j2s1b"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "before open",
+   "detail": "F&O ban list for 28 Dec not found. 24 Dec ban: SAIL, BANDHANBNK, AMBUJACEM, MANAPPURAM, KAYNES; APLAPOLLO 91% likely entrant; watch LICHSGFIN, PATANJALI, IDEA, CROMPTON.",
+   "source": "https://www.quantsapp.com/fo-ban-list"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "Jan series",
+   "detail": "Jan-series lot size changes (e.g. HDFCBANK 650->750, INFY 400->500, ITC 1725->1975, IDEA 71475->36125, BHEL 2625->1250) affect rollover math (reported).",
+   "source": "https://tradesmartonline.in/blog/fo-lot-size-change-january-2027/"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "~16:00 (after close)",
+   "detail": "India November IIP (MoSPI calendar; time reported). Index of Services Production 29 Dec.",
+   "source": "https://www.mospi.gov.in/uploads/documents/releaseCalender/1793948871564-ARC%202026-27%20updated%20till%20October%202026.pdf"
+  },
+  {
+   "symbol": null,
+   "type": "macro",
+   "time": "19:00 / 21:00",
+   "detail": "US Nov advance goods trade balance 19:00 IST; Dallas Fed manufacturing 21:00 IST (reported).",
+   "source": "https://investrade.com/weekly-event-calendar-12-27-2026-12-31-2026/"
+  },
+  {
+   "symbol": null,
+   "type": "other",
+   "time": "market hours",
+   "detail": "IPO allotment: Sagar Defence (Rs3,409cr, only 0.25x subscribed by 23 Dec, defence read for BEL/BDL/DATAPATTNS), Supreet Chemicals, Krishna Buildspace; Sagar lists BSE 30 Dec. Transline Technologies Rs429cr IPO opens.",
+   "source": "https://www.indmoney.com/ipo/sagar-defence-engineering-ltd-ipo"
+  },
+  {
+   "symbol": "RVNL",
+   "type": "ex_date",
+   "time": "31 Dec record",
+   "detail": "Re1 interim dividend, record date 31 Dec (ex 31 Dec under T+1), pay by 22 Jan.",
+   "source": "https://nsearchives.nseindia.in/corporate/xbrl/OUTCOME_17412_WebXMLFile_20261224_172440163.xml"
+  },
+  {
+   "symbol": null,
+   "type": "index_change",
+   "time": "31 Dec close",
+   "detail": "Scheduled rebalances of Nifty strategy/thematic indices (Alpha 50, High Beta 50, Low Vol 50, ESG, Value 20 etc.); constituent changes not checked.",
+   "source": "https://www.niftyindices.com/resources/index-rebalancing-schedule"
+  },
+  {
+   "symbol": null,
+   "type": "monthly_data",
+   "time": "1 Jan",
+   "detail": "December auto sales (MARUTI, M&M, TMPV, BAJAJ-AUTO, HEROMOTOCO, TVSMOTOR, EICHERMOT, ASHOKLEY, HYUNDAI); GST collections ~17:00; mfg PMI 4 Jan 10:30.",
+   "source": "https://indiamacroindicators.co.in/india-economic-calendar"
+  }
+ ],
+ "expectations": [
+  {
+   "symbol": "SBILIFE",
+   "reports": "reported TODAY evening",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "stockanalysis.com",
+     "url": "https://stockanalysis.com/quote/nse/SBILIFE/",
+     "published": "retrieved 2026-12-24"
+    },
+    {
+     "name": "AIR News (Goldman)",
+     "url": "https://www.airnews.in/articles/77df441a4c-goldman-sachs-flags-66-6-upside-in-sbi-life-targets-2-955-amid-vnb-surge",
+     "published": "2026-12-15"
+    }
+   ],
+   "watch": "Not a results item: cyber-event filing; follow-up on whether customer data was affected.",
+   "valuation": "Trailing P/E 65.7, forward 55.6; 5-yr average not found",
+   "analysts": "34 analysts Strong Buy, avg target Rs2,261 vs ~Rs1,738 (+30%); Goldman Buy Rs2,955",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "KAYNES",
+   "reports": "reported TODAY evening",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Trendlyne",
+     "url": "https://trendlyne.com/equity/1124672/KAYNES/kaynes-technology-india-ltd/",
+     "published": "retrieved 2026-12-24"
+    }
+   ],
+   "watch": "PCB plant readiness was a flagged driver; rollout Q4 FY27; no capacity/capex given.",
+   "valuation": "P/E TTM 67.3, high in industry; 5-yr average not found",
+   "analysts": "22 analysts, consensus Hold; ICICI Direct Hold Rs3,100, MOSL Buy Rs3,820 (Nov) vs Rs2,694",
+   "holdings": "Sep qtr: promoter -0.15pp to 53.31%, FII +0.26pp to 6.08%, MF -0.11pp to 10.39%",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "reports": "reported TODAY evening",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "Trendlyne",
+     "url": "https://trendlyne.com/research-reports/stock/1430/TVSMOTOR/tvs-motor-company-ltd/",
+     "published": "retrieved 2026-12-24"
+    }
+   ],
+   "watch": "STPL completion was flagged 28 Oct; next real catalyst is Dec sales on 1 Jan.",
+   "valuation": "Trailing P/E 55.2, forward 38.8 (stale Oct copy); 5-yr average not found",
+   "analysts": "Avg target Rs4,490-4,695 (conflicting) vs Rs4,282.5; Emkay Buy 5,600, Anand Rathi Buy 5,050",
+   "holdings": "not found",
+   "past_reactions": "not found"
+  },
+  {
+   "symbol": "JUBLFOOD",
+   "reports": "reported TODAY evening",
+   "consensus": {
+    "revenue": null,
+    "ebitda": null,
+    "ebitda_margin": null,
+    "pat": null,
+    "unit": "Rs crore"
+   },
+   "sources": [
+    {
+     "name": "screener.in",
+     "url": "https://www.screener.in/company/JUBLFOOD/consolidated/",
+     "published": "retrieved 2026-12-24"
+    }
+   ],
+   "watch": "Internal Dutch subsidiary merger, no consideration; overhang remains Dunkin' India exit by end-2026.",
+   "valuation": "P/E 70.5; peer P/Es distorted; 5-yr average not found",
+   "analysts": "not found",
+   "holdings": "Sep qtr: promoter flat 40.27%, FII -0.04pp to 13.28%, DII +0.74pp to 40.33%",
+   "past_reactions": "not found"
+  }
+ ],
+ "official": [
+  {
+   "symbol": "SBIN",
+   "kind": "other",
+   "headline": "SBI raises Rs10,000cr 10-yr infra bonds at 7.86% (base 5,000cr, 74 bids Rs11,219cr)",
+   "published": "2026-12-24 17:00",
+   "url": "https://nsearchives.nseindia.in/corporate/SBIN1_24122026170010_BSE_NSE_Press_Release_LTB_24122026_dsc.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs10,000cr; coupon ~63bp above Nov-2024 issue (7.23%)"
+  },
+  {
+   "symbol": "INDIANB",
+   "kind": "other",
+   "headline": "Indian Bank allots Rs5,000cr long-term infra bonds at 7.98%",
+   "published": "2026-12-24 18:31",
+   "url": "https://www.sahi.com/news/indian-bank-raises-5-000-crore-via-7-98-long-term-infrastructure-bonds",
+   "direction_hint": "NONE",
+   "size": "Rs5,000cr"
+  },
+  {
+   "symbol": "BRITANNIA",
+   "kind": "court",
+   "headline": "Income-tax s.270A penalty Rs2.93cr (capital gains computation); will appeal",
+   "published": "2026-12-24 18:37",
+   "url": "https://nsearchives.nseindia.in/corporate/BRITANNIA1_24122026183558_Intimation_signed.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs2.93cr"
+  },
+  {
+   "symbol": "DRREDDY",
+   "kind": "court",
+   "headline": "TNGST s.73 penalty Rs13.6 lakh FY23",
+   "published": "2026-12-24 18:41",
+   "url": "https://nsearchives.nseindia.in/corporate/DRREDDY_24122026184042_SE_GST_Penalty_signed.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs0.14cr"
+  },
+  {
+   "symbol": "IDEA",
+   "kind": "court",
+   "headline": "CGST s.73 penalty Rs24.6 lakh FY23 (Noida/Meerut)",
+   "published": "2026-12-24 19:19",
+   "url": "https://nsearchives.nseindia.in/corporate/IDEA_24122026191916_SEIntimationGSTPenalty24122026Signed.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs0.25cr"
+  },
+  {
+   "symbol": "INDIGO",
+   "kind": "court",
+   "headline": "UP State Tax ITC denial FY23, penalty Rs49 lakh; will appeal",
+   "published": "2026-12-24 18:02",
+   "url": "https://nsearchives.nseindia.in/corporate/Indigo1_24122026180228_SE_Disclosure_24122026.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs0.49cr penalty"
+  },
+  {
+   "symbol": "UNIONBANK",
+   "kind": "sebi",
+   "headline": "RBI penalty Rs3.74 lakh for currency-chest deficiencies",
+   "published": "2026-12-24 20:27",
+   "url": "https://nsearchives.nseindia.in/corporate/UNIONBANK_24122026202656_RBI__PENALTY_24122026.pdf",
+   "direction_hint": "NONE",
+   "size": "Rs0.04cr"
+  },
+  {
+   "symbol": "RVNL",
+   "kind": "tender",
+   "headline": "CCEA approves two Odisha coal-belt rail lines under PPP (Rs11,220cr, 163 km) and Hyderabad-Vijayawada NH-65 six-laning (Rs10,287cr); no company named",
+   "published": "2026-12-24 ~19:20",
+   "url": "https://www.aninews.in/news/national/politics/cabinet-approves-two-new-railway-lines-in-odisha-under-ppp-model-increasing-existing-indian-railways-network-by-163-km20261224192009/",
+   "direction_hint": "NONE",
+   "size": "Rs21,507cr projects; awards not yet made"
+  },
+  {
+   "symbol": "BEL",
+   "kind": "tender",
+   "headline": "BEL orders Rs1,035cr since 10 Dec (filed 23 Dec; already traded 24 Dec, BEL among top Nifty losers)",
+   "published": "2026-12-23",
+   "url": "https://www.business-standard.com/companies/news/bel-bags-fresh-orders-worth-1-035-crore-since-december-10-disclosure-126122400859_1.html",
+   "direction_hint": "NONE",
+   "size": "Rs1,035cr"
+  }
+ ],
+ "evening": [
+  {
+   "symbol": "SBILIFE",
+   "category": "operations",
+   "headline": "Suspected security event: abnormal request volume on one internet-facing app",
+   "published": "2026-12-24 20:45",
+   "url": "https://nsearchives.nseindia.in/corporate/SBILIFE_24122026202725_sesbilifeincidentintimationsigned.pdf",
+   "substance": "Few IPs blocked, traffic normal, IR retainer engaged; data impact 'being assessed'; operations unaffected; update promised. Looks like bot/DDoS traffic, no breach confirmed.",
+   "expected_vs_actual": "Unexpected; no prior signal. Sector cyber-threat coverage 21 Dec.",
+   "context": "Close ~1,738 (24 Dec), near 20d low 1,740.6, -18% from 52w high, -4.4% over 20d; dossier lacks options data.",
+   "surprise": "low",
+   "direction_hint": "DOWN",
+   "watch_at_open": "Gap below ~1,730 on volume or any weekend breach follow-up = DOWN; flat open = ignore.",
+   "linked": [
+    "SBIN",
+    "HDFCLIFE",
+    "ICICILIFE",
+    "LICI"
+   ]
+  },
+  {
+   "symbol": "KAYNES",
+   "category": "operations",
+   "headline": "Kaynes Circuits PCB plant ready to start production",
+   "published": "2026-12-24 19:21",
+   "url": "https://nsearchives.nseindia.in/corporate/KAYNESTECH_24122026192041_PressreleasePlant.pdf",
+   "substance": "Mysuru PCB plant: double-sided, multilayer up to 40 layers, HDI; commercial rollout Q4 FY27; no capacity, capex or customers stated.",
+   "expected_vs_actual": "Flagged milestone delivered on plan; no numbers to beat.",
+   "context": "Downtrend, -21% vs 200d, +4.1% on 24 Dec; 5d short covering (OI -44%); options price 2.8%/day; in F&O ban (83.7% MWPL 24 Dec).",
+   "surprise": "low",
+   "direction_hint": "UP",
+   "watch_at_open": "Hold above 2,770 resistance confirms; fade back below 2,694 rejects.",
+   "linked": [
+    "DIXON",
+    "SYRMA",
+    "PGEL",
+    "AMBER",
+    "CGPOWER"
+   ]
+  },
+  {
+   "symbol": "SBIN",
+   "category": "fundraise",
+   "headline": "Rs10,000cr 10-yr infra bonds at 7.86%, >2x base demand",
+   "published": "2026-12-24 17:00",
+   "url": "https://nsearchives.nseindia.in/corporate/SBIN1_24122026170010_BSE_NSE_Press_Release_LTB_24122026_dsc.pdf",
+   "substance": "Rs10,000cr raised vs Rs5,000cr base, 74 bids Rs11,219cr; coupon 7.86% vs 7.23% in Nov 2024. Director/KMP change names not found.",
+   "expected_vs_actual": "Issue pre-flagged; size as planned; coupon higher signals costlier funding.",
+   "context": "Mixed trend, +5% vs 200d, -3.6% into news 10d; 5d short covering; options 0.9%/day.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No read; SBILIFE cyber headline is the only SBI-group risk.",
+   "linked": [
+    "INDIANB",
+    "CANBK",
+    "BANKBARODA",
+    "UNIONBANK"
+   ]
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "category": "deal",
+   "headline": "Completes 100% acquisition of STPL Trading and Services",
+   "published": "2026-12-24 16:33",
+   "url": "https://nsearchives.nseindia.in/corporate/TVSMOTOR_24122026163243_TVSMNSEBSE_SD.pdf",
+   "substance": "18.89cr shares, completed 15:45 IST 24 Dec; first disclosed 28 Oct; consideration not stated.",
+   "expected_vs_actual": "Completion of a pre-announced small deal.",
+   "context": "Mixed, +9% vs 200d; 5d long unwinding (OI -38%); options 1.6%/day.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No read; Dec sales 1 Jan matter more.",
+   "linked": []
+  },
+  {
+   "symbol": "JUBLFOOD",
+   "category": "deal",
+   "headline": "Fides and Fidesrus merge into DP Eurasia B.V. (internal)",
+   "published": "2026-12-24 15:34",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/REG30_Restructuring_3061_WebXMLFile_20261224_153412819.xml",
+   "substance": "No shares, no cash; appointed date 1 Jan 2027; DP Eurasia 798 Domino's + 199 COFFY stores (Sep 2026).",
+   "expected_vs_actual": "Housekeeping; nothing expected.",
+   "context": "Downtrend, -7% vs 200d; 5d long unwinding; near 401 support; options 1.5%/day.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No read.",
+   "linked": []
+  },
+  {
+   "symbol": "RVNL",
+   "category": "dividend",
+   "headline": "Re1 interim dividend, record date 31 Dec",
+   "published": "2026-12-24 17:24",
+   "url": "https://nsearchives.nseindia.in/corporate/xbrl/OUTCOME_17412_WebXMLFile_20261224_172440163.xml",
+   "substance": "Re1/share (~0.5% yield at Rs184); pay by 22 Jan. Plus CCEA rail approvals Rs11,220cr (no company named).",
+   "expected_vs_actual": "Dividend meeting pre-announced; amount unknown in advance.",
+   "context": "Downtrend, -20% vs 200d, near 52w low 176.8; 5d long unwinding; options 1.9%/day.",
+   "surprise": "low",
+   "direction_hint": "NONE",
+   "watch_at_open": "Only matters if rail PSUs gap up together on cabinet news.",
+   "linked": [
+    "IRFC",
+    "IRCTC"
+   ]
+  },
+  {
+   "symbol": "BRITANNIA",
+   "category": "regulatory",
+   "headline": "IT penalty Rs2.93cr; will appeal",
+   "published": "2026-12-24 18:37",
+   "url": "https://nsearchives.nseindia.in/corporate/BRITANNIA1_24122026183558_Intimation_signed.pdf",
+   "substance": "s.270A penalty Rs2.93cr on capital-gains computation; no material impact per company.",
+   "expected_vs_actual": "Immaterial against market cap.",
+   "context": "Mixed, -9% vs 200d, 5d long unwinding (OI -57%); FMCG -2% on 24 Dec.",
+   "surprise": "none",
+   "direction_hint": "NONE",
+   "watch_at_open": "No read.",
+   "linked": []
+  }
+ ],
+ "regime": "Risk-off week: Nifty -1.7% over 21-24 Dec (25,280, -0.96% on 24 Dec); FII sold ~Rs13,800cr, DII bought ~Rs13,400cr; PSU banks hit on 21 Dec (FDI bill delay); IT, FMCG and realty led the 24 Dec fall; defence soft.",
+ "global": "US up mid-session 24 Dec (S&P +0.6%, Nasdaq +0.8% at 20:39 IST, early close); US10Y 5.03%; Brent ~$90.6; INR 92.93; core PCE 3.4% feeds Jan Fed-hike talk.",
+ "notes": "Check first: (1) GIFT Nifty after US Thu/Fri sessions and any weekend Iran/US-China headlines; (2) 28 Dec F&O ban list (not found); KAYNES likely still in ban; (3) expiry-minus-1 rollover: POLYCAB/INOXWIND cannot roll; (4) SBILIFE open vs 1,730 and any follow-up disclosure; (5) IIP after close. Agents could not find past results-day moves or 5-yr multiples; holdings found only for KAYNES and JUBLFOOD. Director-change details for SBIN/UNIONBANK, EICHERMOT agreement, UNOMINDA CP, WAAREEENER 24-Dec order and ICICIBANK allotment not read (likely immaterial). India VIX 12.57 unverified. No F&O results on 28 Dec."
+}
