@@ -1,0 +1,86 @@
+{
+ "date": "2026-12-24",
+ "generated": "14:32",
+ "rules_version": "news-1",
+ "run": "1430",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "HYUNDAI",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "n/a",
+   "headline": "Board approves a to-be-incorporated wholly owned Section 8 CSR company, investment Rs 5,000",
+   "news_time": "2026-12-24 13:33",
+   "reason_skipped": "CSR non-profit, not a business acquisition; immaterial. Stock -0.96%, relvol 0.5."
+  },
+  {
+   "symbol": "MANKIND",
+   "direction": "NONE",
+   "news_type": "results",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "n/a",
+   "headline": "Board meeting 21-Jan-2027 for Q3 results",
+   "news_time": "2026-12-24 13:30",
+   "reason_skipped": "Routine date intimation."
+  },
+  {
+   "symbol": "INDIGO",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "price weak: -1.56%, below VWAP, range_pos 0.09, relvol 2.0",
+   "headline": "Unusual drop 12:50-13:30 (-2.5% in 40 min, 3.2x volume) with no filing",
+   "news_time": "2026-12-24 13:30",
+   "reason_skipped": "No cause found (market-hours search); a move without news is never a momentum pick. Brent easing today, so crude does not explain it; likely profit-taking in a -1% market (inference)."
+  },
+  {
+   "symbol": "UJJIVANSFB",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "+4.5%, above VWAP, range_pos 0.94, relvol 1.1",
+   "headline": "Unusual rise by 13:10 (3.3x volume) with no filing",
+   "news_time": "2026-12-24 13:10",
+   "reason_skipped": "No cause found (market-hours search); a move without news is never a momentum pick."
+  },
+  {
+   "symbol": "YESBANK",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "+6.88%, relvol 6.9",
+   "headline": "Unusual rise, no new cause today",
+   "news_time": "2026-12-24 12:35",
+   "reason_skipped": "No cause found (market-hours search); a move without news is never a momentum pick. Fourth check."
+  },
+  {
+   "symbol": "BEL",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "-3.6%, range_pos 0.01",
+   "headline": "Unusual fall with no filing; latest news (Rs 1,035 cr orders, 22 Dec) positive",
+   "news_time": "2026-12-24 11:55",
+   "reason_skipped": "No cause found (market-hours search); a move without news is never a momentum pick."
+  },
+  {
+   "symbol": "LICHSGFIN",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "n/a",
+   "agreement": "+5.64%, range_pos 0.98, relvol 2.6",
+   "headline": "Unusual rise with no filing",
+   "news_time": "2026-12-24 10:35",
+   "reason_skipped": "No cause found (market-hours search); a move without news is never a momentum pick."
+  }
+ ]
+}
