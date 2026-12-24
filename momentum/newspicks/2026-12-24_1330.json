@@ -1,0 +1,64 @@
+{
+ "date": "2026-12-24",
+ "generated": "13:34",
+ "rules_version": "news-1",
+ "run": "1330",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "YESBANK",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no cause",
+   "headline": "Unusual move flagged 12:35: +8.1% on the day, relvol 7.7x, above VWAP, range_pos 0.85; no filing or same-day news found",
+   "news_time": "none found",
+   "reason_skipped": "No cause found (only old SMBC stake and AT1 items); a move without news is never a momentum pick. +8.1% is 2.8 ATR, so it is a fade candidate if it slips below VWAP 19.56."
+  },
+  {
+   "symbol": "BEL",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no cause",
+   "headline": "Still falling, -2.55%, at the day's low 413.1 (range_pos 0.0), futures OI +8.8%; no same-day cause found",
+   "news_time": "none found",
+   "reason_skipped": "Cause still unknown; the 22 Dec order news was positive. No pick."
+  },
+  {
+   "symbol": "LICHSGFIN",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "no cause",
+   "headline": "+3.8%, above the 200-EMA (Upstox 13:01 IST, technical only); no fundamental cause",
+   "news_time": "none found",
+   "reason_skipped": "No cause found on the third check. No pick."
+  },
+  {
+   "symbol": "ICICILIFE",
+   "direction": "NONE",
+   "news_type": "results",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "n/a",
+   "headline": "Board meeting on 13-Jan-2027 for the Q3 results",
+   "news_time": "2026-12-24 12:5x IST",
+   "reason_skipped": "Routine date intimation, not material."
+  },
+  {
+   "symbol": "UNITDSPR",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "rebounding",
+   "headline": "Fell up to 8% to near its 52-week low after the RCB sale (BS live blog 12:30 IST); now -4.0%, above VWAP, range_pos 0.7",
+   "news_time": "2026-12-24 12:30 IST",
+   "reason_skipped": "The sale is days old, not fresh news; the price has recovered off the low, so there is no confirmed direction."
+  }
+ ]
+}
