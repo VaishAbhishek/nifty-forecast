@@ -107,7 +107,7 @@
   "matched": 0,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-25T09:32:05+05:30"
+  "ts": "2026-12-25T09:44:05+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
@@ -183,7 +183,7 @@
   "code": "fd355ef3ee",
   "ok": true,
   "skipped": "NSE holiday (Upstox)",
-  "ts": "2026-12-25T09:30:31+05:30"
+  "ts": "2026-12-25T09:45:01+05:30"
  },
  "momentum_unusual": {
   "checks": [
@@ -195,7 +195,7 @@
   ],
   "code": "fd355ef3ee",
   "ok": true,
-  "ts": "2026-12-25T09:30:07+05:30"
+  "ts": "2026-12-25T09:45:02+05:30"
  },
  "morning": {
   "checks": [],
