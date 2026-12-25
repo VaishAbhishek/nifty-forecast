@@ -28,14 +28,14 @@
  "momentum_dossier": {
   "checks": [
    {
-    "detail": "2040: 20 stocks, 0 errors",
+    "detail": "0930: 13 stocks, 0 errors",
     "name": "stocks",
     "ok": true
    }
   ],
   "code": "fd355ef3ee",
   "ok": true,
-  "ts": "2026-12-24T20:40:17+05:30"
+  "ts": "2026-12-25T09:31:11+05:30"
  },
  "momentum_eod": {
   "checks": [
@@ -107,7 +107,7 @@
   "matched": 0,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-25T09:24:05+05:30"
+  "ts": "2026-12-25T09:30:07+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
@@ -179,16 +179,11 @@
   "ts": "2026-11-29T21:15:25+05:30"
  },
  "momentum_snap": {
-  "checks": [
-   {
-    "detail": "1430: 218 stocks, 11 indices",
-    "name": "quotes",
-    "ok": true
-   }
-  ],
+  "checks": [],
   "code": "fd355ef3ee",
   "ok": true,
-  "ts": "2026-12-24T14:30:32+05:30"
+  "skipped": "NSE holiday (Upstox)",
+  "ts": "2026-12-25T09:30:31+05:30"
  },
  "momentum_unusual": {
   "checks": [
@@ -200,7 +195,7 @@
   ],
   "code": "fd355ef3ee",
   "ok": true,
-  "ts": "2026-12-24T15:25:06+05:30"
+  "ts": "2026-12-25T09:30:07+05:30"
  },
  "morning": {
   "checks": [],
