@@ -5660,3 +5660,4 @@
 2026-12-25T13:30:07+05:30 momentum filings: nse_rss ok 360, nse_api ok 92, bse_api FAILED; 12 F&O matched, 0 new, 0 alerted
 2026-12-25T13:30:31+05:30 momentum snap: skipped, NSE holiday (Upstox)
 2026-12-25T13:31:15+05:30 momentum dossier 1330: 17 stocks, 0 errors
+2026-12-25T13:32:05+05:30 momentum filings: nse_rss ok 361, nse_api ok 93, bse_api FAILED; 12 F&O matched, 0 new, 0 alerted
