@@ -23,14 +23,14 @@
  "momentum_dossier": {
   "checks": [
    {
-    "detail": "1130: 15 stocks, 0 errors",
+    "detail": "1230: 16 stocks, 0 errors",
     "name": "stocks",
     "ok": true
    }
   ],
   "code": "fd355ef3ee",
   "ok": true,
-  "ts": "2026-12-25T11:31:13+05:30"
+  "ts": "2026-12-25T12:31:13+05:30"
  },
  "momentum_eod": {
   "checks": [
@@ -83,12 +83,12 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "268 items",
+    "detail": "308 items",
     "name": "nse_rss",
     "ok": true
    },
    {
-    "detail": "47 items",
+    "detail": "65 items",
     "name": "nse_api",
     "ok": true
    },
@@ -99,17 +99,17 @@
    }
   ],
   "code": "fd355ef3ee",
-  "matched": 3,
+  "matched": 8,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-25T11:58:03+05:30"
+  "ts": "2026-12-25T12:30:06+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
   "code": "fd355ef3ee",
   "ok": true,
   "skipped": "NSE holiday (Upstox)",
-  "ts": "2026-12-25T10:30:03+05:30"
+  "ts": "2026-12-25T12:00:03+05:30"
  },
  "momentum_preopen": {
   "checks": [],
@@ -178,7 +178,7 @@
   "code": "fd355ef3ee",
   "ok": true,
   "skipped": "NSE holiday (Upstox)",
-  "ts": "2026-12-25T11:30:31+05:30"
+  "ts": "2026-12-25T12:30:31+05:30"
  },
  "momentum_unusual": {
   "checks": [
@@ -190,7 +190,7 @@
   ],
   "code": "fd355ef3ee",
   "ok": true,
-  "ts": "2026-12-25T11:55:06+05:30"
+  "ts": "2026-12-25T12:30:06+05:30"
  },
  "morning": {
   "checks": [],
