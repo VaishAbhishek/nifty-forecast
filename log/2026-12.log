@@ -5513,3 +5513,9 @@
 2026-12-25T09:07:21+05:30 momentum preopen: skipped, NSE holiday (Upstox)
 2026-12-25T09:08:05+05:30 momentum filings: nse_rss ok 190, nse_api ok 6, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
 2026-12-25T09:10:06+05:30 momentum filings: nse_rss ok 190, nse_api ok 6, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-25T09:12:05+05:30 momentum filings: nse_rss ok 191, nse_api ok 7, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-25T09:14:05+05:30 momentum filings: nse_rss ok 191, nse_api ok 7, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-25T09:16:01+05:30 morning: skipped, NSE holiday (Upstox)
+2026-12-25T09:16:02+05:30 momentum filings: nse_rss ok 191, nse_api ok 7, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-25T09:18:05+05:30 momentum filings: nse_rss ok 191, nse_api ok 7, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-25T09:20:06+05:30 momentum filings: nse_rss ok 191, nse_api ok 7, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
