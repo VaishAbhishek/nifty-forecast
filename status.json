@@ -83,7 +83,7 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "394 items",
+    "detail": "396 items",
     "name": "nse_rss",
     "ok": true
    },
@@ -100,9 +100,9 @@
   ],
   "code": "fd355ef3ee",
   "matched": 15,
-  "new": 1,
+  "new": 0,
   "ok": true,
-  "ts": "2026-12-25T14:30:06+05:30"
+  "ts": "2026-12-25T14:32:05+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
