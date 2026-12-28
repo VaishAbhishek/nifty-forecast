@@ -250,3 +250,13 @@
 {"atr": 71.55, "date": "2026-12-24", "direction": "UP", "or_high": 2104.4, "or_low": 2082.3, "relvol": 5.4, "rules_version": 3, "symbol": "COROMANDEL", "trade": {"entry": 2104.4, "entry_i": 0, "exit_i": 99, "r": -1.0, "status": "stopped"}}
 {"atr": 29.63, "date": "2026-12-24", "direction": "DOWN", "or_high": 711.05, "or_low": 698.65, "relvol": 4.2, "rules_version": 3, "symbol": "PREMIERENE", "trade": {"entry": 698.65, "entry_i": 0, "exit_i": 19, "r": -1.0, "status": "stopped"}}
 {"atr": 34.6, "date": "2026-12-24", "direction": "DOWN", "or_high": 1065.4, "or_low": 1040.9, "relvol": 3.3, "rules_version": 3, "symbol": "ADANIGREEN", "trade": {"status": "cancelled"}}
+{"atr": 131.23, "date": "2026-12-28", "direction": "DOWN", "or_high": 2860.0, "or_low": 2795.0, "relvol": 93.8, "rules_version": 3, "symbol": "BOSCHLTD", "trade": null}
+{"atr": 0.64, "date": "2026-12-28", "direction": "DOWN", "or_high": 20.78, "or_low": 19.75, "relvol": 22.4, "rules_version": 3, "symbol": "YESBANK", "trade": null}
+{"atr": 19.49, "date": "2026-12-28", "direction": "DOWN", "or_high": 557.85, "or_low": 540.0, "relvol": 10.7, "rules_version": 3, "symbol": "PGEL", "trade": null}
+{"atr": 12.93, "date": "2026-12-28", "direction": "DOWN", "or_high": 412.5, "or_low": 409.1, "relvol": 9.4, "rules_version": 3, "symbol": "JUBLFOOD", "trade": null}
+{"atr": 37.57, "date": "2026-12-28", "direction": "UP", "or_high": 1348.0, "or_low": 1302.0, "relvol": 7.3, "rules_version": 3, "symbol": "DRREDDY", "trade": null}
+{"atr": 58.46, "date": "2026-12-28", "direction": "DOWN", "or_high": 1865.0, "or_low": 1841.9, "relvol": 5.1, "rules_version": 3, "symbol": "BHARATFORG", "trade": null}
+{"atr": 82.93, "date": "2026-12-28", "direction": "UP", "or_high": 1949.0, "or_low": 1923.5, "relvol": 4.0, "rules_version": 3, "symbol": "WAAREEENER", "trade": null}
+{"atr": 35.89, "date": "2026-12-28", "direction": "DOWN", "or_high": 1177.3, "or_low": 1150.8, "relvol": 3.5, "rules_version": 3, "symbol": "NAUKRI", "trade": null}
+{"atr": 40.56, "date": "2026-12-28", "direction": "DOWN", "or_high": 1334.4, "or_low": 1322.1, "relvol": 3.5, "rules_version": 3, "symbol": "UNITDSPR", "trade": null}
+{"atr": 6.35, "date": "2026-12-28", "direction": "DOWN", "or_high": 158.98, "or_low": 154.68, "relvol": 3.4, "rules_version": 3, "symbol": "BANKINDIA", "trade": null}
