@@ -1,0 +1,187 @@
+{
+ "date": "2026-12-28",
+ "generated": "09:46",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Mildly risk-off: GIFT premium faded, Nifty -0.2%, VIX +6%, FII selling; no oil spike"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "YESBANK",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Nikkei: SMBC eyes 51% via open offer; board meets 30 Dec on equity raise",
+   "news_time": "2026-12-27 17:26",
+   "reason_skipped": "Plan first reported 24-25 Dec; +12% run-up; fading below VWAP"
+  },
+  {
+   "symbol": "BHARATFORG",
+   "direction": "UP",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Consortium formally L1 for AMCA prototypes; ~Rs15,000cr programme reported",
+   "news_time": "2026-12-25 12:00",
+   "reason_skipped": "L1 known since 8 Dec; +1% equals options-priced move"
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "direction": "UP",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "AMCA consortium L1 (20% SPV stake reported)",
+   "news_time": "2026-12-25 23:06",
+   "reason_skipped": "+20% in 1M; gap fully faded below VWAP"
+  },
+  {
+   "symbol": "DRREDDY",
+   "direction": "DOWN",
+   "news_type": "management",
+   "surprise": "medium",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "CEO Erez Israeli to step down 31 Mar 2027",
+   "news_time": "2026-12-25 12:03",
+   "reason_skipped": "Market rejecting: gap -2% reversed to +1.7%, heavy volume"
+  },
+  {
+   "symbol": "AXISBANK",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Cyber incident disclosed; services unaffected",
+   "news_time": "2026-12-27 22:38",
+   "reason_skipped": "Company says no impact; low volume, back above VWAP"
+  },
+  {
+   "symbol": "BANKINDIA",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Cyber attempt; fund transfers suspended since 24 Dec",
+   "news_time": "2026-12-24 19:44",
+   "reason_skipped": "Gap -2% bought back above VWAP; DOWN-news lesson"
+  },
+  {
+   "symbol": "KARURVYSYA",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "DLite app cyber incident; app restored",
+   "news_time": "2026-12-26 09:41",
+   "reason_skipped": "Ignored by market; stock flat above VWAP"
+  },
+  {
+   "symbol": "MAHABANK",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs92.5cr fraud from mid-Dec cyber attack; arrests",
+   "news_time": "2026-12-27 12:00",
+   "reason_skipped": "Old incident; stock flat above VWAP"
+  },
+  {
+   "symbol": "PGEL",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Trial production starts at refrigerator/compressor plants",
+   "news_time": "2026-12-26 16:37",
+   "reason_skipped": "Gap up rejected; at day low, below VWAP"
+  },
+  {
+   "symbol": "IDFCFIRSTB",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "EGM approves Rs7,500cr preferential at Rs84.09",
+   "news_time": "2026-12-26 18:32",
+   "reason_skipped": "Approval expected; no move"
+  },
+  {
+   "symbol": "ETERNAL",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "GST demand Rs98.5cr FY23; to appeal",
+   "news_time": "2026-12-25 10:24",
+   "reason_skipped": "Immaterial vs market cap"
+  },
+  {
+   "symbol": "TATAPOWER",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Mundra Section 11 directions extended to May 2027",
+   "news_time": "2026-12-25 17:58",
+   "reason_skipped": "Routine repeat extension"
+  },
+  {
+   "symbol": "TVSMOTOR",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Completed STPL acquisition for Rs530cr",
+   "news_time": "2026-12-24 16:33",
+   "reason_skipped": "Pre-announced; immaterial"
+  },
+  {
+   "symbol": "INFY",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Stater Belgium takes 10% of HypoPass JV for EUR25,000",
+   "news_time": "2026-12-24 21:16",
+   "reason_skipped": "Immaterial"
+  },
+  {
+   "symbol": "CHOLAFIN",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Rs5,000cr QIP+CCD raise closed",
+   "news_time": "2026-12-26 12:23",
+   "reason_skipped": "Pre-announced formality"
+  },
+  {
+   "symbol": "BEL",
+   "direction": "DOWN",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "L&T-BEL consortium lost AMCA bid",
+   "news_time": "2026-12-25 12:00",
+   "reason_skipped": "Loss known since 8 Dec; no reaction"
+  }
+ ]
+}
