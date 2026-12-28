@@ -1,0 +1,312 @@
+{
+ "f30_high": 25299.85,
+ "f30_low": 25169.55,
+ "f30_range": 130.29999999999927,
+ "last": 25216.7,
+ "levels": {
+  "dist20_pct": -1.11,
+  "hi20": 26150.55,
+  "hi5": 25819.6,
+  "lo20": 25247.85,
+  "lo5": 25247.85,
+  "pdc": 25280.4,
+  "pdh": 25496.25,
+  "pdl": 25253.0,
+  "pivot": 25343.22,
+  "r1": 25433.43,
+  "r2": 25586.47,
+  "s1": 25190.18,
+  "s2": 25099.97
+ },
+ "move_pct": -0.25355210278155177,
+ "move_pts": -64.09999999999854,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian stock markets open flat amid weak Asian cues, elevated crude prices and year-end volatility"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex falls over 300 points, Nifty below 25,200 as market steps into final week of 2026. What lies ahead?"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "MCX gold rate today falls 1% to \u20b91.24 lakh/10 grams, silver price at \u20b91.48 lakh/kg; check support, resistance levels"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Stocks to buy: What's the outlook for Nifty for December 28-January 1 week? Top stock recommendations"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Outlook: Bearish Bias Persists; 25,250 Key Support - Jainam"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex falls 211 points as Nifty slips below 25,250"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Business Standard Markets",
+   "title": "Oswal Cables IPO: Brokerages mixed on \u20b9435-cr issue; check key details"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Opening Bell: Sensex Falls 215 Points, Nifty Slips to 25,205; Media and PSU Bank Stocks Lead Losses"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Oil prices ease; natural gas plunges nearly 6%"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian Stocks Edge Lower as Gold Slides and Rupee Weakens"
+  },
+  {
+   "label": {
+    "catalyst": "fed",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "What Signals Will Fed Minutes Send as Markets Bet on Consecutive Rate Hikes in 1Q 2027?"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Business Standard Markets",
+   "title": "Shriram Food Industry IPO: Why SBI Securities recommends avoiding the issue"
+  },
+  {
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Japan\u2019s SBI leapfrogs Wall Street giants to No. 2 spot in IPOs"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Rupee opens 5 paise higher at 92.89 against US dollar, corporate demand caps gains"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Stock Market Today: Sensex Opens Flat, Nifty Below 25,300; Yes Bank Jumps 4%"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "F&O Quote - Live FNO BSE/NSE Quote, Nifty Quotes, Indian Stock Market BSE/NSE Price Increase, Chart, Open Interest Analysis"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": 0.0,
+ "open": 25280.8,
+ "or_high": 25299.85,
+ "or_low": 25176.7,
+ "orb": 0,
+ "p_n": 231,
+ "p_range_morning": 0.182,
+ "p_range_new": 0.338,
+ "range_so_far": 130.29999999999927,
+ "reason": "big-day odds have risen",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 854.5,
+    "name": "HDFC Bank",
+    "pct": -0.62
+   },
+   {
+    "last": 1228.3,
+    "name": "Reliance",
+    "pct": -0.04
+   },
+   {
+    "last": 1630.3,
+    "name": "ICICI Bank",
+    "pct": 0.02
+   },
+   {
+    "last": 1089.6,
+    "name": "Infosys",
+    "pct": 0.56
+   },
+   {
+    "last": 1938.8,
+    "name": "Bharti Airtel",
+    "pct": -0.06
+   },
+   {
+    "last": 2460.0,
+    "name": "TCS",
+    "pct": -0.6
+   },
+   {
+    "last": 4218.0,
+    "name": "L&T",
+    "pct": -0.05
+   },
+   {
+    "last": 296.0,
+    "name": "ITC",
+    "pct": -0.17
+   },
+   {
+    "last": 1091.3,
+    "name": "SBI",
+    "pct": -0.06
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 62810.35,
+    "name": "Bank",
+    "pct": -0.26
+   },
+   {
+    "last": 28175.45,
+    "name": "Financials",
+    "pct": -0.35
+   },
+   {
+    "last": 31579.15,
+    "name": "IT",
+    "pct": -0.01
+   },
+   {
+    "last": 27879.6,
+    "name": "Auto",
+    "pct": -0.15
+   },
+   {
+    "last": 31398.9,
+    "name": "Pharma",
+    "pct": -0.25
+   },
+   {
+    "last": 11325.0,
+    "name": "Metal",
+    "pct": -0.75
+   },
+   {
+    "last": 47466.1,
+    "name": "FMCG",
+    "pct": -0.23
+   },
+   {
+    "last": 35895.7,
+    "name": "Energy",
+    "pct": -0.45
+   },
+   {
+    "last": 913.15,
+    "name": "Realty",
+    "pct": -0.28
+   }
+  ]
+ },
+ "status": "WEAKENED",
+ "vix_morning": 13.67,
+ "vix_now": 13.37
+}

@@ -5942,3 +5942,8 @@
 2026-12-28T09:42:05+05:30 momentum filings: nse_rss ok 42, nse_api ok 7, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
 2026-12-28T09:44:07+05:30 momentum filings: nse_rss ok 43, nse_api ok 8, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
 2026-12-28T09:45:03+05:30 momentum snap 0945: 218 stocks
+2026-12-28T09:46:03+05:30 momentum filings: nse_rss ok 44, nse_api ok 8, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-28T09:46:06+05:30 recheck: WEAKENED (big-day odds have risen)
+2026-12-28T09:47:02+05:30 momentum check30: 8 in play, 0 picks
+2026-12-28T09:48:06+05:30 momentum filings: nse_rss ok 45, nse_api ok 9, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-28T09:50:07+05:30 momentum filings: nse_rss ok 130, nse_api ok 10, bse_api FAILED; 1 F&O matched, 1 new, 0 alerted
