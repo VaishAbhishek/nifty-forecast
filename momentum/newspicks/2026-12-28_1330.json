@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-28",
+ "generated": "13:32",
+ "rules_version": "news-1",
+ "run": "1330",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "SUZLON",
+   "direction": "NONE",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "weak",
+   "headline": "MNRE begins phased assessment of ~25 GW legacy wind projects for repowering (PTI); media link Suzlon rise to it",
+   "news_time": "2026-12-27 22:13",
+   "reason_skipped": "News from last evening, not in-session; +3.7% but below VWAP (32.15 vs 32.27), faded from 33.19 high, fut OI -13.5% = unwinding not fresh longs"
+  },
+  {
+   "symbol": "INOXWIND",
+   "direction": "NONE",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "weak",
+   "headline": "Same MNRE wind repowering review; sector move",
+   "news_time": "2026-12-27 22:13",
+   "reason_skipped": "Stale sector news; +3.9% relvol 10.1 but below VWAP, fut OI -9.4%"
+  },
+  {
+   "symbol": "SRF",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "strong",
+   "headline": "Unusual move 11:40 flag; no cause found",
+   "news_time": "",
+   "reason_skipped": "No cause found (fade candidate only, never a momentum pick); +1.71% at day high, range_pos 0.97, above VWAP, fut OI -7%"
+  },
+  {
+   "symbol": "DRREDDY",
+   "direction": "UP",
+   "news_type": "management",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "strong",
+   "headline": "CEO Erez Israeli to step down 31 Mar 2027; Nomura keeps Buy, target 1730; 12:25 reply to NSE Reg 33 clarification (substance not found)",
+   "news_time": "2026-12-28 09:00",
+   "reason_skipped": "CEO news pre-open and assessed at 09:30; Nomura note reported 12:19; +1.8% (gap -2.07% reversed, +3.95% from open), relvol 4.4, just above VWAP; no fresh in-window catalyst"
+  }
+ ]
+}
