@@ -62,14 +62,14 @@
  "momentum_dossier": {
   "checks": [
    {
-    "detail": "1430: 39 stocks, 0 errors",
+    "detail": "2040: 16 stocks, 0 errors",
     "name": "stocks",
     "ok": true
    }
   ],
   "code": "fd355ef3ee",
   "ok": true,
-  "ts": "2026-12-28T14:31:33+05:30"
+  "ts": "2026-12-28T20:40:14+05:30"
  },
  "momentum_eod": {
   "checks": [
@@ -122,12 +122,12 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "no element found: line 1, column 467668",
+    "detail": "2260 items",
     "name": "nse_rss",
-    "ok": false
+    "ok": true
    },
    {
-    "detail": "428 items",
+    "detail": "856 items",
     "name": "nse_api",
     "ok": true
    },
@@ -138,10 +138,10 @@
    }
   ],
   "code": "fd355ef3ee",
-  "matched": 36,
-  "new": 1,
+  "matched": 128,
+  "new": 0,
   "ok": true,
-  "ts": "2026-12-28T16:10:05+05:30"
+  "ts": "2026-12-28T20:50:03+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
