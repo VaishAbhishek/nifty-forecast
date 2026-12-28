@@ -72,12 +72,12 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "5 items",
+    "detail": "6 items",
     "name": "nse_rss",
     "ok": true
    },
    {
-    "detail": "2 items",
+    "detail": "3 items",
     "name": "nse_api",
     "ok": true
    },
@@ -91,7 +91,7 @@
   "matched": 0,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-28T09:04:05+05:30"
+  "ts": "2026-12-28T09:10:06+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
@@ -101,11 +101,16 @@
   "ts": "2026-12-25T15:00:03+05:30"
  },
  "momentum_preopen": {
-  "checks": [],
+  "checks": [
+   {
+    "detail": "indicative, 218 of 218",
+    "name": "prices",
+    "ok": true
+   }
+  ],
   "code": "fd355ef3ee",
   "ok": true,
-  "skipped": "NSE holiday (Upstox)",
-  "ts": "2026-12-25T09:07:21+05:30"
+  "ts": "2026-12-28T09:09:01+05:30"
  },
  "momentum_selftest": {
   "checks": [
