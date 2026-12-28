@@ -5920,3 +5920,9 @@
 2026-12-28T09:08:01+05:30 momentum filings: nse_rss ok 6, nse_api ok 3, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
 2026-12-28T09:09:01+05:30 momentum preopen: indicative, 218 of 218, 0 picks
 2026-12-28T09:10:06+05:30 momentum filings: nse_rss ok 6, nse_api ok 3, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-28T09:12:05+05:30 momentum filings: nse_rss ok 7, nse_api ok 4, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-28T09:14:06+05:30 momentum filings: nse_rss ok 7, nse_api ok 4, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-28T09:16:02+05:30 momentum filings: nse_rss ok 7, nse_api ok 4, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-28T09:16:06+05:30 morning: QUIET logged (morning), net votes +0, p_range300 0.182
+2026-12-28T09:18:05+05:30 momentum filings: nse_rss ok 36, nse_api ok 4, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
+2026-12-28T09:20:07+05:30 momentum filings: nse_rss ok 36, nse_api ok 4, bse_api FAILED; 0 F&O matched, 0 new, 0 alerted
