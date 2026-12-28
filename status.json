@@ -96,7 +96,7 @@
   "matched": 0,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-28T09:24:05+05:30"
+  "ts": "2026-12-28T09:30:06+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
@@ -173,11 +173,16 @@
   "ts": "2026-11-29T21:15:25+05:30"
  },
  "momentum_snap": {
-  "checks": [],
+  "checks": [
+   {
+    "detail": "0930: 218 stocks, 11 indices",
+    "name": "quotes",
+    "ok": true
+   }
+  ],
   "code": "fd355ef3ee",
   "ok": true,
-  "skipped": "NSE holiday (Upstox)",
-  "ts": "2026-12-25T14:30:31+05:30"
+  "ts": "2026-12-28T09:30:32+05:30"
  },
  "momentum_unusual": {
   "checks": [
@@ -189,7 +194,7 @@
   ],
   "code": "fd355ef3ee",
   "ok": true,
-  "ts": "2026-12-25T15:25:06+05:30"
+  "ts": "2026-12-28T09:30:07+05:30"
  },
  "morning": {
   "checks": [
