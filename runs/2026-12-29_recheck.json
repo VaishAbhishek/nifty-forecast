@@ -1,0 +1,268 @@
+{
+ "f30_high": 25401.3,
+ "f30_low": 25293.2,
+ "f30_range": 108.09999999999854,
+ "last": 25390.85,
+ "levels": {
+  "dist20_pct": -0.62,
+  "hi20": 26150.55,
+  "hi5": 25761.15,
+  "lo20": 25163.55,
+  "lo5": 25163.55,
+  "pdc": 25390.65,
+  "pdh": 25390.65,
+  "pdl": 25163.55,
+  "pivot": 25314.95,
+  "r1": 25466.35,
+  "r2": 25542.05,
+  "s1": 25239.25,
+  "s2": 25087.85
+ },
+ "move_pct": -0.04113962671202154,
+ "move_pts": -10.450000000000728,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Outlook: Recovery Faces Resistance at 25,600 Amid Geopolitical Concerns - Tradebulls Securities Pvt Ltd"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Sensex, Nifty open lower as crude oil climbs, global tensions keep investors on edge"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Outlook: Bullish Momentum Builds Above 25,400; 25,550 in Focus - Jainam"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex, Nifty open flat amid geopolitical crisis; FII buying supports market sentiment"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Opening Bell: Sensex Falls 44 Points, Nifty Slips 41 Points; Auto Stocks Gain While PSU Banks and Realty Decline"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: global cues",
+   "title": "Rupee at 93.52 against dollar: Will year-end demand push it towards 94"
+  },
+  {
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "US stock market today: Xerox share price jumps 35% despite Wall Street sell-off; rises 220% in 7 sessions"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Mint Markets",
+   "title": "NSE F&O stocks list: Tata Motors, Meesho, Ola among 7 stocks to enter futures and options segment from Jan 27 - List"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian Stocks Open Lower as Oil Prices Rise and Rupee Weakens"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Union Bank of India eyes $1 billion infrastructure bond sale, bankers say"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian Markets 2026: Crude Oil, Rupee and Rate Hikes"
+  },
+  {
+   "label": {
+    "catalyst": "earnings",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Stock Market Today: Sensex, Nifty 50 Trade Lower As IT, FMCG, Metals Drag; Tata Consumer, BEL, Infosys Top Losers"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": -0.636,
+ "open": 25401.3,
+ "or_high": 25401.3,
+ "or_low": 25293.2,
+ "orb": 0,
+ "p_n": 232,
+ "p_range_morning": 0.17,
+ "p_range_new": 0.207,
+ "range_so_far": 108.09999999999854,
+ "reason": "narrow first 30 minutes, big-day odds still low",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 860.05,
+    "name": "HDFC Bank",
+    "pct": 0.29
+   },
+   {
+    "last": 1225.0,
+    "name": "Reliance",
+    "pct": -0.44
+   },
+   {
+    "last": 1653.5,
+    "name": "ICICI Bank",
+    "pct": 0.46
+   },
+   {
+    "last": 1084.4,
+    "name": "Infosys",
+    "pct": -0.81
+   },
+   {
+    "last": 1947.7,
+    "name": "Bharti Airtel",
+    "pct": 0.07
+   },
+   {
+    "last": 2487.0,
+    "name": "TCS",
+    "pct": -0.22
+   },
+   {
+    "last": 4223.7,
+    "name": "L&T",
+    "pct": 0.09
+   },
+   {
+    "last": 298.1,
+    "name": "ITC",
+    "pct": 0.3
+   },
+   {
+    "last": 1098.5,
+    "name": "SBI",
+    "pct": -0.3
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 63403.05,
+    "name": "Bank",
+    "pct": 0.02
+   },
+   {
+    "last": 28443.8,
+    "name": "Financials",
+    "pct": 0.2
+   },
+   {
+    "last": 31742.15,
+    "name": "IT",
+    "pct": -0.41
+   },
+   {
+    "last": 28201.9,
+    "name": "Auto",
+    "pct": 0.78
+   },
+   {
+    "last": 31656.95,
+    "name": "Pharma",
+    "pct": 0.4
+   },
+   {
+    "last": 11373.2,
+    "name": "Metal",
+    "pct": -0.11
+   },
+   {
+    "last": 47463.65,
+    "name": "FMCG",
+    "pct": -0.52
+   },
+   {
+    "last": 36135.75,
+    "name": "Energy",
+    "pct": -0.21
+   },
+   {
+    "last": 921.45,
+    "name": "Realty",
+    "pct": -0.28
+   }
+  ]
+ },
+ "status": "STILL VALID",
+ "vix_morning": 13.06,
+ "vix_now": 12.94
+}
