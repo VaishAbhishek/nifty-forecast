@@ -83,11 +83,11 @@ Rules v2 (from 23 Nov 2026): the top 10 stocks at three times their usual volume
 break of the first five minutes' range in the direction of the first move, stop at the other side of the range, exit at
 the close. Rules v1 signals (stop 10% of ATR inside the range) are kept but were mostly cancelled before entry.
 
-262 signals, 177 trades, average -0.08 R, total -13.5 R.
+268 signals, 181 trades, average -0.09 R, total -15.6 R.
 
 ## 09:20 engine trades (rules v3)
 
-26 trades, 17 with a result, 10 won, total +8.8 R, average +0.52 R. Do not read much into fewer than about 30 trades.
+27 trades, 17 with a result, 10 won, total +8.8 R, average +0.52 R. Do not read much into fewer than about 30 trades.
 
 ### Shadow filters (tracked, not acted on)
 
@@ -105,7 +105,6 @@ fail timing    7    3    -0.6
 
 | Date | Stock | Dir | Entry | Stop | Result | R | Shadow fails |
 |---|---|---|---|---|---|---|---|
-| 2026-12-04 | CUB | DOWN | 218.44 | 224.8 | 15:00 exit | +1.05 | timing |
 | 2026-12-07 | RBLBANK | UP | 416.4 | 407.6 | 15:00 exit | +0.08 | timing |
 | 2026-12-08 | FORTIS | UP | 917.6 | 894.8 | cancelled | - | gap, market |
 | 2026-12-08 | HINDPETRO | UP | 391.5 | 384.5 | expired | - | gap, market |
@@ -120,6 +119,7 @@ fail timing    7    3    -0.6
 | 2026-12-18 | PREMIERENE | DOWN | 760.3 | 777.0 | 15:00 exit | +2.56 | gap |
 | 2026-12-18 | PATANJALI | DOWN | 310.4 | 314.45 | cancelled | - | - |
 | 2026-12-18 | INDIGO | DOWN | 5472.5 | 5555.0 | stop | -1.00 | gap |
+| 2026-12-29 | YESBANK | DOWN | 20.85 | 21.25 | expired | - | - |
 
 ## What the record says about each kind of evidence
 
