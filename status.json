@@ -122,12 +122,12 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "868 items",
+    "detail": "946 items",
     "name": "nse_rss",
     "ok": true
    },
    {
-    "detail": "204 items",
+    "detail": "238 items",
     "name": "nse_api",
     "ok": true
    },
@@ -138,10 +138,10 @@
    }
   ],
   "code": "7df67240e5",
-  "matched": 40,
+  "matched": 42,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-29T14:32:05+05:30"
+  "ts": "2026-12-29T14:58:02+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
@@ -239,7 +239,7 @@
   ],
   "code": "7df67240e5",
   "ok": true,
-  "ts": "2026-12-29T14:30:07+05:30"
+  "ts": "2026-12-29T14:55:06+05:30"
  },
  "morning": {
   "checks": [
