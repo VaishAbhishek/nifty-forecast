@@ -1,0 +1,176 @@
+{
+ "date": "2026-12-29",
+ "generated": "09:46",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Flat expiry day: Nifty 25,395 (+0.02%), VIX 12.98; autos and pharma up, FMCG and IT soft; thin stock-specific news"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "NAUKRI",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Cyber incident at Jeevansathi and Zwayam; Naukri unaffected, no material impact",
+   "news_time": "2026-12-29 00:11",
+   "reason_skipped": "Non-core units; stock recovered above VWAP, market rejecting"
+  },
+  {
+   "symbol": "BANDHANBNK",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Cyber incident disclosed; no impact on operations",
+   "news_time": "2026-12-28 23:45",
+   "reason_skipped": "In F&O ban; low materiality"
+  },
+  {
+   "symbol": "YESBANK",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "SMBC 51% stake reports; no new confirmation overnight",
+   "news_time": "2026-12-27 20:35",
+   "reason_skipped": "Stale, traded 28 Dec; board 30 Dec event risk"
+  },
+  {
+   "symbol": "SUZLON",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Govt assessing 25 GW wind repowering; rumour-verification filing",
+   "news_time": "2026-12-28 14:39",
+   "reason_skipped": "Old news traded 28 Dec; filing text unread"
+  },
+  {
+   "symbol": "KOTAKBANK",
+   "direction": "NONE",
+   "news_type": "management",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "RBI approves Hansraj, Kashyap as Joint MDs from 1 Jan",
+   "news_time": "2026-12-28 19:55",
+   "reason_skipped": "Routine re-designation, no surprise"
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs788cr secured NCDs allotted at 8% coupon",
+   "news_time": "2026-12-28 15:57",
+   "reason_skipped": "Debt, not equity dilution; routine"
+  },
+  {
+   "symbol": "BHARATFORG",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs284cr infusion into US and German subsidiaries",
+   "news_time": "2026-12-28 17:10",
+   "reason_skipped": "Routine subsidiary funding, ~0.3% of mcap"
+  },
+  {
+   "symbol": "AUROPHARMA",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Internal transfer of Russian unit for Rs27.6cr completed",
+   "news_time": "2026-12-28 15:09",
+   "reason_skipped": "Intra-group, immaterial"
+  },
+  {
+   "symbol": "RVNL",
+   "direction": "UP",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "L1 for Rs144cr NER Varanasi OHE work",
+   "news_time": "2026-12-28 18:23",
+   "reason_skipped": "Under 1% of revenue, not material"
+  },
+  {
+   "symbol": "SYRMA",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "Cyient DLM guidance cut reads across to EMS peers",
+   "news_time": "2026-12-28 17:30",
+   "reason_skipped": "Traded 28 Dec; brokers split; stock above VWAP"
+  },
+  {
+   "symbol": "BHARTIARTL",
+   "direction": "UP",
+   "news_type": "analyst",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Analysts see steady Q3, possible tariff hikes",
+   "news_time": "2026-12-28 21:11",
+   "reason_skipped": "Forecast only, no announcement"
+  },
+  {
+   "symbol": "CANBK",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs4,000cr Tier II bonds allotted",
+   "news_time": "2026-12-28 20:38",
+   "reason_skipped": "Announced 24 Dec, as expected"
+  },
+  {
+   "symbol": "DMART",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs20cr GST order, company to appeal",
+   "news_time": "2026-12-28 18:17",
+   "reason_skipped": "Immaterial"
+  },
+  {
+   "symbol": "INDIANB",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "GIFT City branch raises $300m five-year funds",
+   "news_time": "2026-12-28 16:53",
+   "reason_skipped": "Routine funding"
+  },
+  {
+   "symbol": "NYKAA",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Amended SHA with Dot & Key founders",
+   "news_time": "2026-12-28 19:36",
+   "reason_skipped": "No amounts, low materiality"
+  }
+ ]
+}
