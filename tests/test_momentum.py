@@ -484,6 +484,38 @@ class Calculations(unittest.TestCase):
         self.assertIn("SHADOW WARNING: fails GAP filter", em)
         self.assertIn("NO TRADE", brief.engine_message(dict(e, trades=[])))
 
+    def test_minute_bars_and_paper(self):
+        from datetime import datetime as dt_
+        tz = run.now_ist().tzinfo
+        bar = lambda hh, mm, o, h, l, c: {"ts": dt_(2026, 12, 29, hh, mm, tzinfo=tz), "o": o, "h": h, "l": l, "c": c}
+        self.assertEqual(calc.bar_path(bar(9, 30, 21.0, 21.05, 20.82, 20.9), [20.85]), [21.0, 21.05, 20.85, 20.82, 20.85, 20.9])
+        t = {"symbol": "YESBANK", "direction": "DOWN", "entry": 20.85, "stop": 21.25, "half": 20.05, "risk": 0.4, "shadow": []}
+        st = {}
+        a = calc.trade_step_bar(t, bar(10, 5, 20.95, 20.96, 20.82, 20.93), None, st)   # a brief dip between price checks
+        self.assertTrue(a[0].startswith("ENTRY"))
+        self.assertEqual(st["entry_px"], 20.85)
+        st2 = {}
+        calc.trade_step_bar(t, bar(10, 20, 20.95, 20.96, 20.82, 20.93), None, st2)    # after 10:15: expired
+        self.assertEqual(st2["result"], "expired")
+        st3 = {}
+        a = calc.trade_step_bar(t, bar(9, 25, 21.0, 21.3, 20.9, 21.2), None, st3)     # green bar: low first (not far enough), then the stop
+        self.assertEqual(st3["result"], "cancelled")
+        opt = {"key": "K", "lot": 1000, "size": {"lots": 2}, "strike": 22, "side": "PE", "expiry": "2027-01-25"}
+        tt = dict(t, option=opt)
+        sti = {"stage": "entered", "entry_px": 20.85}
+        run.paper_marks(tt, sti, {"K": {"last": 1.70}})
+        sti.update(stage="half", trail=20.85)
+        run.paper_marks(tt, sti, {"K": {"last": 2.20}})
+        sti.update(stage="done", result="trail", r=1.4)
+        run.paper_marks(tt, sti, {"K": {"last": 2.00}})
+        res = run.paper_result(tt, sti)
+        self.assertEqual((res["opt_in"], res["opt_half"], res["opt_out"]), (1.70, 2.20, 2.00))
+        self.assertEqual(res["gross"], round((0.5 * 2.2 + 0.5 * 2.0 - 1.7) * 2000))
+        day = run.paper_day("2026-12-30", {"trades": [tt]}, {"YESBANK": sti})
+        msg = run.paper_message([day, {"date": "2026-12-29", "trades": [], "net": 0, "entered": 0}][::-1])
+        self.assertIn("PAPER TRADE: day 1 of 15", msg)
+        self.assertIn("running total", msg)
+
     def test_scorecard(self):
         rows = [{"tier": "best", "conviction": "high", "horizon": "intraday", "direction": "UP", "evidence": ["catalyst", "volume"],
                  "right": True, "ret": 1.0, "alpha": 0.5, "trade": {"status": "target", "r": 2.0}},

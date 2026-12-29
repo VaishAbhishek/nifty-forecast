@@ -845,6 +845,33 @@ def size_lots(risk_per_lot, budget, cost_per_lot=None):
     return out
 
 
+def bar_path(bar, levels):
+    """Prices a 1-minute bar passed through, in a likely order, with every level it crossed inserted.
+
+    Green bar: open -> low -> high -> close; red bar: open -> high -> low -> close. So a level
+    touched for a few seconds between two price checks is still seen, at the level's own price.
+    """
+    o, h, l, c = bar["o"], bar["h"], bar["l"], bar["c"]
+    pts = [o, l, h, c] if c >= o else [o, h, l, c]
+    out = [pts[0]]
+    for a, b in zip(pts, pts[1:]):
+        lo, hi = min(a, b), max(a, b)
+        between = sorted({x for x in levels if x is not None and lo <= x <= hi}, reverse=b < a)
+        out += between + [b]
+    return out
+
+
+def trade_step_bar(t, bar, vwap, st):
+    """trade_step over one completed 1-minute bar. Returns the alerts."""
+    out = []
+    levels = [t.get("entry"), t.get("stop"), t.get("half"), st.get("trail")]
+    for px in bar_path(bar, levels):
+        if st.get("stage") == "done":
+            break
+        out += trade_step(t, px, vwap, bar["ts"].time(), st)
+    return out
+
+
 def day_r(states):
     return round(sum(s.get("r") or 0 for s in states.values()), 2)
 

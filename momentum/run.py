@@ -824,6 +824,90 @@ def option_events(opt, price, state):
     return out
 
 
+# ------------------------------------------------------------------ paper trading (from 30 Dec 2026)
+#
+# Every engine trade is "taken" on paper with its option and the lots from the 09:20 call: the
+# option's live price is recorded when the stock enters, at the 2R half-booking and at the exit.
+# Prices come from the watcher's quote at that moment (it checks twice a minute), so they are close
+# to, not exactly, what a fill would have been. Costs are deducted per order.
+
+PAPER_FROM = "2026-12-30"
+PAPER_DAYS = 15
+PAPER_COST_ORDER = 20.0      # brokerage per executed order, rupees
+PAPER_COST_PCT = 0.0015      # STT, exchange, GST and stamp on option turnover, roughly
+
+
+def paper_marks(t, st, q):
+    o = t.get("option") or {}
+    px = (q.get(o.get("key")) or {}).get("last") if o.get("key") else None
+    if not px:
+        return
+    stage = st.get("stage")
+    if stage in ("entered", "half", "done") and st.get("opt_in") is None and st.get("entry_px") is not None:
+        st["opt_in"] = px
+    if stage in ("half", "done") and st.get("result") not in ("stop",) and st.get("opt_half") is None and st.get("trail") is not None:
+        st["opt_half"] = px
+    if stage == "done" and st.get("opt_in") is not None and st.get("opt_out") is None:
+        st["opt_out"] = px
+
+
+def paper_result(t, st):
+    """Rupee result of one paper trade, or None if it was never entered."""
+    o = t.get("option") or {}
+    lots = (o.get("size") or {}).get("lots") or 0
+    qty = lots * (o.get("lot") or 0)
+    pin, pout = st.get("opt_in"), st.get("opt_out")
+    if not qty or pin is None or pout is None:
+        return None
+    half = st.get("opt_half")
+    exit_avg = 0.5 * half + 0.5 * pout if half is not None else pout
+    gross = (exit_avg - pin) * qty
+    orders = 3 if half is not None else 2
+    costs = orders * PAPER_COST_ORDER + PAPER_COST_PCT * qty * (pin + exit_avg)
+    return {"lots": lots, "qty": qty, "opt_in": pin, "opt_half": half, "opt_out": pout,
+            "gross": round(gross), "costs": round(costs), "net": round(gross - costs)}
+
+
+def paper_day(today, eng, wst):
+    """One ledger row for the day (also on days with no trade, so the 15 days can be counted)."""
+    rows = []
+    for t in eng.get("trades") or []:
+        st = wst.get(t["symbol"]) or {}
+        res = paper_result(t, st)
+        rows.append({"symbol": t["symbol"], "direction": t["direction"], "result": st.get("result") or st.get("stage"),
+                     "r": st.get("r"), "shadow": st.get("shadow", t.get("shadow")),
+                     "option": "%s %s %s" % ((t.get("option") or {}).get("strike"), (t.get("option") or {}).get("side"),
+                                             (t.get("option") or {}).get("expiry")) if t.get("option") else None,
+                     **(res or {})})
+    return {"date": today, "trades": rows, "net": sum(r.get("net") or 0 for r in rows),
+            "entered": sum(1 for r in rows if r.get("net") is not None)}
+
+
+def paper_message(ledger):
+    days = [d for d in ledger if d["date"] >= PAPER_FROM]
+    if not days:
+        return None
+    d = days[-1]
+    total = sum(x["net"] for x in days)
+    n_tr = sum(x["entered"] for x in days)
+    won = sum(1 for x in days for r in x["trades"] if (r.get("net") or 0) > 0)
+    lines = ["\U0001f4d2 <b>PAPER TRADE: day %d of %d</b> (%s)" % (len(days), PAPER_DAYS, d["date"])]
+    if not d["trades"]:
+        lines.append("No trade call today.")
+    for r in d["trades"]:
+        if r.get("net") is None:
+            lines.append("%s %s: %s, not taken" % (r["symbol"], r["direction"], r.get("result")))
+        else:
+            lines.append("%s %s (%s, %d lots): %s, option %.2f -> %.2f, <b>Rs %s</b> after Rs %d costs"
+                         % (r["symbol"], r["direction"], r.get("option"), r["lots"], r.get("result"), r["opt_in"],
+                            r["opt_out"], format(r["net"], "+,d"), r["costs"]))
+    lines.append("Today <b>Rs %s</b> | running total <b>Rs %s</b> from %d trades (%d won) since %s"
+                 % (format(d["net"], "+,d"), format(total, "+,d"), n_tr, won, PAPER_FROM))
+    if len(days) >= PAPER_DAYS:
+        lines.append("<b>15-day paper test complete.</b>")
+    return "\n".join(lines)
+
+
 def cmd_watch(args):
     """Every minute from 09:16 to 15:16: check each pick (and its option) twice, alert on any level hit."""
     now = now_ist()
@@ -852,6 +936,7 @@ def cmd_watch(args):
         keys = [uni[p["symbol"]]["eq"] for p in picks if p["symbol"] in uni]
         keys += [o["key"] for o in plans.values() if o and o.get("key")]
         keys += [uni[t["symbol"]]["eq"] for t in trades if t["symbol"] in uni]
+        keys += [t["option"]["key"] for t in trades if (t.get("option") or {}).get("key")]
         try:
             q = api.quotes(keys)
         except Exception as e:
@@ -876,7 +961,26 @@ def cmd_watch(args):
             if calc.day_r(eng) <= calc.DAILY_STOP_R and st.get("stage", "waiting") == "waiting":
                 st["blocked"] = True
             r = q.get(uni[t["symbol"]]["eq"]) or {}
-            alerts += calc.trade_step(t, r.get("last"), r.get("vwap"), now.time(), st)
+            before = st.get("stage", "waiting")
+            if poll == 0 and before != "done":
+                # every completed minute since the last run, by its high and low: a level touched
+                # for a few seconds between two price checks is not missed
+                try:
+                    cur = now.strftime("%H:%M")
+                    for b in session_bars(uni[t["symbol"]]["eq"], today):
+                        m = b["ts"].strftime("%H:%M")
+                        if m <= st.get("bar_t", "09:19") or m >= cur:
+                            continue
+                        st["bar_t"] = m
+                        alerts += calc.trade_step_bar(t, b, r.get("vwap"), st)
+                        if st.get("stage") == "done":
+                            break
+                    time.sleep(api.PACE_S)
+                except Exception as e:
+                    store.log("momentum watch: minute bars for %s failed: %s" % (t["symbol"], e))
+            if st.get("stage") != "done":
+                alerts += calc.trade_step(t, r.get("last"), r.get("vwap"), now.time(), st)
+            paper_marks(t, st, q)
         if trades and calc.day_r(eng) <= calc.DAILY_STOP_R and not state.get("daily_stop_sent"):
             state["daily_stop_sent"] = True
             alerts.append("DAILY STOP: today's trades are at %+.1fR. No new entries today." % calc.day_r(eng))
@@ -1035,6 +1139,12 @@ def cmd_eod(args):
         tl += new
         backfill_shadow(tl)
         store.rewrite(tl, D + "trades.jsonl")
+        if today >= PAPER_FROM:
+            ledger = [x for x in store.load(D + "paper.jsonl") if x["date"] != today] + [paper_day(today, eng, wst)]
+            store.rewrite(ledger, D + "paper.jsonl")
+            pm = paper_message(ledger)
+            if pm:
+                telegram.send(pm, args.dry_run)
         checks.append({"name": "engine_trades", "ok": True, "detail": "%d logged, day %+.1fR" % (len(new), calc.day_r(wst))})
     except Exception as e:
         checks.append({"name": "engine_trades", "ok": False, "detail": redact(str(e))[:120]})
