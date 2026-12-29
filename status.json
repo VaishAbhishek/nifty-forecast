@@ -122,14 +122,14 @@
   "alerted": 0,
   "checks": [
    {
-    "detail": "483 items",
+    "detail": "518 items",
     "name": "nse_rss",
     "ok": true
    },
    {
-    "detail": "HTTP Error 502: Bad Gateway",
+    "detail": "74 items",
     "name": "nse_api",
-    "ok": false
+    "ok": true
    },
    {
     "detail": "HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \n",
@@ -138,10 +138,10 @@
    }
   ],
   "code": "fd355ef3ee",
-  "matched": 10,
+  "matched": 16,
   "new": 0,
   "ok": true,
-  "ts": "2026-12-29T11:32:03+05:30"
+  "ts": "2026-12-29T11:58:03+05:30"
  },
  "momentum_newscheck": {
   "checks": [],
@@ -239,7 +239,7 @@
   ],
   "code": "fd355ef3ee",
   "ok": true,
-  "ts": "2026-12-29T11:30:06+05:30"
+  "ts": "2026-12-29T11:55:06+05:30"
  },
  "morning": {
   "checks": [
