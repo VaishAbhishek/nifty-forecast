@@ -6493,3 +6493,7 @@
 2026-12-30T09:16:08+05:30 morning: QUIET logged (morning), net votes -1, p_range300 0.178
 2026-12-30T09:18:05+05:30 momentum filings: nse_rss ok 245, nse_api ok 14, bse_api FAILED; 6 F&O matched, 0 new, 0 alerted
 2026-12-30T09:20:07+05:30 momentum filings: nse_rss ok 246, nse_api ok 14, bse_api FAILED; 5 F&O matched, 0 new, 0 alerted
+2026-12-30T09:20:20+05:30 momentum check5: 10 in play, 0 picks
+2026-12-30T09:21:35+05:30 momentum watch: ENTRY TRENT UP: 3337.10 broke the opening range 3334.90. Stop 3275.00, book half at 3454.70 (2R). | SHADOW WARNING: fails timing filter (breakout in the first minute after the range (chasing))
+2026-12-30T09:22:00+05:30 momentum filings: nse_rss ok 246, nse_api ok 14, bse_api FAILED; 5 F&O matched, 0 new, 0 alerted
+2026-12-30T09:24:05+05:30 momentum filings: nse_rss ok 246, nse_api ok 14, bse_api FAILED; 6 F&O matched, 0 new, 0 alerted
