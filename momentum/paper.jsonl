@@ -1,0 +1,1 @@
+{"date": "2026-12-30", "entered": 1, "net": -8848, "trades": [{"costs": 208, "direction": "UP", "gross": -8640, "lots": 2, "net": -8848, "opt_half": null, "opt_in": 134.0, "opt_out": 114.8, "option": "3350.0 CE 2027-01-25", "qty": 450, "r": -0.33, "result": "15:00 exit", "shadow": ["timing"], "symbol": "TRENT"}]}
