@@ -1,0 +1,246 @@
+{
+ "f30_high": 25484.75,
+ "f30_low": 25284.8,
+ "f30_range": 199.95000000000073,
+ "last": 25474.45,
+ "levels": {
+  "dist20_pct": -0.97,
+  "hi20": 26142.05,
+  "hi5": 25609.55,
+  "lo20": 25141.8,
+  "lo5": 25141.8,
+  "pdc": 25274.85,
+  "pdh": 25428.95,
+  "pdl": 25141.8,
+  "pivot": 25281.87,
+  "r1": 25421.93,
+  "r2": 25569.02,
+  "s1": 25134.78,
+  "s2": 24994.72
+ },
+ "move_pct": 0.6008537929019143,
+ "move_pts": 152.15000000000146,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex jumps 600 points: Why is stock market rising today?"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "The Nifty 50 slipped ~116 points (~0.5%) to settle around 25,275 - ICICI Direct"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Outlook: 25,500 Breakout Key for Recovery Towards 25,900 - Jainam"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Rupee edges lower to 93.65 against dollar; what could shape its outlook in early 2027"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Opening Bell: Sensex Rises 423 Points, Nifty Gains 119 Points as Falling Crude Oil Prices Lift Market Sentiment"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Outlook: 25,050 Support Crucial Amid Weak Opening Bias - Geojit Investments Ltd"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian Stocks Rise as Nifty and Sensex Gain Amid Drop in Oil Prices"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: global cues",
+   "title": "Rupee opens 7 paise lower at 93.64 against US dollar; firm greenback weighs"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "HEG Advanced Materials among 5 stocks closing below VWAP. Do you own any?"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Stock Market Today: Sensex Jumps Over 500 Points, Nifty 50 Above 25,400; IT, Banks Lead; Bajaj Finserv, IndiGo Top Gainers"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": 0.4,
+ "open": 25322.3,
+ "or_high": 25468.4,
+ "or_low": 25284.8,
+ "orb": 1,
+ "p_n": 232,
+ "p_range_morning": 0.178,
+ "p_range_new": 0.772,
+ "range_so_far": 199.95000000000073,
+ "reason": "the first 30 minutes were too wide for a quiet day",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 852.5,
+    "name": "HDFC Bank",
+    "pct": 0.21
+   },
+   {
+    "last": 1231.8,
+    "name": "Reliance",
+    "pct": 0.88
+   },
+   {
+    "last": 1651.5,
+    "name": "ICICI Bank",
+    "pct": 0.57
+   },
+   {
+    "last": 1096.7,
+    "name": "Infosys",
+    "pct": 0.75
+   },
+   {
+    "last": 1972.5,
+    "name": "Bharti Airtel",
+    "pct": 0.95
+   },
+   {
+    "last": 2503.8,
+    "name": "TCS",
+    "pct": 1.34
+   },
+   {
+    "last": 4232.6,
+    "name": "L&T",
+    "pct": 1.09
+   },
+   {
+    "last": 301.0,
+    "name": "ITC",
+    "pct": 0.99
+   },
+   {
+    "last": 1090.0,
+    "name": "SBI",
+    "pct": 0.45
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 63246.9,
+    "name": "Bank",
+    "pct": 0.63
+   },
+   {
+    "last": 28495.15,
+    "name": "Financials",
+    "pct": 0.8
+   },
+   {
+    "last": 32075.5,
+    "name": "IT",
+    "pct": 1.02
+   },
+   {
+    "last": 28210.85,
+    "name": "Auto",
+    "pct": 0.91
+   },
+   {
+    "last": 31570.25,
+    "name": "Pharma",
+    "pct": -0.41
+   },
+   {
+    "last": 11364.8,
+    "name": "Metal",
+    "pct": 0.45
+   },
+   {
+    "last": 47925.9,
+    "name": "FMCG",
+    "pct": 0.8
+   },
+   {
+    "last": 36349.15,
+    "name": "Energy",
+    "pct": 0.8
+   },
+   {
+    "last": 921.7,
+    "name": "Realty",
+    "pct": 0.61
+   }
+  ]
+ },
+ "status": "INVALIDATED",
+ "vix_morning": 13.01,
+ "vix_now": 12.71
+}
