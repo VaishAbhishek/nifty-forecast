@@ -1,0 +1,6 @@
+{"date": "2026-12-30", "generated": "11:33", "rules_version": "news-1", "run": "1130", "picks": [],
+"seen": [
+{"symbol": "ULTRACEMCO", "direction": "NONE", "news_type": "regulatory", "surprise": "low", "priced_in": "yes", "agreement": "none", "headline": "CGST Ranchi South Division order (NSE filing; amount not readable, PDF is a scan)", "news_time": "2026-12-30 10:59 IST", "reason_skipped": "Amount unknown; past GST orders immaterial; stock -0.1%, below VWAP, relvol 1.6, no reaction"},
+{"symbol": "TATACONSUM", "direction": "DOWN", "news_type": "management", "surprise": "low", "priced_in": "partly", "agreement": "weak", "headline": "Unusual -1.6% in 40 min at 11:00; no fresh news found; reported (unconfirmed) Q3 margin guidance cut was 29 Dec", "news_time": "2026-12-29 16:16 IST", "reason_skipped": "No fresh cause today; stale, unconfirmed guidance report; fade/continuation unclear; near day low 1088, below VWAP"},
+{"symbol": "ANANDRATHI", "direction": "NONE", "news_type": "other", "surprise": "none", "priced_in": "yes", "agreement": "none", "headline": "Unusual move flagged 10:00 (+1.8% in 30 min, relvol 11.5); no cause found", "news_time": "", "reason_skipped": "No cause found again; +1.9% but now 1% below VWAP, gave back half the spike; fade candidate only"}
+]}
