@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-30",
+ "generated": "13:34",
+ "rules_version": "news-1",
+ "run": "1330",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "PATANJALI",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "strong",
+   "headline": "Crash deepened to -22.8% at 229.3 (low 228.65, range_pos 0.01, 10.4% below VWAP, relvol 10.3); ET 12:58 reports ~2.96 cr shares (~Rs780 cr) changed hands, no named block deal, buyer/seller or filing; buyback board meet 4 Jan",
+   "news_time": "",
+   "reason_skipped": "Still no confirmed cause; -3.5 ATR already; unexplained move is a fade candidate only, never a momentum pick"
+  },
+  {
+   "symbol": "ANGELONE",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Allotment of securities filing 12:20 IST (contents unread; history suggests routine ESOP allotment); stock -2.8%, near low, relvol 0.8",
+   "news_time": "2026-12-30 12:20",
+   "reason_skipped": "Likely immaterial ESOP allotment, substance unverified; low volume, move in line with weak financials (-1.2%)"
+  },
+  {
+   "symbol": "WAAREEENER",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "XBRL filings 12:29/12:31 likely repeat 29 Dec board outcome: 49% of Waasang Solar One sold to group co WAAREERTL for Rs49,000; solar glass JV replaces Rs3,900 cr capex",
+   "news_time": "2026-12-29 20:30",
+   "reason_skipped": "Internal restructuring, stale (announced 29 Dec), immaterial; -3.8% with market/energy weakness, already assessed at 09:30"
+  }
+ ]
+}
