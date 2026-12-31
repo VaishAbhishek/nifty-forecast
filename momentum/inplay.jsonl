@@ -275,3 +275,13 @@
 {"atr": 2.06, "date": "2026-12-30", "direction": "UP", "or_high": 77.8, "or_low": 75.94, "relvol": 4.9, "rules_version": 3, "symbol": "IRFC", "trade": {"status": "cancelled"}}
 {"atr": 82.7, "date": "2026-12-30", "direction": "UP", "or_high": 3334.9, "or_low": 3275.0, "relvol": 4.8, "rules_version": 3, "symbol": "TRENT", "trade": {"entry": 3334.9, "entry_i": 0, "exit_i": 380, "r": -0.42, "status": "closed"}}
 {"atr": 8.38, "date": "2026-12-30", "direction": "UP", "or_high": 415.4, "or_low": 403.5, "relvol": 4.6, "rules_version": 3, "symbol": "ABCAPITAL", "trade": {"entry": 415.4, "entry_i": 0, "exit_i": 170, "r": -1.0, "status": "stopped"}}
+{"atr": 166.72, "date": "2026-12-31", "direction": "UP", "or_high": 7346.5, "or_low": 7140.5, "relvol": 29.1, "rules_version": 3, "symbol": "POLYCAB", "trade": null}
+{"atr": 0.73, "date": "2026-12-31", "direction": "DOWN", "or_high": 22.05, "or_low": 20.47, "relvol": 15.8, "rules_version": 3, "symbol": "YESBANK", "trade": null}
+{"atr": 213.13, "date": "2026-12-31", "direction": "DOWN", "or_high": 10428.0, "or_low": 10335.0, "relvol": 14.1, "rules_version": 3, "symbol": "BAJAJ-AUTO", "trade": null}
+{"atr": 142.63, "date": "2026-12-31", "direction": "DOWN", "or_high": 2805.0, "or_low": 2770.0, "relvol": 13.7, "rules_version": 3, "symbol": "BOSCHLTD", "trade": null}
+{"atr": 119.76, "date": "2026-12-31", "direction": "UP", "or_high": 3760.2, "or_low": 3603.1, "relvol": 11.5, "rules_version": 3, "symbol": "KEI", "trade": null}
+{"atr": 25.81, "date": "2026-12-31", "direction": "UP", "or_high": 1058.8, "or_low": 1024.5, "relvol": 7.7, "rules_version": 3, "symbol": "HAVELLS", "trade": null}
+{"atr": 32.15, "date": "2026-12-31", "direction": "DOWN", "or_high": 1097.7, "or_low": 1051.1, "relvol": 6.8, "rules_version": 3, "symbol": "VOLTAS", "trade": null}
+{"atr": 24.66, "date": "2026-12-31", "direction": "DOWN", "or_high": 231.85, "or_low": 225.5, "relvol": 6.4, "rules_version": 3, "symbol": "PATANJALI", "trade": null}
+{"atr": 8.85, "date": "2026-12-31", "direction": "UP", "or_high": 286.9, "or_low": 278.4, "relvol": 6.1, "rules_version": 3, "symbol": "NATIONALUM", "trade": null}
+{"atr": 5.85, "date": "2026-12-31", "direction": "UP", "or_high": 227.74, "or_low": 221.5, "relvol": 6.0, "rules_version": 3, "symbol": "VEDL", "trade": null}
