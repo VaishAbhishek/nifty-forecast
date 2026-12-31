@@ -1,0 +1,31 @@
+{
+ "date": "2026-12-31",
+ "generated": "12:39",
+ "rules_version": "news-1",
+ "run": "1230",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "ADANIENT",
+   "direction": "NONE",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "no reaction",
+   "headline": "Adani Wind 5 MW turbine added to MNRE approved list (ALMM); release cites ~1,000 MW orders already secured, no value",
+   "news_time": "2026-12-31 11:34",
+   "reason_skipped": "Type approval, not a new order; turbine known since Apr 2026; no value disclosed; stock -0.5% from open, below VWAP, relvol 0.7"
+  },
+  {
+   "symbol": "DABUR",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "price up on FMCG rotation",
+   "headline": "Actions/orders disclosure (11:25); only known item is Rs 2.53 cr Karnataka GST order filed 30 Dec, immaterial",
+   "news_time": "2026-12-31 11:25",
+   "reason_skipped": "No material cause found; +2.1% with FMCG index +0.8%; already assessed at 1130 as fade candidate"
+  }
+ ]
+}
