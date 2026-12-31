@@ -1,0 +1,53 @@
+{
+ "date": "2026-12-31",
+ "generated": "13:32",
+ "rules_version": "news-1",
+ "run": "1330",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "ICICIGI",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "price UP +3.1%, range_pos 0.94, above VWAP, relvol 3.1, fut OI +3.5%; no news",
+   "headline": "Unusual move flagged 12:15 (+1.58% in 40 min, vol pace 4.8x) with no filing; searches found no dated news today",
+   "news_time": "",
+   "reason_skipped": "No cause found; move with no news is a fade candidate, never a momentum pick. Financials index +0.8%, life insurers flat."
+  },
+  {
+   "symbol": "ETERNAL",
+   "direction": "NONE",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "flat (+0.02%) after filing",
+   "headline": "Eternal informs of order from WB GST Deputy Commissioner and Gujarat State Tax Officer (13:26 IST); amount not in headline",
+   "news_time": "2026-12-31 13:26",
+   "reason_skipped": "Recurring state GST demand orders, historically small (single to tens of crores) vs market cap; company usually appeals; market ignoring."
+  },
+  {
+   "symbol": "NTPC",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "flat, below VWAP",
+   "headline": "COD of 15.75 MW part capacity, Vanki wind project (12:09 IST)",
+   "news_time": "2026-12-31 12:09",
+   "reason_skipped": "Immaterial capacity addition."
+  },
+  {
+   "symbol": "DABUR",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "+2.2%, near high",
+   "headline": "Flagged 10:35 with no filing; already assessed 1130/1230",
+   "news_time": "",
+   "reason_skipped": "Still no cause found; FMCG index +0.8%."
+  }
+ ]
+}
