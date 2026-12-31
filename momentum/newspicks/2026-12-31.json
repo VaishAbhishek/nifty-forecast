@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-31",
+ "generated": "09:46",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Flat Nifty (+0.15%) after hawkish Fed minutes; metals and copper-linked cables bid, pharma and consumer durables weak"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "YESBANK",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "high",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "SMBC Rs53,180cr preferential at Rs22.10, ~50% dilution; 26% open offer at Rs22.10",
+   "news_time": "2026-12-30 15:18",
+   "reason_skipped": "Already -6.7% (above 5.6% median news move); DOWN follow-through weak"
+  },
+  {
+   "symbol": "POLYCAB",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "US 15% tariff on refined copper from 1 Jan; cable makers rally on copper",
+   "news_time": "2026-12-31 03:33",
+   "reason_skipped": "+9.4% exceeds 90th-pct news move 6.6%; indirect read-across"
+  },
+  {
+   "symbol": "KEI",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "US 15% refined copper tariff; cable stocks rally",
+   "news_time": "2026-12-31 03:33",
+   "reason_skipped": "+7.8% already above 5.3% median news move; indirect link"
+  },
+  {
+   "symbol": "VOLTAS",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Copper tariff raises AC input-cost worry",
+   "news_time": "2026-12-31 03:33",
+   "reason_skipped": "Indirect cost link; bouncing off low; DOWN rule caution"
+  },
+  {
+   "symbol": "BLUESTARCO",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Copper tariff raises AC input-cost worry",
+   "news_time": "2026-12-31 03:33",
+   "reason_skipped": "Indirect cost link, unquantified; DOWN rule caution"
+  },
+  {
+   "symbol": "HAVELLS",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Copper tariff read-across (cables business)",
+   "news_time": "2026-12-31 03:33",
+   "reason_skipped": "Weak indirect link; sector down"
+  },
+  {
+   "symbol": "HINDALCO",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Metals short-covering; LME aluminium at 18-month low, copper tariff",
+   "news_time": "2026-12-31 04:40",
+   "reason_skipped": "No stock news; +4.9% near 90th-pct move; aluminium news negative"
+  },
+  {
+   "symbol": "NATIONALUM",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "LME aluminium hits lowest since Jun 2025 as EGA smelter restarts",
+   "news_time": "2026-12-31 04:40",
+   "reason_skipped": "Market ignoring it; stock +6.4% on metals bounce"
+  },
+  {
+   "symbol": "VEDL",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "Metals bounce; aluminium lows, copper tariff",
+   "news_time": "2026-12-31 04:40",
+   "reason_skipped": "No stock-specific news"
+  },
+  {
+   "symbol": "BHEL",
+   "direction": "UP",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "LNTP from OPGC for 2x660MW IB Stage-III; LNTP Rs100-150cr, full package not awarded",
+   "news_time": "2026-12-30 17:23",
+   "reason_skipped": "LNTP immaterial; full award not firm; modest reaction"
+  },
+  {
+   "symbol": "IRFC",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs8,000cr loan pacts with NTPC Mining, Sinnar Thermal",
+   "news_time": "2026-12-30 18:38",
+   "reason_skipped": "Small vs loan book; flat, below VWAP"
+  },
+  {
+   "symbol": "JSWENERGY",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "with",
+   "headline": "74:26 JV with KPCL for 1,600MW Godhna thermal plant",
+   "news_time": "2026-12-30 18:55",
+   "reason_skipped": "Long-dated, cost undisclosed; small reaction"
+  },
+  {
+   "symbol": "ZYDUSLIFE",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Formycon licence for Keytruda biosimilar in 21 European markets",
+   "news_time": "2026-12-30 20:11",
+   "reason_skipped": "No terms; stock near low, pharma weakest"
+  },
+  {
+   "symbol": "ATHERENERG",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Trial production starts at AURIC plant, ~5 lakh units/yr",
+   "news_time": "2026-12-30 17:09",
+   "reason_skipped": "Expected; market rejecting, -3.3% near low"
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs120cr GST demand and penalty FY23; will appeal",
+   "news_time": "2026-12-30 17:09",
+   "reason_skipped": "Immaterial (~0.3% revenue); stock up"
+  },
+  {
+   "symbol": "ICICIBANK",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Rs229cr GST demand plus Rs23cr penalty",
+   "news_time": "2026-12-30 16:38",
+   "reason_skipped": "Immaterial; stock up 1.3%"
+  },
+  {
+   "symbol": "SBILIFE",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "FY24 tax demand cut to Rs129cr from Rs538cr",
+   "news_time": "2026-12-31 07:48",
+   "reason_skipped": "Contingent liability only; market rejecting, near low"
+  },
+  {
+   "symbol": "MUTHOOTFIN",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "RBI FSR flags NBFC gold-loan stress, GNPA 2.1%",
+   "news_time": "2026-12-31 09:01",
+   "reason_skipped": "Market ignoring; stock up; fell 2.8% yesterday"
+  },
+  {
+   "symbol": "MANAPPURAM",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "RBI FSR flags NBFC gold-loan stress",
+   "news_time": "2026-12-31 09:01",
+   "reason_skipped": "Fell 6% yesterday; no follow-through; DOWN rule caution"
+  },
+  {
+   "symbol": "JSWSTEEL",
+   "direction": "DOWN",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "6.54cr shares allotted for Piombino merger (~2.6% equity)",
+   "news_time": "2026-12-30 16:28",
+   "reason_skipped": "Known scheme; stock up with metals"
+  },
+  {
+   "symbol": "UNITDSPR",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "UK spirits tariff cuts under CETA from 1 Jan",
+   "news_time": "2026-12-31 08:22",
+   "reason_skipped": "Small cuts, known deal; stock up"
+  },
+  {
+   "symbol": "POWERGRID",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Acquires Humnabad transmission SPV for Rs6.26cr",
+   "news_time": "2026-12-30 18:53",
+   "reason_skipped": "Immaterial"
+  },
+  {
+   "symbol": "ADANIPOWER",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Rs16.99cr CGST demand",
+   "news_time": "2026-12-30 19:58",
+   "reason_skipped": "Immaterial"
+  },
+  {
+   "symbol": "PIDILITIND",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs2.11cr GST penalty",
+   "news_time": "2026-12-30 15:40",
+   "reason_skipped": "Immaterial"
+  },
+  {
+   "symbol": "SUZLON",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Price-move clarification: no undisclosed event",
+   "news_time": "2026-12-30 15:56",
+   "reason_skipped": "No news"
+  },
+  {
+   "symbol": "CUPID",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "against",
+   "headline": "Second day at lower circuit after F&O debut; no news found",
+   "news_time": "2026-12-31 09:15",
+   "reason_skipped": "No news found; locked at circuit"
+  }
+ ]
+}
