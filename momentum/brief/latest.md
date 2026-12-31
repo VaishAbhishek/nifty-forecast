@@ -1,36 +1,36 @@
-# F&O momentum data for 2026-12-30
+# F&O momentum data for 2026-12-31
 
-Built 08:10 on the VM from Upstox. 224 stocks, 0 failed. Prices are the last completed session (2026-12-29).
+Built 08:10 on the VM from Upstox. 224 stocks, 0 failed. Prices are the last completed session (2026-12-30).
 Numbers here are measured. Reasons are not: this file cannot tell why a stock moved.
 
 Notes: BSE filings not read (HTTP 403 for https://api.bseindia.com/BseIndiaAPI/api/AnnSubCategoryGetData/w: <); the report's web search is the fallback
 
 ## Market
 
-- Nifty: close 25274.8, last day -0.46%, 5 days -1.13%. Regime: **drift** (10-day efficiency 0.58, against 20/50-day averages: mixed).
-- India VIX: 13.10.
-- Momentum crash risk: **normal** (Nifty -2.6% from its 20-day high, above its 50-day average; VIX 0.86 times its 60-day median).
-- Expected index gap: +0.26% (GIFT Nifty 25492.5 against the Nifty futures close 25427.2; GIFT's own change +0.19%). An estimate, not the open.
-- Overnight: brent -1.43%, nasdaq -0.63%, spx -0.37%, usdinr +0.09%.
-- Flows (units as Upstox reports them): FII cash net +4731 (2026-12-29); DII cash net -2094 (2026-12-29); FII index futures 22% long; FII stock futures 55% long.
-- Sector indices, last session and 5 sessions: Bank -0.9% / -0.1%, Financials -0.4% / -0.6%, IT -0.4% / -3.0%, Auto -0.1% / -1.0%, Pharma +0.5% / +1.5%, Metal -0.6% / -1.2%, FMCG -0.3% / -2.1%, Energy -0.4% / -0.7%, Realty -0.9% / -1.4%.
+- Nifty: close 25078.7, last day -0.78%, 5 days -1.52%. Regime: **drift** (10-day efficiency 0.63, against 20/50-day averages: mixed).
+- India VIX: 13.39.
+- Momentum crash risk: **normal** (Nifty -3.4% from its 20-day high, above its 50-day average; VIX 0.88 times its 60-day median).
+- Expected index gap: +0.03% (GIFT Nifty 25237.5 against the Nifty futures close 25230.0; GIFT's own change -1.00%). An estimate, not the open.
+- Overnight: brent -2.12%, nasdaq -1.05%, spx -0.99%, usdinr +0.12%.
+- Flows (units as Upstox reports them): FII cash net -369 (2026-12-30); DII cash net +2479 (2026-12-30); FII index futures 22% long; FII stock futures 56% long.
+- Sector indices, last session and 5 sessions: Bank -0.3% / -0.1%, Financials -1.5% / -1.4%, IT -0.0% / -3.1%, Auto -0.8% / -1.4%, Pharma -0.2% / +0.5%, Metal -2.2% / -3.1%, FMCG -1.8% / -3.3%, Energy -1.1% / -1.3%, Realty +0.0% / -0.9%.
 
-## What past gaps did next (all F&O stocks, about one year, 21572 gaps)
+## What past gaps did next (all F&O stocks, about one year, 21578 gaps)
 
 Kept going = closed beyond the open in the gap's direction. Filled = traded back to the previous close that day.
 
 | Gap | Count | Kept going | Filled | Average open-to-close in the gap's direction |
 |---|---|---|---|---|
-| down 0.5-1% | 5333 | 50% | 64% | +0.03% |
-| down 1-2% | 2771 | 52% | 41% | +0.18% |
+| down 0.5-1% | 5339 | 50% | 64% | +0.04% |
+| down 1-2% | 2776 | 52% | 41% | +0.18% |
 | down 2-4% | 966 | 43% | 29% | -0.32% |
-| down 4+% | 209 | 35% | 14% | -0.71% |
-| up 0.5-1% | 7392 | 46% | 70% | -0.03% |
-| up 1-2% | 3492 | 50% | 46% | +0.07% |
+| down 4+% | 210 | 35% | 14% | -0.73% |
+| up 0.5-1% | 7388 | 46% | 70% | -0.03% |
+| up 1-2% | 3490 | 50% | 46% | +0.07% |
 | up 2-4% | 1064 | 52% | 25% | +0.20% |
 | up 4+% | 345 | 41% | 8% | -0.42% |
 
-Futures open interest source: end-of-day snapshot of 2026-12-29.
+Futures open interest source: end-of-day snapshot of 2026-12-30.
 
 ## Swing candidates (rules v3)
 
@@ -40,24 +40,24 @@ the base. Shorts (weak momentum near the 52-week low) need futures or puts.
 
 | Stock | Dir | Momentum pct | Setup | Volume drying up | Close | Trigger | Stop | Target 2R | Risk (ATRs) | From 52w high | 5d | Options IV vs realised | Expiry |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DIVISLAB | UP | 100 | tight base | yes | 13253.0 | 13308.7 | 12505.0 | 14916.1 | 2.8 | -0% | +5.2% | 1.41 | 2027-01-25 |
-| LAURUSLABS | UP | 100 | tight base | no | 2871.7 | 2939.6 | 2656.3 | 3506.2 | 3.4 | -2% | +6.7% | 0.87 | 2027-01-25 |
-| ATHERENERG | UP | 99 | tight base | yes | 2160.0 | 2261.1 | 2004.4 | 2774.4 | 3.5 | -4% | -2.0% | 1.34 | 2027-01-25 |
-| SONACOMS | UP | 98 | tight base | yes | 1010.0 | 1018.9 | 961.4 | 1133.9 | 2.3 | -1% | +2.5% | 1.09 | 2027-01-25 |
-| ANANDRATHI | UP | 98 | pullback | yes | 2485.0 | 2522.1 | 2435.7 | 2695.0 | 1.8 | -4% | -1.0% | 1.03 | 2027-01-25 |
-| NAVINFLUOR | UP | 97 | tight base | yes | 11730.0 | 12122.2 | 11460.0 | 13446.5 | 2.1 | -3% | -0.1% | 1.09 | 2027-01-25 |
-| ACUTAAS | UP | 96 | tight base | no | 4468.3 | 4580.8 | 4145.6 | 5451.2 | 3.4 | -2% | +2.6% | 1.79 | 2027-01-25 |
-| ETERNAL | UP | 96 | tight base | yes | 412.4 | 415.0 | 394.5 | 456.0 | 2.1 | -0% | +2.7% | 1.07 | 2027-01-25 |
-| LENSKART | UP | 96 | tight base | yes | 715.5 | 737.7 | 696.0 | 821.2 | 2.7 | -6% | +0.3% | - | 2027-01-25 |
-| KALYANKJIL | UP | 95 | tight base | yes | 726.0 | 736.4 | 680.0 | 849.2 | 2.3 | -1% | +6.1% | 1.14 | 2027-01-25 |
-| AUROPHARMA | UP | 95 | tight base | no | 1950.1 | 1982.0 | 1870.7 | 2204.6 | 2.8 | -1% | +0.6% | 1.21 | 2027-01-25 |
-| MCX | UP | 94 | tight base | yes | 3869.0 | 4187.6 | 3801.3 | 4960.1 | 3.1 | -7% | -4.6% | 1.23 | 2027-01-25 |
-| NBCC | DOWN | 1 | tight base | no | 70.7 | 70.0 | 74.5 | 60.9 | 2.7 | -44% | -1.6% | 2.25 | 2027-01-25 |
-| PATANJALI | DOWN | 1 | tight base | no | 297.0 | 289.2 | 356.7 | 154.1 | 3.5 | -49% | -2.9% | 0.69 | 2027-01-25 |
-| RVNL | DOWN | 3 | tight base | no | 179.8 | 176.3 | 188.1 | 152.6 | 2.3 | -55% | -1.1% | 2.05 | 2027-01-25 |
-| VMM | DOWN | 4 | tight base | no | 85.5 | 75.7 | 87.0 | 53.3 | 3.1 | -38% | +0.3% | 0.79 | 2027-01-25 |
-| TMPV | DOWN | 4 | tight base | yes | 247.3 | 243.8 | 265.4 | 200.7 | 3.4 | -39% | -1.5% | 1.29 | 2027-01-25 |
-| TATAPOWER | DOWN | 7 | tight base | yes | 316.1 | 313.0 | 330.6 | 277.8 | 3.5 | -32% | -2.5% | 1.39 | 2027-01-25 |
+| DIVISLAB | UP | 100 | tight base | no | 13290.0 | 13327.9 | 12505.0 | 14973.7 | 2.8 | -0% | +2.8% | 1.47 | 2027-01-25 |
+| ATHERENERG | UP | 99 | tight base | yes | 2100.0 | 2261.0 | 2027.2 | 2728.7 | 3.2 | -7% | -2.8% | 1.43 | 2027-01-25 |
+| NAVINFLUOR | UP | 97 | tight base | yes | 11665.0 | 12120.4 | 11457.0 | 13447.3 | 2.2 | -4% | +0.2% | 1.13 | 2027-01-25 |
+| LENSKART | UP | 96 | tight base | no | 745.0 | 746.7 | 696.0 | 848.0 | 3.1 | -2% | +4.6% | 1.59 | 2027-01-25 |
+| ACUTAAS | UP | 96 | tight base | no | 4200.0 | 4582.7 | 4145.6 | 5457.0 | 3.0 | -8% | -5.5% | 1.47 | 2027-01-25 |
+| ETERNAL | UP | 96 | tight base | yes | 413.5 | 416.3 | 394.5 | 460.0 | 2.6 | -0% | +3.9% | 1.17 | 2027-01-25 |
+| AUROPHARMA | UP | 95 | tight base | no | 1948.0 | 1982.0 | 1870.7 | 2204.6 | 2.8 | -2% | -0.7% | 1.23 | 2027-01-25 |
+| KALYANKJIL | UP | 94 | tight base | yes | 715.0 | 736.4 | 680.0 | 849.1 | 2.4 | -3% | +2.0% | 1.33 | 2027-01-25 |
+| MCX | UP | 94 | tight base | yes | 3809.8 | 4187.4 | 3780.0 | 5002.1 | 3.3 | -9% | -4.8% | 1.27 | 2027-01-25 |
+| NYKAA | UP | 93 | tight base | no | 383.8 | 388.0 | 369.6 | 424.7 | 1.9 | -1% | +0.5% | 1.12 | 2027-01-25 |
+| KOTAKBANK | UP | 92 | tight base | yes | 506.3 | 528.6 | 506.3 | 573.1 | 2.1 | -6% | -1.6% | 1.33 | 2027-01-25 |
+| COFORGE | UP | 92 | tight base | yes | 2291.0 | 2359.6 | 2168.4 | 2741.8 | 2.9 | -3% | -0.8% | 1.02 | 2027-01-25 |
+| PIIND | DOWN | 0 | tight base | yes | 1250.0 | 1230.6 | 1368.9 | 953.9 | 2.5 | -63% | -1.6% | 0.59 | 2027-01-25 |
+| RVNL | DOWN | 3 | tight base | no | 172.8 | 171.3 | 188.1 | 137.7 | 2.9 | -57% | -4.9% | 1.75 | 2027-01-25 |
+| VMM | DOWN | 3 | tight base | no | 84.1 | 75.7 | 87.0 | 53.3 | 3.1 | -39% | +2.2% | 0.78 | 2027-01-25 |
+| TMPV | DOWN | 4 | tight base | yes | 249.4 | 240.3 | 262.4 | 196.0 | 3.3 | -39% | -0.5% | 1.49 | 2027-01-25 |
+| IRFC | DOWN | 7 | tight base | no | 74.6 | 73.6 | 79.2 | 62.5 | 2.5 | -46% | -2.3% | 2.69 | 2027-01-25 |
+| RECLTD | DOWN | 10 | tight base | yes | 275.0 | 270.7 | 289.6 | 233.0 | 3.0 | -29% | -1.2% | 1.66 | 2027-01-25 |
 
 ## Industry strength among F&O stocks (source: NSE Nifty 500 list)
 
@@ -65,23 +65,23 @@ Ranked by median 20-session strength against Nifty. Industries need 3+ F&O membe
 
 | Rank | Industry | Members | Median last day | Median 5d | Median vs Nifty 20d | Share up 5d |
 |---|---|---|---|---|---|---|
-| 1 | Healthcare | 18 | +0.1% | +0.5% | +8.1% | 61% |
-| 2 | Chemicals | 7 | -1.2% | -0.4% | +2.3% | 0% |
-| 3 | Automobile and Auto Components | 16 | +0.2% | -0.9% | +2.2% | 44% |
-| 4 | Consumer Services | 10 | -0.5% | -1.1% | +1.4% | 50% |
-| 5 | Oil Gas & Consumable Fuels | 9 | -0.5% | -0.4% | +0.0% | 33% |
-| 6 | Financial Services | 56 | -0.4% | -0.7% | -0.6% | 41% |
-| 7 | Consumer Durables | 10 | -0.3% | -2.3% | -0.7% | 30% |
-| 8 | Capital Goods | 28 | -0.9% | -3.1% | -0.9% | 18% |
-| 9 | Metals & Mining | 11 | -0.3% | -1.4% | -1.4% | 18% |
-| 10 | Power | 8 | -0.6% | -0.7% | -1.6% | 25% |
-| 11 | Information Technology | 13 | -0.3% | -3.5% | -2.0% | 0% |
-| 12 | Construction | 3 | -0.8% | -1.6% | -2.2% | 0% |
-| 13 | Services | 5 | -0.3% | -1.1% | -2.8% | 20% |
-| 14 | Fast Moving Consumer Goods | 15 | -0.9% | -2.5% | -4.1% | 0% |
-| 15 | Realty | 6 | -1.3% | -2.7% | -5.0% | 33% |
-| 16 | Telecommunication | 3 | -0.6% | -3.4% | -5.6% | 0% |
-| 17 | Construction Materials | 4 | -0.7% | -0.2% | -8.3% | 25% |
+| 1 | Healthcare | 18 | -0.1% | +0.1% | +7.4% | 56% |
+| 2 | Automobile and Auto Components | 16 | -0.9% | -0.2% | +2.6% | 44% |
+| 3 | Consumer Services | 10 | +0.3% | +1.9% | +2.3% | 70% |
+| 4 | Chemicals | 7 | -1.2% | -1.6% | +1.7% | 29% |
+| 5 | Oil Gas & Consumable Fuels | 9 | +0.1% | -0.0% | +1.0% | 44% |
+| 6 | Financial Services | 56 | -1.2% | -0.7% | -1.7% | 41% |
+| 7 | Services | 5 | +0.4% | +0.5% | -1.8% | 60% |
+| 8 | Power | 8 | -1.2% | -1.3% | -1.9% | 38% |
+| 9 | Information Technology | 13 | -0.1% | -3.3% | -2.6% | 0% |
+| 10 | Metals & Mining | 11 | -2.5% | -2.8% | -2.8% | 0% |
+| 11 | Realty | 6 | +0.2% | -1.7% | -3.2% | 17% |
+| 12 | Capital Goods | 28 | -2.6% | -4.1% | -3.2% | 11% |
+| 13 | Telecommunication | 3 | -0.5% | -2.0% | -4.4% | 0% |
+| 14 | Consumer Durables | 10 | -2.9% | -4.0% | -4.4% | 10% |
+| 15 | Construction Materials | 4 | +0.3% | +0.2% | -6.1% | 50% |
+| 16 | Fast Moving Consumer Goods | 15 | -1.9% | -3.4% | -6.6% | 7% |
+| 17 | Construction | 3 | -3.5% | -4.4% | -7.3% | 0% |
 
 ## Industry and peers of focus and swing stocks
 
@@ -90,169 +90,203 @@ When a stock has news, check whether its peers have moved yet.
 
 | Stock | Industry (rank) | Peers (correlation) | Peers' last day |
 |---|---|---|---|
-| TATACONSUM | Fast Moving Consumer Goods (14) | - | - |
-| BANDHANBNK | Financial Services (6) | UJJIVANSFB 0.50, CAMS 0.46, SHRIRAMFIN 0.45 | UJJIVANSFB +0.8%, CAMS -0.7%, SHRIRAMFIN -1.1% |
-| DIVISLAB | Healthcare (1) | LAURUSLABS 0.54, MANKIND 0.49, AUROPHARMA 0.49 | LAURUSLABS +1.1%, MANKIND -0.5%, AUROPHARMA +1.0% |
-| BEL | Capital Goods (8) | BDL 0.52, HAL 0.50, ADANIPOWER 0.49, MAZDOCK 0.45 | BDL -2.7%, HAL -3.4%, ADANIPOWER -0.7%, MAZDOCK -0.8% |
-| ASHOKLEY | Capital Goods (8) | - | - |
-| HBLENGINE | Capital Goods (8) | - | - |
-| UPL | Chemicals (2) | IRFC 0.59, SUZLON 0.57, RVNL 0.47, BHEL 0.45 | IRFC -1.8%, SUZLON -0.6%, RVNL -1.6%, BHEL +0.1% |
-| AMBUJACEM | Construction Materials (17) | SHREECEM 0.50, ULTRACEMCO 0.49 | SHREECEM +0.2%, ULTRACEMCO -0.9% |
+| CUPID | Fast Moving Consumer Goods (16) | PATANJALI 0.49, SAIL 0.47 | PATANJALI -23.1%, SAIL -6.7% |
+| KAYNES | Capital Goods (12) | SAIL 0.53, IDEA 0.52, NMDC 0.46, LLOYDSME 0.46 | SAIL -6.7%, IDEA -5.4%, NMDC -3.5%, LLOYDSME -6.5% |
+| PATANJALI | Fast Moving Consumer Goods (16) | CUPID 0.49 | CUPID -23.0% |
+| NATIONALUM | Metals & Mining (10) | HINDALCO 0.61, RVNL 0.56, JINDALSTEL 0.52, KPITTECH 0.52, HINDZINC 0.52 | HINDALCO -3.0%, RVNL -3.9%, JINDALSTEL -1.4%, KPITTECH -1.4%, HINDZINC -0.1% |
+| BIOCON | Healthcare (1) | SONACOMS 0.48 | SONACOMS +2.4% |
+| POLYCAB | Capital Goods (12) | KEI 0.73, ATHERENERG 0.57, CGPOWER 0.55, BHEL 0.54, ENRIN 0.53 | KEI -2.7%, ATHERENERG -2.8%, CGPOWER -5.3%, BHEL -6.2%, ENRIN -1.3% |
+| GROWW | Financial Services (6) | MOTILALOFS 0.47 | MOTILALOFS +0.0% |
+| NYKAA | Consumer Services (3) | SOLARINDS 0.53 | SOLARINDS +2.6% |
+| GLENMARK | Healthcare (1) | - | - |
 | SUNPHARMA | Healthcare (1) | - | - |
-| COLPAL | Fast Moving Consumer Goods (14) | BRITANNIA 0.61, DABUR 0.59, HINDUNILVR 0.50, RECLTD 0.49, BLUESTARCO 0.49 | BRITANNIA +1.6%, DABUR -0.9%, HINDUNILVR +0.0%, RECLTD -0.5%, BLUESTARCO +0.0% |
-| YESBANK | Financial Services (6) | NESTLEIND 0.49, CANBK 0.46 | NESTLEIND -0.3%, CANBK -2.5% |
-| LAURUSLABS | Healthcare (1) | DIVISLAB 0.54, AUROPHARMA 0.46 | DIVISLAB +2.3%, AUROPHARMA +1.0% |
-| ATHERENERG | Automobile and Auto Components (3) | POLYCAB 0.56, ENRIN 0.49, MANKIND 0.48, GVT&D 0.47, SONACOMS 0.45 | POLYCAB +0.2%, ENRIN +0.4%, MANKIND -0.5%, GVT&D -0.1%, SONACOMS +0.5% |
-| SONACOMS | Automobile and Auto Components (3) | MOTHERSON 0.53, PGEL 0.52, MANKIND 0.50, TIINDIA 0.47, ACUTAAS 0.47 | MOTHERSON +0.2%, PGEL -0.8%, MANKIND -0.5%, TIINDIA -0.2%, ACUTAAS -0.5% |
-| ANANDRATHI | Financial Services (6) | - | - |
-| NAVINFLUOR | Chemicals (2) | - | - |
-| ACUTAAS | Healthcare (1) | SONACOMS 0.47 | SONACOMS +0.5% |
-| ETERNAL | Consumer Services (4) | - | - |
-| LENSKART | Consumer Services (4) | GMRAIRPORT 0.46 | GMRAIRPORT -0.3% |
-| KALYANKJIL | Consumer Durables (7) | HINDZINC 0.48, MUTHOOTFIN 0.45 | HINDZINC -1.2%, MUTHOOTFIN +1.5% |
-| AUROPHARMA | Healthcare (1) | DIVISLAB 0.49, LAURUSLABS 0.46, SONACOMS 0.46 | DIVISLAB +2.3%, LAURUSLABS +1.1%, SONACOMS +0.5% |
-| MCX | Financial Services (6) | BSE 0.54, ANGELONE 0.46, CDSL 0.46 | BSE +0.2%, ANGELONE +2.1%, CDSL +0.1% |
-| NBCC | Construction (12) | DELHIVERY 0.70, IRFC 0.66, RVNL 0.65, DIXON 0.62, JIOFIN 0.59 | DELHIVERY +0.6%, IRFC -1.8%, RVNL -1.6%, DIXON -1.7%, JIOFIN -1.1% |
-| PATANJALI | Fast Moving Consumer Goods (14) | - | - |
-| RVNL | Construction (12) | IRFC 0.84, NBCC 0.65, HINDZINC 0.65, SUZLON 0.63, BDL 0.59 | IRFC -1.8%, NBCC -0.5%, HINDZINC -1.2%, SUZLON -0.6%, BDL -2.7% |
-| VMM | Consumer Services (4) | SIEMENS 0.46, GVT&D 0.45, CGPOWER 0.45 | SIEMENS +0.2%, GVT&D -0.1%, CGPOWER -0.6% |
-| TMPV | Automobile and Auto Components (3) | RVNL 0.46 | RVNL -1.6% |
-| TATAPOWER | Power (10) | JSWENERGY 0.54, NBCC 0.51, IRFC 0.48 | JSWENERGY +0.2%, NBCC -0.5%, IRFC -1.8% |
+| DIVISLAB | Healthcare (1) | LAURUSLABS 0.50, MANKIND 0.49, AUROPHARMA 0.49 | LAURUSLABS -8.4%, MANKIND -1.9%, AUROPHARMA -0.1% |
+| LENSKART | Consumer Services (3) | - | - |
+| DIXON | Consumer Durables (14) | NBCC 0.64, NATIONALUM 0.52, DELHIVERY 0.51, UJJIVANSFB 0.49, RVNL 0.48 | NBCC -3.5%, NATIONALUM -5.8%, DELHIVERY +0.4%, UJJIVANSFB -2.8%, RVNL -3.9% |
+| LLOYDSME | Metals & Mining (10) | IDEA 0.48, MANAPPURAM 0.47, KAYNES 0.46 | IDEA -5.4%, MANAPPURAM -6.0%, KAYNES -9.9% |
+| SYRMA | Capital Goods (12) | TDPOWERSYS 0.51, GODFRYPHLP 0.45 | TDPOWERSYS -4.5%, GODFRYPHLP -1.2% |
+| YESBANK | Financial Services (6) | NESTLEIND 0.49, CANBK 0.46 | NESTLEIND +0.1%, CANBK +0.4% |
+| SONACOMS | Automobile and Auto Components (2) | MOTHERSON 0.51, MANKIND 0.51, AUROPHARMA 0.48, BIOCON 0.48, PGEL 0.47 | MOTHERSON -0.8%, MANKIND -1.9%, AUROPHARMA -0.1%, BIOCON +3.8%, PGEL -4.4% |
+| PHOENIXLTD | Realty (11) | DLF 0.58, PRESTIGE 0.52, OBEROIRLTY 0.50, GODREJPROP 0.47 | DLF -0.9%, PRESTIGE -0.8%, OBEROIRLTY -0.7%, GODREJPROP +1.1% |
+| ATHERENERG | Automobile and Auto Components (2) | POLYCAB 0.57, ENRIN 0.52, MANKIND 0.50, GVT&D 0.49 | POLYCAB -5.1%, ENRIN -1.3%, MANKIND -1.9%, GVT&D -6.3% |
+| NAVINFLUOR | Chemicals (4) | - | - |
+| ACUTAAS | Healthcare (1) | LAURUSLABS 0.50, MANKIND 0.48 | LAURUSLABS -8.4%, MANKIND -1.9% |
+| ETERNAL | Consumer Services (3) | - | - |
+| AUROPHARMA | Healthcare (1) | DIVISLAB 0.49, SONACOMS 0.48 | DIVISLAB +0.3%, SONACOMS +2.4% |
+| KALYANKJIL | Consumer Durables (14) | HINDZINC 0.47, KEI 0.46, MUTHOOTFIN 0.46 | HINDZINC -0.1%, KEI -2.7%, MUTHOOTFIN -2.8% |
+| MCX | Financial Services (6) | BSE 0.52, ANGELONE 0.48, CDSL 0.46 | BSE -6.3%, ANGELONE -3.5%, CDSL -2.6% |
+| KOTAKBANK | Financial Services (6) | - | - |
+| COFORGE | Information Technology (9) | PERSISTENT 0.72 | PERSISTENT +0.5% |
+| PIIND | Chemicals (4) | CUMMINSIND 0.61, BHARATFORG 0.52, OIL 0.49, SOLARINDS 0.45 | CUMMINSIND -5.3%, BHARATFORG -3.9%, OIL +0.9%, SOLARINDS +2.6% |
+| RVNL | Construction (17) | IRFC 0.82, NBCC 0.66, SUZLON 0.65, HINDZINC 0.62, CGPOWER 0.61 | IRFC -1.1%, NBCC -3.5%, SUZLON -4.8%, HINDZINC -0.1%, CGPOWER -5.3% |
+| VMM | Consumer Services (3) | SIEMENS 0.47 | SIEMENS -1.2% |
+| TMPV | Automobile and Auto Components (2) | - | - |
+| IRFC | Financial Services (6) | RVNL 0.82, NBCC 0.66, SUZLON 0.58, UPL 0.57, CONCOR 0.54 | RVNL -3.9%, NBCC -3.5%, SUZLON -4.8%, UPL -3.1%, CONCOR -2.2% |
+| RECLTD | Financial Services (6) | PFC 0.72, RVNL 0.53, COLPAL 0.50, IRFC 0.48 | PFC -0.9%, RVNL -3.9%, COLPAL -1.0%, IRFC -1.1% |
 
 ## Focus list: stocks on two or more lists below
 
 | Stock | Close | Last day | In ATRs | Volume | Close in range | 5d | 20d | ATR | Futures OI | Est. gap | Options: 1-day move | From 52w high | Trend, flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| TATACONSUM | 1095.8 | -2.6% | -1.0 | 3.7x | 0.78 | -5.1% | -1.5% | 2.7% | +3% short build-up | +0.1% | 1.6% | -15% | mixed 20d-down |
-| BANDHANBNK | 145.1 | -3.6% | -1.1 | 4.7x | 0.27 | -5.1% | -14.3% | 3.3% | -28% long unwinding | +0.3% | 3.9% | -34% | down 20d-down |
-| DIVISLAB | 13253.0 | +2.3% | +1.0 | 1.5x | 0.93 | +5.2% | +9.0% | 2.2% | -28% short covering | +0.1% | 1.9% | -0% | up 20d-up |
-| BEL | 400.0 | -3.3% | -1.5 | 1.3x | 0.14 | -6.1% | -2.6% | 2.3% | -15% long unwinding | +0.1% | 1.6% | -16% | mixed 20d-down |
-| ASHOKLEY | 134.2 | -3.4% | -1.5 | 1.3x | 0.00 | -6.8% | -11.8% | 2.4% | -33% long unwinding | +0.3% | 2.1% | -38% | down 20d-down |
-| HBLENGINE | 740.2 | +3.4% | +1.2 | 1.8x | 0.93 | +2.7% | +0.3% | 2.8% | - | +0.0% | - | -25% | mixed |
-| UPL | 477.7 | -2.5% | -0.9 | 0.6x | 0.00 | -4.2% | -16.1% | 3.0% | -26% long unwinding | +0.1% | 1.8% | -41% | down 20d-down |
-| AMBUJACEM | 327.1 | -1.4% | -0.5 | 4.4x | 0.24 | +0.9% | -16.8% | 3.2% | -21% long unwinding | +0.3% | 6.5% | -43% | down NR7 |
-| SUNPHARMA | 2167.5 | +0.9% | +0.4 | 1.0x | 0.66 | +0.3% | +10.0% | 2.0% | +7% long build-up | +0.2% | 1.3% | -1% | up |
-| COLPAL | 1593.8 | -0.6% | -0.2 | 1.7x | 0.61 | -5.4% | -12.4% | 2.4% | -50% long unwinding | +0.3% | 1.5% | -31% | down 20d-down |
-| YESBANK | 21.2 | +0.1% | +0.0 | 1.9x | 0.70 | +14.8% | +18.4% | 3.5% | -47% short covering | +0.1% | 3.0% | -18% | up |
+| CUPID | 292.1 | -23.0% | -2.9 | 5.2x | 0.18 | -27.5% | -32.3% | 10.4% | - | +0.0% | 8.4% | -39% | mixed 20d-down |
+| KAYNES | 2328.0 | -9.9% | -2.9 | 4.5x | 0.10 | -10.1% | -14.4% | 3.9% | +21% short build-up | +0.0% | 9.3% | -49% | down 20d-down |
+| PATANJALI | 228.4 | -23.1% | -2.8 | 6.6x | 0.12 | -24.1% | -42.9% | 10.8% | -1% | +0.0% | 5.8% | -61% | down 20d-down |
+| NATIONALUM | 271.4 | -5.8% | -2.0 | 6.6x | 0.16 | -8.6% | -11.5% | 3.1% | +22% short build-up | +0.0% | 2.2% | -39% | down 20d-down |
+| BIOCON | 448.4 | +3.8% | +1.4 | 1.8x | 1.00 | +3.8% | +20.5% | 2.6% | +6% long build-up | +0.0% | 1.8% | +0% | up 20d-up |
+| POLYCAB | 6749.5 | -5.1% | -2.4 | 3.8x | 0.00 | -7.0% | -10.9% | 2.3% | +17% short build-up | +0.0% | 4.7% | -33% | down 20d-down |
+| GROWW | 253.9 | +3.5% | +1.1 | 1.5x | 1.00 | +7.9% | +12.5% | 2.9% | - | +0.0% | 2.7% | +0% | up 20d-up |
+| NYKAA | 383.8 | +2.6% | +1.0 | 4.6x | 0.90 | +0.5% | +6.9% | 2.5% | +11% long build-up | +0.0% | 1.9% | -1% | up |
+| GLENMARK | 3412.5 | +3.0% | +1.0 | 1.9x | 1.00 | +2.5% | +17.1% | 3.0% | +4% long build-up | +0.0% | 2.6% | +0% | up 20d-up |
+| SUNPHARMA | 2206.2 | +1.8% | +0.8 | 1.6x | 1.00 | +2.6% | +15.3% | 2.1% | +5% long build-up | +0.0% | 1.3% | +0% | up 20d-up |
+| DIVISLAB | 13290.0 | +0.3% | +0.1 | 4.3x | 0.98 | +2.8% | +9.5% | 2.2% | -0% | +0.0% | 1.9% | -0% | up 20d-up |
+| LENSKART | 745.0 | +4.1% | +1.8 | 4.5x | 1.00 | +4.6% | +2.3% | 2.2% | - | +0.0% | 2.6% | -2% | up |
+| DIXON | 11400.0 | -5.9% | -1.7 | 11.8x | 0.71 | -9.6% | -14.3% | 3.7% | +8% short build-up | +0.0% | 2.3% | -24% | mixed 20d-down |
+| LLOYDSME | 1445.9 | -6.5% | -1.7 | 9.7x | 0.04 | -4.7% | -4.0% | 4.2% | - | +0.0% | 3.4% | -32% | down 20d-down |
+| SYRMA | 1709.0 | +5.4% | +1.2 | 2.3x | 1.00 | +1.1% | +5.8% | 4.1% | +22% long build-up | +0.0% | 3.1% | -6% | up |
+| YESBANK | 22.0 | +3.8% | +1.1 | 2.0x | 1.00 | +20.2% | +24.2% | 3.5% | +8% long build-up | +0.0% | 2.8% | -15% | up 20d-up |
+| SONACOMS | 1034.0 | +2.4% | +0.9 | 3.0x | 1.00 | +7.0% | +9.7% | 2.5% | +2% | +0.0% | 1.9% | +0% | up 20d-up |
+| PHOENIXLTD | 2402.3 | +1.7% | +0.5 | 5.7x | 0.40 | +7.9% | +6.9% | 3.1% | +33% long build-up | +0.0% | 2.1% | -6% | up |
 
 ## Biggest up-moves last session (in units of the stock's normal daily range)
 
 | Stock | Close | Last day | In ATRs | Volume | Close in range | 5d | 20d | ATR | Futures OI | Est. gap | Options: 1-day move | From 52w high | Trend, flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| HBLENGINE | 740.2 | +3.4% | +1.2 | 1.8x | 0.93 | +2.7% | +0.3% | 2.8% | - | +0.0% | - | -25% | mixed |
-| ICICIGI | 1705.0 | +2.4% | +1.1 | 0.7x | 1.00 | +4.1% | -2.2% | 2.0% | -28% short covering | +0.1% | - | -16% | up |
-| DIVISLAB | 13253.0 | +2.3% | +1.0 | 1.5x | 0.93 | +5.2% | +9.0% | 2.2% | -28% short covering | +0.1% | 1.9% | -0% | up 20d-up |
+| TATAPOWER | 326.0 | +3.1% | +1.8 | 1.1x | 1.00 | +1.1% | -1.2% | 1.7% | +1% | +0.0% | - | -30% | mixed |
+| LENSKART | 745.0 | +4.1% | +1.8 | 4.5x | 1.00 | +4.6% | +2.3% | 2.2% | - | +0.0% | 2.6% | -2% | up |
+| PAYTM | 1700.0 | +4.6% | +1.6 | 2.0x | 1.00 | +4.2% | -6.4% | 2.8% | +2% | +0.0% | - | -13% | mixed |
+| DMART | 3520.0 | +3.2% | +1.5 | 1.9x | 1.00 | +1.8% | -1.8% | 2.1% | +2% | +0.0% | - | -24% | up |
+| BIOCON | 448.4 | +3.8% | +1.4 | 1.8x | 1.00 | +3.8% | +20.5% | 2.6% | +6% long build-up | +0.0% | 1.8% | +0% | up 20d-up |
+| NHPC | 78.5 | +2.6% | +1.4 | 1.3x | 1.00 | +1.9% | -1.9% | 1.8% | -0% | +0.0% | - | -10% | up |
+| POWERGRID | 273.7 | +2.6% | +1.4 | 1.5x | 1.00 | +2.0% | +0.8% | 1.9% | +1% | +0.0% | - | -16% | up |
+| RADICO | 4350.0 | +3.9% | +1.3 | 3.4x | 0.96 | +2.6% | -5.4% | 2.9% | +2% | +0.0% | - | -10% | down |
+| FEDERALBNK | 345.0 | +2.9% | +1.3 | 1.7x | 1.00 | +2.1% | -5.0% | 2.2% | +2% | +0.0% | - | -9% | down |
+| SYRMA | 1709.0 | +5.4% | +1.2 | 2.3x | 1.00 | +1.1% | +5.8% | 4.1% | +22% long build-up | +0.0% | 3.1% | -6% | up |
 
 ## Biggest down-moves last session
 
 | Stock | Close | Last day | In ATRs | Volume | Close in range | 5d | 20d | ATR | Futures OI | Est. gap | Options: 1-day move | From 52w high | Trend, flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| KAYNES | 2584.9 | -5.1% | -1.9 | 1.3x | 0.05 | -1.8% | -5.5% | 2.8% | -57% long unwinding | +0.1% | - | -43% | down |
-| BEL | 400.0 | -3.3% | -1.5 | 1.3x | 0.14 | -6.1% | -2.6% | 2.3% | -15% long unwinding | +0.1% | 1.6% | -16% | mixed 20d-down |
-| ASHOKLEY | 134.2 | -3.4% | -1.5 | 1.3x | 0.00 | -6.8% | -11.8% | 2.4% | -33% long unwinding | +0.3% | 2.1% | -38% | down 20d-down |
-| HAL | 5452.0 | -3.4% | -1.2 | 1.4x | 0.32 | -5.4% | +3.4% | 2.9% | -19% long unwinding | +0.1% | - | -9% | mixed |
-| BANDHANBNK | 145.1 | -3.6% | -1.1 | 4.7x | 0.27 | -5.1% | -14.3% | 3.3% | -28% long unwinding | +0.3% | 3.9% | -34% | down 20d-down |
-| TATACONSUM | 1095.8 | -2.6% | -1.0 | 3.7x | 0.78 | -5.1% | -1.5% | 2.7% | +3% short build-up | +0.1% | 1.6% | -15% | mixed 20d-down |
-| BDL | 1073.8 | -2.7% | -1.0 | 0.8x | 0.11 | -5.8% | -4.1% | 2.9% | -28% long unwinding | +0.2% | - | -33% | mixed 20d-down |
-| HINDALCO | 901.7 | -1.8% | -1.0 | 0.9x | 0.10 | -2.0% | -2.8% | 1.8% | -36% long unwinding | +0.2% | - | -23% | mixed |
-| FEDERALBNK | 335.3 | -2.0% | -0.9 | 0.5x | 0.13 | -0.5% | -11.2% | 2.2% | -29% long unwinding | +0.2% | - | -11% | down |
-| UPL | 477.7 | -2.5% | -0.9 | 0.6x | 0.00 | -4.2% | -16.1% | 3.0% | -26% long unwinding | +0.1% | 1.8% | -41% | down 20d-down |
+| CUPID | 292.1 | -23.0% | -2.9 | 5.2x | 0.18 | -27.5% | -32.3% | 10.4% | - | +0.0% | 8.4% | -39% | mixed 20d-down |
+| KAYNES | 2328.0 | -9.9% | -2.9 | 4.5x | 0.10 | -10.1% | -14.4% | 3.9% | +21% short build-up | +0.0% | 9.3% | -49% | down 20d-down |
+| PATANJALI | 228.4 | -23.1% | -2.8 | 6.6x | 0.12 | -24.1% | -42.9% | 10.8% | -1% | +0.0% | 5.8% | -61% | down 20d-down |
+| LAURUSLABS | 2631.3 | -8.4% | -2.5 | 3.6x | 0.14 | -8.0% | +4.5% | 3.7% | +1% | +0.0% | - | -10% | mixed |
+| POLYCAB | 6749.5 | -5.1% | -2.4 | 3.8x | 0.00 | -7.0% | -10.9% | 2.3% | +17% short build-up | +0.0% | 4.7% | -33% | down 20d-down |
+| SAIL | 140.5 | -6.7% | -2.3 | 2.3x | 0.00 | -8.4% | -12.5% | 3.2% | -1% | +0.0% | - | -33% | down 20d-down |
+| BHEL | 426.0 | -6.2% | -2.2 | 2.5x | 0.00 | -4.8% | -4.6% | 3.0% | +7% short build-up | +0.0% | - | -8% | mixed |
+| NATIONALUM | 271.4 | -5.8% | -2.0 | 6.6x | 0.16 | -8.6% | -11.5% | 3.1% | +22% short build-up | +0.0% | 2.2% | -39% | down 20d-down |
+| LICI | 388.5 | -3.7% | -2.0 | 0.9x | 0.11 | -5.4% | -5.5% | 2.0% | +2% | +0.0% | - | -14% | mixed 20d-down |
+| BSE | 3966.0 | -6.3% | -1.9 | 1.7x | 0.00 | -7.5% | -2.8% | 3.5% | +12% short build-up | +0.0% | - | -11% | mixed |
 
 ## Unusual volume last session (against its own 20-day average)
 
 | Stock | Close | Last day | In ATRs | Volume | Close in range | 5d | 20d | ATR | Futures OI | Est. gap | Options: 1-day move | From 52w high | Trend, flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BANDHANBNK | 145.1 | -3.6% | -1.1 | 4.7x | 0.27 | -5.1% | -14.3% | 3.3% | -28% long unwinding | +0.3% | 3.9% | -34% | down 20d-down |
-| AMBUJACEM | 327.1 | -1.4% | -0.5 | 4.4x | 0.24 | +0.9% | -16.8% | 3.2% | -21% long unwinding | +0.3% | 6.5% | -43% | down NR7 |
-| TATACONSUM | 1095.8 | -2.6% | -1.0 | 3.7x | 0.78 | -5.1% | -1.5% | 2.7% | +3% short build-up | +0.1% | 1.6% | -15% | mixed 20d-down |
-| IOC | 147.0 | +0.0% | +0.0 | 2.3x | 0.49 | +2.1% | +2.9% | 1.8% | -17% short covering | +0.2% | - | -22% | up |
-| MANAPPURAM | 250.2 | -2.2% | -0.6 | 2.2x | 0.44 | +1.4% | -5.6% | 3.9% | -25% long unwinding | +0.2% | - | -34% | down |
-| INDUSTOWER | 359.2 | -0.6% | -0.3 | 2.1x | 0.61 | -3.4% | -5.3% | 2.0% | -46% long unwinding | +0.2% | - | -25% | down |
-| CUPID | 379.3 | +1.5% | +0.2 | 2.1x | 0.13 | -12.1% | -9.7% | 6.6% | - | +0.2% | - | -20% | mixed |
-| YESBANK | 21.2 | +0.1% | +0.0 | 1.9x | 0.70 | +14.8% | +18.4% | 3.5% | -47% short covering | +0.1% | 3.0% | -18% | up |
-| HBLENGINE | 740.2 | +3.4% | +1.2 | 1.8x | 0.93 | +2.7% | +0.3% | 2.8% | - | +0.0% | - | -25% | mixed |
-| ALKEM | 5305.0 | -0.3% | -0.1 | 1.8x | 0.47 | +0.7% | -0.1% | 1.9% | -21% long unwinding | +0.2% | - | -11% | up |
-| COLPAL | 1593.8 | -0.6% | -0.2 | 1.7x | 0.61 | -5.4% | -12.4% | 2.4% | -50% long unwinding | +0.3% | 1.5% | -31% | down 20d-down |
-| DABUR | 375.7 | -0.9% | -0.4 | 1.6x | 0.21 | -3.0% | -7.4% | 2.4% | -32% long unwinding | +0.2% | - | -30% | mixed |
+| DIXON | 11400.0 | -5.9% | -1.7 | 11.8x | 0.71 | -9.6% | -14.3% | 3.7% | +8% short build-up | +0.0% | 2.3% | -24% | mixed 20d-down |
+| LLOYDSME | 1445.9 | -6.5% | -1.7 | 9.7x | 0.04 | -4.7% | -4.0% | 4.2% | - | +0.0% | 3.4% | -32% | down 20d-down |
+| NATIONALUM | 271.4 | -5.8% | -2.0 | 6.6x | 0.16 | -8.6% | -11.5% | 3.1% | +22% short build-up | +0.0% | 2.2% | -39% | down 20d-down |
+| PATANJALI | 228.4 | -23.1% | -2.8 | 6.6x | 0.12 | -24.1% | -42.9% | 10.8% | -1% | +0.0% | 5.8% | -61% | down 20d-down |
+| ANANDRATHI | 2465.0 | -0.8% | -0.4 | 6.0x | 0.00 | -0.9% | +0.9% | 2.2% | +13% short build-up | +0.0% | - | -5% | up |
+| PHOENIXLTD | 2402.3 | +1.7% | +0.5 | 5.7x | 0.40 | +7.9% | +6.9% | 3.1% | +33% long build-up | +0.0% | 2.1% | -6% | up |
+| INDHOTEL | 907.0 | -0.4% | -0.1 | 5.3x | 0.00 | +2.0% | -1.2% | 2.9% | +7% short build-up | +0.0% | - | -3% | up |
+| CUPID | 292.1 | -23.0% | -2.9 | 5.2x | 0.18 | -27.5% | -32.3% | 10.4% | - | +0.0% | 8.4% | -39% | mixed 20d-down |
+| NYKAA | 383.8 | +2.6% | +1.0 | 4.6x | 0.90 | +0.5% | +6.9% | 2.5% | +11% long build-up | +0.0% | 1.9% | -1% | up |
+| KAYNES | 2328.0 | -9.9% | -2.9 | 4.5x | 0.10 | -10.1% | -14.4% | 3.9% | +21% short build-up | +0.0% | 9.3% | -49% | down 20d-down |
+| LENSKART | 745.0 | +4.1% | +1.8 | 4.5x | 1.00 | +4.6% | +2.3% | 2.2% | - | +0.0% | 2.6% | -2% | up |
+| DIVISLAB | 13290.0 | +0.3% | +0.1 | 4.3x | 0.98 | +2.8% | +9.5% | 2.2% | -0% | +0.0% | 1.9% | -0% | up 20d-up |
 
 ## Closed above the 20-day high
 
 | Stock | Close | Last day | In ATRs | Volume | Close in range | 5d | 20d | ATR | Futures OI | Est. gap | Options: 1-day move | From 52w high | Trend, flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| DIVISLAB | 13253.0 | +2.3% | +1.0 | 1.5x | 0.93 | +5.2% | +9.0% | 2.2% | -28% short covering | +0.1% | 1.9% | -0% | up 20d-up |
+| DIVISLAB | 13290.0 | +0.3% | +0.1 | 4.3x | 0.98 | +2.8% | +9.5% | 2.2% | -0% | +0.0% | 1.9% | -0% | up 20d-up |
+| SONACOMS | 1034.0 | +2.4% | +0.9 | 3.0x | 1.00 | +7.0% | +9.7% | 2.5% | +2% | +0.0% | 1.9% | +0% | up 20d-up |
+| BAJFINANCE | 1115.4 | +2.3% | +0.9 | 2.3x | 1.00 | +4.5% | +2.7% | 2.4% | +6% long build-up | +0.0% | - | -5% | up 20d-up |
+| YESBANK | 22.0 | +3.8% | +1.1 | 2.0x | 1.00 | +20.2% | +24.2% | 3.5% | +8% long build-up | +0.0% | 2.8% | -15% | up 20d-up |
+| GLENMARK | 3412.5 | +3.0% | +1.0 | 1.9x | 1.00 | +2.5% | +17.1% | 3.0% | +4% long build-up | +0.0% | 2.6% | +0% | up 20d-up |
+| BIOCON | 448.4 | +3.8% | +1.4 | 1.8x | 1.00 | +3.8% | +20.5% | 2.6% | +6% long build-up | +0.0% | 1.8% | +0% | up 20d-up |
+| SUNPHARMA | 2206.2 | +1.8% | +0.8 | 1.6x | 1.00 | +2.6% | +15.3% | 2.1% | +5% long build-up | +0.0% | 1.3% | +0% | up 20d-up |
+| GROWW | 253.9 | +3.5% | +1.1 | 1.5x | 1.00 | +7.9% | +12.5% | 2.9% | - | +0.0% | 2.7% | +0% | up 20d-up |
+| POLICYBZR | 1272.0 | +0.6% | +0.2 | 1.2x | 0.80 | +4.0% | +6.9% | 3.4% | +4% long build-up | -0.0% | - | -34% | up 20d-up |
 
 ## Closed below the 20-day low
 
 | Stock | Close | Last day | In ATRs | Volume | Close in range | 5d | 20d | ATR | Futures OI | Est. gap | Options: 1-day move | From 52w high | Trend, flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BANDHANBNK | 145.1 | -3.6% | -1.1 | 4.7x | 0.27 | -5.1% | -14.3% | 3.3% | -28% long unwinding | +0.3% | 3.9% | -34% | down 20d-down |
-| TATACONSUM | 1095.8 | -2.6% | -1.0 | 3.7x | 0.78 | -5.1% | -1.5% | 2.7% | +3% short build-up | +0.1% | 1.6% | -15% | mixed 20d-down |
-| COLPAL | 1593.8 | -0.6% | -0.2 | 1.7x | 0.61 | -5.4% | -12.4% | 2.4% | -50% long unwinding | +0.3% | 1.5% | -31% | down 20d-down |
-| INDIANB | 847.9 | -2.3% | -0.8 | 1.6x | 0.26 | -3.0% | -11.8% | 2.8% | -62% long unwinding | +0.3% | - | -15% | mixed 20d-down |
-| BEL | 400.0 | -3.3% | -1.5 | 1.3x | 0.14 | -6.1% | -2.6% | 2.3% | -15% long unwinding | +0.1% | 1.6% | -16% | mixed 20d-down |
-| ASHOKLEY | 134.2 | -3.4% | -1.5 | 1.3x | 0.00 | -6.8% | -11.8% | 2.4% | -33% long unwinding | +0.3% | 2.1% | -38% | down 20d-down |
-| MARUTI | 12963.0 | -1.4% | -0.7 | 1.2x | 0.21 | -5.0% | -6.6% | 2.1% | -41% long unwinding | +0.3% | - | -25% | mixed 20d-down |
-| NAUKRI | 1133.4 | -1.4% | -0.4 | 1.1x | 0.21 | -8.4% | -6.4% | 3.4% | -52% long unwinding | +0.2% | - | -19% | mixed 20d-down |
-| COCHINSHIP | 1051.5 | -1.4% | -0.6 | 0.9x | 0.35 | -3.5% | -7.8% | 2.5% | -57% long unwinding | +0.2% | - | -43% | down 20d-down |
-| IDEA | 10.5 | -1.9% | -0.6 | 0.9x | 0.21 | -3.9% | -9.4% | 3.1% | -60% long unwinding | +0.2% | - | -33% | down 20d-down |
+| DIXON | 11400.0 | -5.9% | -1.7 | 11.8x | 0.71 | -9.6% | -14.3% | 3.7% | +8% short build-up | +0.0% | 2.3% | -24% | mixed 20d-down |
+| LLOYDSME | 1445.9 | -6.5% | -1.7 | 9.7x | 0.04 | -4.7% | -4.0% | 4.2% | - | +0.0% | 3.4% | -32% | down 20d-down |
+| NATIONALUM | 271.4 | -5.8% | -2.0 | 6.6x | 0.16 | -8.6% | -11.5% | 3.1% | +22% short build-up | +0.0% | 2.2% | -39% | down 20d-down |
+| PATANJALI | 228.4 | -23.1% | -2.8 | 6.6x | 0.12 | -24.1% | -42.9% | 10.8% | -1% | +0.0% | 5.8% | -61% | down 20d-down |
+| CUPID | 292.1 | -23.0% | -2.9 | 5.2x | 0.18 | -27.5% | -32.3% | 10.4% | - | +0.0% | 8.4% | -39% | mixed 20d-down |
+| KAYNES | 2328.0 | -9.9% | -2.9 | 4.5x | 0.10 | -10.1% | -14.4% | 3.9% | +21% short build-up | +0.0% | 9.3% | -49% | down 20d-down |
+| CUMMINSIND | 4100.0 | -5.3% | -1.9 | 4.1x | 0.00 | -3.7% | -4.3% | 2.9% | +6% short build-up | -0.0% | - | -33% | down 20d-down |
+| NMDC | 62.6 | -3.5% | -1.9 | 4.0x | 0.22 | -3.8% | -8.5% | 1.9% | +1% | +0.0% | - | -36% | down 20d-down |
+| POLYCAB | 6749.5 | -5.1% | -2.4 | 3.8x | 0.00 | -7.0% | -10.9% | 2.3% | +17% short build-up | +0.0% | 4.7% | -33% | down 20d-down |
+| IDEA | 10.0 | -5.4% | -1.5 | 3.3x | 0.26 | -7.9% | -15.7% | 3.7% | +1% | +0.0% | - | -37% | down 20d-down |
 
 ## Futures: price up with open interest up (long build-up)
 
 | Stock | Close | Last day | In ATRs | Volume | Close in range | 5d | 20d | ATR | Futures OI | Est. gap | Options: 1-day move | From 52w high | Trend, flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| BRITANNIA | 4713.8 | +1.6% | +0.8 | 1.1x | 0.98 | -2.5% | -5.6% | 2.0% | +11% long build-up | +0.2% | - | -25% | mixed |
-| VOLTAS | 1146.7 | +0.8% | +0.3 | 0.3x | 0.94 | -2.5% | -1.5% | 2.9% | +7% long build-up | +0.2% | - | -28% | mixed NR7 |
-| SUNPHARMA | 2167.5 | +0.9% | +0.4 | 1.0x | 0.66 | +0.3% | +10.0% | 2.0% | +7% long build-up | +0.2% | 1.3% | -1% | up |
+| PHOENIXLTD | 2402.3 | +1.7% | +0.5 | 5.7x | 0.40 | +7.9% | +6.9% | 3.1% | +33% long build-up | +0.0% | 2.1% | -6% | up |
+| SYRMA | 1709.0 | +5.4% | +1.2 | 2.3x | 1.00 | +1.1% | +5.8% | 4.1% | +22% long build-up | +0.0% | 3.1% | -6% | up |
+| NYKAA | 383.8 | +2.6% | +1.0 | 4.6x | 0.90 | +0.5% | +6.9% | 2.5% | +11% long build-up | +0.0% | 1.9% | -1% | up |
+| MFSL | 1417.2 | +0.8% | +0.3 | 2.8x | 0.19 | +1.4% | +0.4% | 2.9% | +11% long build-up | +0.0% | - | -25% | up |
+| KFINTECH | 1000.2 | +0.9% | +0.3 | 2.0x | 0.74 | +2.4% | +2.7% | 2.9% | +11% long build-up | +0.0% | - | -10% | up |
+| LODHA | 1220.1 | +1.7% | +0.5 | 2.3x | 0.32 | -3.5% | -4.0% | 3.6% | +10% long build-up | +0.0% | - | -9% | mixed |
+| BANDHANBNK | 149.0 | +2.7% | +0.8 | 3.1x | 0.51 | -0.3% | -10.1% | 3.3% | +10% long build-up | +0.0% | - | -33% | down |
+| AUBANK | 978.8 | +1.9% | +0.9 | 3.2x | 1.00 | +3.7% | -0.3% | 2.2% | +9% long build-up | +0.0% | - | -14% | up |
 
 ## Futures: price down with open interest up (short build-up)
 
 | Stock | Close | Last day | In ATRs | Volume | Close in range | 5d | 20d | ATR | Futures OI | Est. gap | Options: 1-day move | From 52w high | Trend, flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| CIPLA | 1513.0 | -1.7% | -0.7 | 1.1x | 0.16 | -0.8% | +4.0% | 2.5% | +20% short build-up | +0.1% | - | -5% | up |
-| RADICO | 4185.2 | -1.1% | -0.4 | 0.4x | 0.00 | -1.7% | -13.0% | 3.0% | +11% short build-up | +0.2% | - | -13% | down 20d-down NR7 |
-| CHOLAFIN | 1747.4 | -0.3% | -0.2 | 0.6x | 0.38 | +0.2% | -3.1% | 2.1% | +10% short build-up | +0.3% | - | -10% | mixed |
-| NESTLEIND | 1288.9 | -0.3% | -0.2 | 0.8x | 0.70 | -1.6% | -2.6% | 1.8% | +3% short build-up | +0.2% | - | -17% | mixed |
-| SBILIFE | 1724.5 | -0.6% | -0.3 | 0.5x | 0.38 | -3.7% | -8.6% | 2.2% | +3% short build-up | +0.2% | - | -19% | mixed |
-| TATACONSUM | 1095.8 | -2.6% | -1.0 | 3.7x | 0.78 | -5.1% | -1.5% | 2.7% | +3% short build-up | +0.1% | 1.6% | -15% | mixed 20d-down |
+| ACUTAAS | 4200.0 | -6.0% | -1.8 | 2.2x | 0.10 | -5.5% | +2.1% | 3.5% | +26% short build-up | +0.0% | 3.0% | -8% | mixed |
+| POWERINDIA | 28910.0 | -5.5% | -1.7 | 3.1x | 0.00 | -6.7% | -12.8% | 3.5% | +24% short build-up | -0.0% | - | -25% | mixed 20d-down |
+| NATIONALUM | 271.4 | -5.8% | -2.0 | 6.6x | 0.16 | -8.6% | -11.5% | 3.1% | +22% short build-up | +0.0% | 2.2% | -39% | down 20d-down |
+| APARINDS | 13947.0 | -5.3% | -1.2 | 1.4x | 0.01 | -8.2% | -4.3% | 4.5% | +21% short build-up | -0.0% | - | -28% | mixed |
+| KAYNES | 2328.0 | -9.9% | -2.9 | 4.5x | 0.10 | -10.1% | -14.4% | 3.9% | +21% short build-up | +0.0% | 9.3% | -49% | down 20d-down |
+| POLYCAB | 6749.5 | -5.1% | -2.4 | 3.8x | 0.00 | -7.0% | -10.9% | 2.3% | +17% short build-up | +0.0% | 4.7% | -33% | down 20d-down |
+| MOTILALOFS | 1325.0 | +0.0% | +0.0 | 1.9x | 0.16 | +1.9% | +8.2% | 2.9% | +15% short build-up | +0.0% | - | -2% | up |
+| GVT&D | 3854.7 | -6.3% | -1.8 | 3.3x | 0.00 | -7.0% | -13.5% | 3.7% | +14% short build-up | -0.0% | - | -32% | mixed 20d-down |
 
 ## Strongest against Nifty over 20 sessions
 
 | Stock | Close | Last day | In ATRs | Volume | Close in range | 5d | 20d | ATR | Futures OI | Est. gap | Options: 1-day move | From 52w high | Trend, flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| FORCEMOT | 26920.0 | +1.1% | +0.3 | 0.4x | 0.71 | +3.7% | +27.4% | 3.3% | -46% short covering | +0.2% | - | -1% | up |
-| GLENMARK | 3312.9 | +1.3% | +0.4 | 0.5x | 0.68 | +0.7% | +19.2% | 3.1% | -30% short covering | +0.1% | - | -1% | up |
-| YESBANK | 21.2 | +0.1% | +0.0 | 1.9x | 0.70 | +14.8% | +18.4% | 3.5% | -47% short covering | +0.1% | 3.0% | -18% | up |
-| BIOCON | 432.0 | +0.5% | +0.2 | 0.6x | 0.67 | -0.6% | +18.3% | 2.5% | -24% short covering | +0.2% | - | -3% | up NR7 |
-| DATAPATTNS | 5074.4 | -2.3% | -0.6 | 0.4x | 0.16 | -2.2% | +18.1% | 4.0% | -27% long unwinding | -0.1% | - | -6% | up |
-| SWIGGY | 207.6 | -1.6% | -0.3 | 0.3x | 0.08 | -2.5% | +16.3% | 6.0% | -47% long unwinding | +0.3% | - | -50% | up |
-| NAVINFLUOR | 11730.0 | -1.5% | -0.6 | 0.6x | 0.38 | -0.1% | +12.9% | 2.7% | -12% long unwinding | -0.1% | 1.9% | -3% | up |
-| LAURUSLABS | 2871.7 | +1.1% | +0.4 | 0.5x | 0.97 | +6.7% | +11.6% | 2.9% | -47% short covering | +0.1% | 2.4% | -2% | up NR7 |
+| YESBANK | 22.0 | +3.8% | +1.1 | 2.0x | 1.00 | +20.2% | +24.2% | 3.5% | +8% long build-up | +0.0% | 2.8% | -15% | up 20d-up |
+| FORCEMOT | 26570.0 | -1.3% | -0.4 | 0.4x | 0.14 | +0.9% | +23.0% | 3.2% | -0% | +0.0% | - | -2% | up NR7 |
+| BIOCON | 448.4 | +3.8% | +1.4 | 1.8x | 1.00 | +3.8% | +20.5% | 2.6% | +6% long build-up | +0.0% | 1.8% | +0% | up 20d-up |
+| GLENMARK | 3412.5 | +3.0% | +1.0 | 1.9x | 1.00 | +2.5% | +17.1% | 3.0% | +4% long build-up | +0.0% | 2.6% | +0% | up 20d-up |
+| SUNPHARMA | 2206.2 | +1.8% | +0.8 | 1.6x | 1.00 | +2.6% | +15.3% | 2.1% | +5% long build-up | +0.0% | 1.3% | +0% | up 20d-up |
+| DATAPATTNS | 5043.4 | -0.6% | -0.2 | 0.5x | 0.59 | -4.3% | +14.1% | 3.9% | +7% short build-up | -0.0% | - | -6% | up |
+| GROWW | 253.9 | +3.5% | +1.1 | 1.5x | 1.00 | +7.9% | +12.5% | 2.9% | - | +0.0% | 2.7% | +0% | up 20d-up |
+| ETERNAL | 413.5 | +0.3% | +0.1 | 1.4x | 0.62 | +3.9% | +10.7% | 2.0% | +4% long build-up | +0.0% | 2.1% | -0% | up NR7 |
 
 ## Weakest against Nifty over 20 sessions
 
 | Stock | Close | Last day | In ATRs | Volume | Close in range | 5d | 20d | ATR | Futures OI | Est. gap | Options: 1-day move | From 52w high | Trend, flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| PATANJALI | 297.0 | +0.7% | +0.1 | 0.8x | 0.96 | -2.9% | -24.5% | 6.5% | -43% short covering | +0.1% | 2.9% | -49% | down |
-| PIIND | 1270.0 | -1.6% | -0.4 | 0.1x | 0.00 | -3.9% | -22.0% | 4.5% | -10% long unwinding | -0.1% | - | -63% | down |
-| WAAREEENER | 1915.5 | -2.2% | -0.6 | 0.7x | 0.20 | -4.2% | -21.2% | 4.1% | -44% long unwinding | +0.3% | - | -46% | down |
-| GODFRYPHLP | 1590.0 | -1.5% | -0.6 | 0.5x | 0.10 | -2.5% | -17.6% | 2.7% | -59% long unwinding | +0.4% | - | -45% | down 20d-down |
-| AMBUJACEM | 327.1 | -1.4% | -0.5 | 4.4x | 0.24 | +0.9% | -16.8% | 3.2% | -21% long unwinding | +0.3% | 6.5% | -43% | down NR7 |
-| PREMIERENE | 697.9 | -1.7% | -0.4 | 0.3x | 0.02 | +0.7% | -16.5% | 4.0% | -64% long unwinding | +0.1% | - | -38% | down NR7 |
-| ADANIGREEN | 1066.0 | +0.1% | +0.0 | 0.5x | 0.95 | -2.6% | -16.4% | 3.3% | -45% short covering | +0.2% | - | -35% | down NR7 |
-| UPL | 477.7 | -2.5% | -0.9 | 0.6x | 0.00 | -4.2% | -16.1% | 3.0% | -26% long unwinding | +0.1% | 1.8% | -41% | down 20d-down |
+| PATANJALI | 228.4 | -23.1% | -2.8 | 6.6x | 0.12 | -24.1% | -42.9% | 10.8% | -1% | +0.0% | 5.8% | -61% | down 20d-down |
+| CUPID | 292.1 | -23.0% | -2.9 | 5.2x | 0.18 | -27.5% | -32.3% | 10.4% | - | +0.0% | 8.4% | -39% | mixed 20d-down |
+| PIIND | 1250.0 | -1.6% | -0.4 | 0.3x | 0.28 | -1.6% | -25.1% | 4.5% | +1% | -0.0% | 2.2% | -63% | down 20d-down |
+| WAAREEENER | 1862.9 | -2.8% | -0.7 | 1.1x | 0.29 | -3.1% | -22.1% | 4.3% | +3% | +0.0% | - | -48% | down 20d-down |
+| UPL | 462.8 | -3.1% | -1.1 | 0.8x | 0.00 | -5.4% | -18.4% | 2.9% | +1% | +0.0% | - | -43% | down 20d-down |
+| CUB | 190.6 | -1.4% | -0.3 | 1.0x | 0.34 | -1.7% | -17.1% | 4.8% | +2% | +0.0% | - | -25% | down |
+| AMBUJACEM | 320.7 | -2.0% | -0.6 | 2.5x | 0.19 | -0.9% | -17.1% | 3.5% | +3% short build-up | +0.0% | - | -44% | down |
+| PREMIERENE | 692.4 | -0.8% | -0.2 | 0.9x | 0.37 | -0.7% | -16.7% | 4.2% | +1% | +0.0% | - | -39% | down |
 
 ## Within 2% of the 52-week high
 
 | Stock | Close | Last day | In ATRs | Volume | Close in range | 5d | 20d | ATR | Futures OI | Est. gap | Options: 1-day move | From 52w high | Trend, flags |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 360ONE | 1295.0 | +2.0% | +0.7 | 1.2x | 1.00 | +2.1% | +3.6% | 2.8% | -14% short covering | +0.2% | - | -0% | up |
-| DIVISLAB | 13253.0 | +2.3% | +1.0 | 1.5x | 0.93 | +5.2% | +9.0% | 2.2% | -28% short covering | +0.1% | 1.9% | -0% | up 20d-up |
-| MOTILALOFS | 1325.0 | +2.3% | +0.7 | 1.1x | 0.95 | +1.2% | +8.7% | 3.1% | -29% short covering | +0.3% | - | -0% | up |
-| ETERNAL | 412.4 | +0.1% | +0.0 | 0.8x | 0.79 | +2.7% | +8.0% | 2.4% | -15% short covering | +0.3% | 2.0% | -0% | up |
-| SONACOMS | 1010.0 | +0.5% | +0.2 | 1.1x | 0.72 | +2.5% | +9.9% | 2.4% | -20% short covering | +0.1% | 1.8% | -1% | up |
-| FORCEMOT | 26920.0 | +1.1% | +0.3 | 0.4x | 0.71 | +3.7% | +27.4% | 3.3% | -46% short covering | +0.2% | - | -1% | up |
-| SUNPHARMA | 2167.5 | +0.9% | +0.4 | 1.0x | 0.66 | +0.3% | +10.0% | 2.0% | +7% long build-up | +0.2% | 1.3% | -1% | up |
-| GROWW | 245.3 | +2.1% | +0.7 | 0.8x | 0.75 | +1.8% | +9.3% | 2.9% | - | +0.3% | - | -1% | up |
+| BIOCON | 448.4 | +3.8% | +1.4 | 1.8x | 1.00 | +3.8% | +20.5% | 2.6% | +6% long build-up | +0.0% | 1.8% | +0% | up 20d-up |
+| GLENMARK | 3412.5 | +3.0% | +1.0 | 1.9x | 1.00 | +2.5% | +17.1% | 3.0% | +4% long build-up | +0.0% | 2.6% | +0% | up 20d-up |
+| GROWW | 253.9 | +3.5% | +1.1 | 1.5x | 1.00 | +7.9% | +12.5% | 2.9% | - | +0.0% | 2.7% | +0% | up 20d-up |
+| SONACOMS | 1034.0 | +2.4% | +0.9 | 3.0x | 1.00 | +7.0% | +9.7% | 2.5% | +2% | +0.0% | 1.9% | +0% | up 20d-up |
+| SUNPHARMA | 2206.2 | +1.8% | +0.8 | 1.6x | 1.00 | +2.6% | +15.3% | 2.1% | +5% long build-up | +0.0% | 1.3% | +0% | up 20d-up |
+| DIVISLAB | 13290.0 | +0.3% | +0.1 | 4.3x | 0.98 | +2.8% | +9.5% | 2.2% | -0% | +0.0% | 1.9% | -0% | up 20d-up |
+| ETERNAL | 413.5 | +0.3% | +0.1 | 1.4x | 0.62 | +3.9% | +10.7% | 2.0% | +4% long build-up | +0.0% | 2.1% | -0% | up NR7 |
+| NYKAA | 383.8 | +2.6% | +1.0 | 4.6x | 0.90 | +0.5% | +6.9% | 2.5% | +11% long build-up | +0.0% | 1.9% | -1% | up |
 
 ## Reading the columns
 
