@@ -1,0 +1,268 @@
+{
+ "f30_high": 25144.65,
+ "f30_low": 25045.1,
+ "f30_range": 99.55000000000291,
+ "last": 25115.1,
+ "levels": {
+  "dist20_pct": -1.57,
+  "hi20": 26142.05,
+  "hi5": 25526.0,
+  "lo20": 25027.25,
+  "lo5": 25027.25,
+  "pdc": 25078.65,
+  "pdh": 25496.3,
+  "pdl": 25027.25,
+  "pivot": 25200.73,
+  "r1": 25374.22,
+  "r2": 25669.78,
+  "s1": 24905.17,
+  "s2": 24731.68
+ },
+ "move_pct": 0.006570184502717935,
+ "move_pts": 1.6499999999978172,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Nears Crucial 25,040 Support; Bearish Momentum Keeps Downside Risk Elevated - Tradebulls Securities Pvt Ltd"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Rupee Falls 14 Paise to 93.85 Against US Dollar"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty faced heavy selling pressure from higher levels around 25,500, before settling around 25,079 - ICICI Direct"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Opening Bell: Sensex Rises 166 Points, Nifty 50 Gains 10 Points; Metal Stocks Lead Early Gains"
+  },
+  {
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Sensex, Nifty open flat in final trading session of 2026; volatility, global cues keep investors cautious"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian Stocks Open Higher as Oil Prices Surge and Rupee Weakens"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "NTPC Green Energy plans second debt sale for FY27 in January, bankers say"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "India's opportunity to shape global gold standards and markets"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Oil Prices Today: Brent at $87, WTI Climbs 3.4%"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Rupee opens 16 paise lower at 93.84 as dollar strengthens past 107"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Market Today: Sensex, Nifty Open Higher On Year-End Trade; Metal Stocks Lead Gains, Broader Markets Remain"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "Lenskart among 6 stocks flashing RSI Trending Up signal"
+  }
+ ],
+ "news_high_impact": 0,
+ "news_score": -0.333,
+ "open": 25113.45,
+ "or_high": 25144.65,
+ "or_low": 25045.1,
+ "orb": 0,
+ "p_n": 232,
+ "p_range_morning": 0.218,
+ "p_range_new": 0.134,
+ "range_so_far": 99.55000000000291,
+ "reason": "the morning call was to stand aside; this update is information only",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 840.95,
+    "name": "HDFC Bank",
+    "pct": 1.1
+   },
+   {
+    "last": 1224.0,
+    "name": "Reliance",
+    "pct": 0.27
+   },
+   {
+    "last": 1633.8,
+    "name": "ICICI Bank",
+    "pct": 1.35
+   },
+   {
+    "last": 1091.9,
+    "name": "Infosys",
+    "pct": 0.36
+   },
+   {
+    "last": 1940.2,
+    "name": "Bharti Airtel",
+    "pct": -0.86
+   },
+   {
+    "last": 2484.2,
+    "name": "TCS",
+    "pct": 2.13
+   },
+   {
+    "last": 4170.1,
+    "name": "L&T",
+    "pct": -0.42
+   },
+   {
+    "last": 295.35,
+    "name": "ITC",
+    "pct": 0.77
+   },
+   {
+    "last": 1078.0,
+    "name": "SBI",
+    "pct": 0.59
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 62583.95,
+    "name": "Bank",
+    "pct": -0.11
+   },
+   {
+    "last": 27998.2,
+    "name": "Financials",
+    "pct": 0.51
+   },
+   {
+    "last": 31817.55,
+    "name": "IT",
+    "pct": 0.21
+   },
+   {
+    "last": 27650.95,
+    "name": "Auto",
+    "pct": -0.27
+   },
+   {
+    "last": 31109.15,
+    "name": "Pharma",
+    "pct": -1.62
+   },
+   {
+    "last": 11331.05,
+    "name": "Metal",
+    "pct": 2.45
+   },
+   {
+    "last": 46954.0,
+    "name": "FMCG",
+    "pct": 0.58
+   },
+   {
+    "last": 35686.1,
+    "name": "Energy",
+    "pct": 0.11
+   },
+   {
+    "last": 915.8,
+    "name": "Realty",
+    "pct": -0.07
+   }
+  ]
+ },
+ "status": "STILL NO TRADE",
+ "vix_morning": 13.72,
+ "vix_now": 13.61
+}
