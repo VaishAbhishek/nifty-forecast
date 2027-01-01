@@ -285,3 +285,6 @@
 {"atr": 24.66, "date": "2026-12-31", "direction": "DOWN", "or_high": 231.85, "or_low": 225.5, "relvol": 6.4, "rules_version": 3, "symbol": "PATANJALI", "trade": {"entry": 225.5, "entry_i": 2, "exit_i": 3, "r": -1.0, "status": "stopped"}}
 {"atr": 8.85, "date": "2026-12-31", "direction": "UP", "or_high": 286.9, "or_low": 278.4, "relvol": 6.1, "rules_version": 3, "symbol": "NATIONALUM", "trade": {"entry": 286.9, "entry_i": 9, "exit_i": 379, "r": -0.39, "status": "closed"}}
 {"atr": 5.85, "date": "2026-12-31", "direction": "UP", "or_high": 227.74, "or_low": 221.5, "relvol": 6.0, "rules_version": 3, "symbol": "VEDL", "trade": {"entry": 227.74, "entry_i": 0, "exit_i": 379, "r": 0.2, "status": "closed"}}
+{"atr": 25.66, "date": "2027-01-01", "direction": "DOWN", "or_high": 253.5, "or_low": 244.05, "relvol": 6.7, "rules_version": 3, "symbol": "PATANJALI", "trade": null}
+{"atr": 73.08, "date": "2027-01-01", "direction": "UP", "or_high": 3579.2, "or_low": 3485.0, "relvol": 5.2, "rules_version": 3, "symbol": "DMART", "trade": null}
+{"atr": 145.74, "date": "2027-01-01", "direction": "DOWN", "or_high": 2840.5, "or_low": 2826.3, "relvol": 4.9, "rules_version": 3, "symbol": "BOSCHLTD", "trade": null}
