@@ -1,0 +1,5 @@
+{"date": "2027-01-01", "generated": "10:35", "rules_version": "news-1", "run": "1030", "picks": [],
+ "seen": [
+  {"symbol": "HYUNDAI", "direction": "UP", "news_type": "other", "surprise": "medium", "priced_in": "partly", "agreement": "with", "headline": "Dec sales 66,129 (+12.7% YoY; domestic 46,084 +8.6%, exports 20,045 +23.1%) vs preview domestic 43,500 / exports 18,700; CY2026 record 8,24,407", "news_time": "2027-01-01 09:53", "reason_skipped": "Beat only vs weak preview sources; stock +2.4% on 2.7x relvol holding above VWAP, but downtrend below SMA20 1894/SMA50 1979, news-day continuation 42%; opposing chart blocks medium surprise"},
+  {"symbol": "CUPID", "direction": "UP", "news_type": "results", "surprise": "medium", "priced_in": "partly", "agreement": "with", "headline": "Reversal: +15% (+28% from open) after 31 Dec post-market update guiding record Q3 revenue >Rs281 cr and FY27 beat; fut OI +32%", "news_time": "2026-12-31 18:00", "reason_skipped": "News not from today's session (filed after market 31 Dec, time approximate); ATR 18%, ASM surveillance, move looks like short-covering after 45% two-day crash; change in view from 09:30 DOWN"}
+ ]}
