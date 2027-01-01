@@ -1,0 +1,64 @@
+{
+ "date": "2027-01-01",
+ "generated": "14:33",
+ "rules_version": "news-1",
+ "run": "1430",
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "MARUTI",
+   "direction": "NONE",
+   "news_type": "results",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "price rejects bad news",
+   "headline": "Dec 2026 sales 176,153 (-19.1% YoY), domestic PV 129,575 (-27.5%) vs Auto Punditz preview ~150,000; exports 37,332 (+45%); supplier-fire disruption (reported, Business Upturn/BusinessToday)",
+   "news_time": "2027-01-01 13:25",
+   "reason_skipped": "Miss vs single preview, but disruption was flagged in advance (Nuvama 29 Dec); 13:40 dip reversed, stock +1.07% above VWAP, range_pos 0.65, relvol 1.6 - market not confirming DOWN"
+  },
+  {
+   "symbol": "KARURVYSYA",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Insider-trading intimation; provisional Q3 business +17.1% YoY (reported, Sahi.com)",
+   "news_time": "2027-01-01 13:31",
+   "reason_skipped": "Routine; growth in line with Q2 (17.96%); relvol 0.4, flat at VWAP"
+  },
+  {
+   "symbol": "BANKINDIA",
+   "direction": "NONE",
+   "news_type": "management",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Senior management change: GM promoted to CGM (reported, Business Upturn)",
+   "news_time": "2027-01-01 13:37",
+   "reason_skipped": "Immaterial; relvol 0.2"
+  },
+  {
+   "symbol": "LICI",
+   "direction": "NONE",
+   "news_type": "management",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "New Appointed Actuary (KMP)",
+   "news_time": "2027-01-01 13:33",
+   "reason_skipped": "Immaterial, flagged non-material"
+  },
+  {
+   "symbol": "COALINDIA",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "none",
+   "priced_in": "yes",
+   "agreement": "none",
+   "headline": "Dec e-auction data (provisional)",
+   "news_time": "2027-01-01 13:36",
+   "reason_skipped": "Routine monthly data, flagged non-material"
+  }
+ ]
+}
