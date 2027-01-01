@@ -1,0 +1,224 @@
+{
+ "f30_high": 25218.15,
+ "f30_low": 25138.8,
+ "f30_range": 79.35000000000218,
+ "last": 25183.8,
+ "levels": {
+  "dist20_pct": -0.6,
+  "hi20": 26142.05,
+  "hi5": 25496.3,
+  "lo20": 25027.25,
+  "lo5": 25027.25,
+  "pdc": 25309.9,
+  "pdh": 25309.9,
+  "pdl": 25045.1,
+  "pivot": 25221.63,
+  "r1": 25398.17,
+  "r2": 25486.43,
+  "s1": 25133.37,
+  "s2": 24956.83
+ },
+ "move_pct": -0.08926339843610526,
+ "move_pts": -22.5,
+ "new_headlines": [
+  {
+   "label": {
+    "catalyst": "earnings",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Cupid shares: Up 7,600% in 5 years, multibagger stock crashes another 15% despite record Q3 forecast, down 53% in 3 days"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty Outlook Remains Cautious Below 25,500; Sell-on-Rise Strategy Favoured - Tradebulls Securities Pvt Ltd"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Indian stock market opens lower as Sensex and Nifty slip"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: Nifty",
+   "title": "Nifty F&O: Heavy OI at 25,000 PE and 26,500 CE; FIIs Increase Short Positions - Jainam"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Opening Bell: Sensex Falls 292 Points, Nifty 50 Slips 134 Points as Rising Oil Prices Weigh on Markets"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 3,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Indian markets open 2027 on weak note, US-Iran tensions push crude above USD 90, drag Sensex, Nifty lower"
+  },
+  {
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Sensex falls 350 pts, Nifty below 25,200: Rising crude oil prices among key factors behind market decline"
+  },
+  {
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: global cues",
+   "title": "Rupee starts 2027 on weaker note; what could determine its next move"
+  }
+ ],
+ "news_high_impact": 1,
+ "news_score": -0.7,
+ "open": 25206.3,
+ "or_high": 25218.15,
+ "or_low": 25138.8,
+ "orb": 0,
+ "p_n": 232,
+ "p_range_morning": 0.226,
+ "p_range_new": 0.043,
+ "range_so_far": 79.35000000000218,
+ "reason": "the morning call was to stand aside; this update is information only",
+ "sectors": {
+  "heavy": [
+   {
+    "last": 840.8,
+    "name": "HDFC Bank",
+    "pct": -0.84
+   },
+   {
+    "last": 1223.2,
+    "name": "Reliance",
+    "pct": -0.63
+   },
+   {
+    "last": 1632.0,
+    "name": "ICICI Bank",
+    "pct": 0.5
+   },
+   {
+    "last": 1086.9,
+    "name": "Infosys",
+    "pct": 0.05
+   },
+   {
+    "last": 1958.2,
+    "name": "Bharti Airtel",
+    "pct": -0.19
+   },
+   {
+    "last": 2507.5,
+    "name": "TCS",
+    "pct": -0.45
+   },
+   {
+    "last": 4172.0,
+    "name": "L&T",
+    "pct": -0.67
+   },
+   {
+    "last": 296.25,
+    "name": "ITC",
+    "pct": -0.02
+   },
+   {
+    "last": 1072.0,
+    "name": "SBI",
+    "pct": -1.02
+   }
+  ],
+  "missing": [],
+  "sectors": [
+   {
+    "last": 62680.4,
+    "name": "Bank",
+    "pct": -0.44
+   },
+   {
+    "last": 28067.85,
+    "name": "Financials",
+    "pct": -0.53
+   },
+   {
+    "last": 31993.3,
+    "name": "IT",
+    "pct": -0.32
+   },
+   {
+    "last": 27981.5,
+    "name": "Auto",
+    "pct": -0.53
+   },
+   {
+    "last": 31037.65,
+    "name": "Pharma",
+    "pct": -0.81
+   },
+   {
+    "last": 11209.6,
+    "name": "Metal",
+    "pct": -0.78
+   },
+   {
+    "last": 47148.1,
+    "name": "FMCG",
+    "pct": -0.12
+   },
+   {
+    "last": 35713.05,
+    "name": "Energy",
+    "pct": -0.98
+   },
+   {
+    "last": 922.75,
+    "name": "Realty",
+    "pct": -1.26
+   }
+  ]
+ },
+ "status": "STILL NO TRADE",
+ "vix_morning": 13.7,
+ "vix_now": 13.5
+}
