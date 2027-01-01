@@ -1,0 +1,253 @@
+{
+ "date": "2027-01-01",
+ "generated": "09:46",
+ "rules_version": "news-1",
+ "market": {
+  "tone": "Mild risk-off: Brent ~$90 on US-Iran strike reports, Nifty -0.5% at 09:45, thin holiday liquidity"
+ },
+ "picks": [],
+ "seen": [
+  {
+   "symbol": "IOC",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Brent +7% to ~$90 on US-Iran strike reports; OMC margin squeeze",
+   "news_time": "2026-12-31 20:00",
+   "reason_skipped": "Hit unquantified; DOWN rule R4; strike unconfirmed"
+  },
+  {
+   "symbol": "BPCL",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Brent +7% to ~$90; OMC margins; Petronet LNG force majeure",
+   "news_time": "2026-12-31 20:00",
+   "reason_skipped": "Hit unquantified; DOWN rule R4"
+  },
+  {
+   "symbol": "HINDPETRO",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "medium",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Brent +7% to ~$90 squeezes OMC marketing margins",
+   "news_time": "2026-12-31 20:00",
+   "reason_skipped": "Reaction mixed at 09:30; DOWN rule R4"
+  },
+  {
+   "symbol": "ONGC",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Brent +7% lifts upstream realisations",
+   "news_time": "2026-12-31 20:00",
+   "reason_skipped": "Market rejecting: below VWAP near low"
+  },
+  {
+   "symbol": "OIL",
+   "direction": "UP",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Brent +7% lifts upstream realisations",
+   "news_time": "2026-12-31 20:00",
+   "reason_skipped": "Market rejecting: below VWAP near low"
+  },
+  {
+   "symbol": "INDIGO",
+   "direction": "NONE",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "mixed",
+   "headline": "Brent spike vs ATF cut ~17% effective 1 Jan",
+   "news_time": "2027-01-01 08:29",
+   "reason_skipped": "Offsetting news"
+  },
+  {
+   "symbol": "ASIANPAINT",
+   "direction": "DOWN",
+   "news_type": "policy",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Crude-linked input costs rise with Brent spike",
+   "news_time": "2026-12-31 20:00",
+   "reason_skipped": "Indirect, low surprise, holding above VWAP"
+  },
+  {
+   "symbol": "PETRONET",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Force majeure to GAIL/IOC/BPCL over Hormuz disruption",
+   "news_time": "2027-01-01 08:57",
+   "reason_skipped": "Timing/freshness unverified; DOWN rule R4"
+  },
+  {
+   "symbol": "FORCEMOT",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Dec sales 3,866, +26.8% YoY",
+   "news_time": "2027-01-01 08:20",
+   "reason_skipped": "No consensus; stock +29% in 30 days already"
+  },
+  {
+   "symbol": "LUPIN",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "US launch generic vortioxetine, shared 180-day exclusivity",
+   "news_time": "2026-12-31 19:18",
+   "reason_skipped": "Approval known; below VWAP near low"
+  },
+  {
+   "symbol": "ADANIENSOL",
+   "direction": "UP",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "1,500 MW pumped-storage pacts with Adani Green entity, related party",
+   "news_time": "2026-12-31 18:09",
+   "reason_skipped": "Related-party, low surprise; near day low"
+  },
+  {
+   "symbol": "JUBLFOOD",
+   "direction": "UP",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs46.9cr GST demand dropped",
+   "news_time": "2026-12-31 19:47",
+   "reason_skipped": "Immaterial (~0.2% mcap)"
+  },
+  {
+   "symbol": "HDFCLIFE",
+   "direction": "DOWN",
+   "news_type": "regulatory",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "against",
+   "headline": "Rs255cr GST demand FY23, will appeal",
+   "news_time": "2026-12-31 18:00",
+   "reason_skipped": "Immaterial; stock up above VWAP"
+  },
+  {
+   "symbol": "MFSL",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Axis Max Life listing deadline pushed to Apr 2028",
+   "news_time": "2026-12-31 16:27",
+   "reason_skipped": "Dates only, no value change"
+  },
+  {
+   "symbol": "YESBANK",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "mixed",
+   "headline": "SMBC deal follow-through; open offer Rs22.10",
+   "news_time": "2026-12-30 18:00",
+   "reason_skipped": "Stale; trading as offer arbitrage"
+  },
+  {
+   "symbol": "CUPID",
+   "direction": "DOWN",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "yes",
+   "agreement": "with",
+   "headline": "Third day of crash; LT-ASM stage 1, no company news",
+   "news_time": "2026-12-31 20:19",
+   "reason_skipped": "No news trigger; already -15% today"
+  },
+  {
+   "symbol": "RVNL",
+   "direction": "NONE",
+   "news_type": "order",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "L1 Rs152.9cr ECR traction project",
+   "news_time": "2026-12-31 17:33",
+   "reason_skipped": "Immaterial, LoA pending"
+  },
+  {
+   "symbol": "DATAPATTNS",
+   "direction": "UP",
+   "news_type": "order",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Rs148cr LRDE radar contract",
+   "news_time": "2026-12-31 18:00",
+   "reason_skipped": "Small vs revenue; modest reaction"
+  },
+  {
+   "symbol": "LT",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Data-centre business moved to Vyoma.AI Rs1,275cr",
+   "news_time": "2026-12-31 17:06",
+   "reason_skipped": "Intra-group transfer"
+  },
+  {
+   "symbol": "AMBUJACEM",
+   "direction": "NONE",
+   "news_type": "deal",
+   "surprise": "none",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "ACC, Orient amalgamations effective; record date 13 Jan",
+   "news_time": "2027-01-01 01:47",
+   "reason_skipped": "Long known"
+  },
+  {
+   "symbol": "ULTRACEMCO",
+   "direction": "NONE",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "no",
+   "agreement": "mixed",
+   "headline": "Denies undisclosed news behind 31 Dec fall",
+   "news_time": "2026-12-31 16:49",
+   "reason_skipped": "No directional news"
+  },
+  {
+   "symbol": "DMART",
+   "direction": "UP",
+   "news_type": "other",
+   "surprise": "low",
+   "priced_in": "partly",
+   "agreement": "with",
+   "headline": "Relvol 6x, +1.3%; no fresh news found",
+   "news_time": "2027-01-01 09:15",
+   "reason_skipped": "No news source found"
+  }
+ ]
+}
