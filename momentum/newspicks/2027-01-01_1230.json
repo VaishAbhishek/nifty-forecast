@@ -1,0 +1,20 @@
+{"date": "2027-01-01", "generated": "12:34", "rules_version": "news-1", "run": "1230",
+"picks": [
+{"symbol": "EICHERMOT", "direction": "UP", "news_type": "results", "surprise": "high", "expected_move": "medium", "priced_in": "partly", "agreement": "price, volume and futures OI all confirm", "horizon": "days", "conviction": "medium",
+"headline": "Royal Enfield Dec-2026 sales 1,51,474 units, +46% YoY (record month); >350cc +96%, domestic +49%, exports +24%",
+"source": "NSE filing 11:36 IST; https://businessupturn.com/business/corporates/royal-enfield-posts-record-monthly-sales-of-1-51-474-motorcycles-in-december-2026-up-46-bigger-bikes-nearly-double/",
+"news_time": "2027-01-01 11:36 IST",
+"edge": "The market is mispricing this because a ~16% beat on the only preview (131,000, +27%) plus a 46% growth rate resets FY27-28 volume estimates, which a one-session 4% pop to a fresh 52-week high does not fully discount.",
+"context": "Uptrend, above sma20/50; broke 52w high and 20d high 8530 on 3.8x relvol; fut OI +7.9% (long build); move 4.4% vs news median 2.7%, 90th pct 7.2%.",
+"ref_price": 8858.0, "stop": 8723.0, "target": 9129.0}
+],
+"seen": [
+{"symbol": "DELHIVERY", "direction": "DOWN", "news_type": "analyst", "surprise": "medium", "priced_in": "yes", "agreement": "price and volume confirm (relvol 7.3, OI +4.1%)", "headline": "Kotak flags Meesho logistics insourcing as 3PL volume risk; keeps Delhivery Buy, TP 525; Shadowfax cut to Reduce", "news_time": "2027-01-01 ~10:45 IST", "reason_skipped": "Relayed second-hand (channel/social post); Kotak kept Buy; already -6.5% = 3 ATR, near day low - chasing"},
+{"symbol": "SWIGGY", "direction": "DOWN", "news_type": "other", "surprise": "none", "priced_in": "yes", "agreement": "price down on heavy volume, near low", "headline": "-7.7% with no cause found (possible read-across from Kotak Meesho note, unconfirmed)", "news_time": "", "reason_skipped": "No cause found: fade-only, but sits at day low below VWAP - no fade setup"},
+{"symbol": "APLAPOLLO", "direction": "DOWN", "news_type": "results", "surprise": "medium", "priced_in": "no", "agreement": "market not reacting (-1.5%, relvol 0.7)", "headline": "Q3FY27 sales volume 749,745 t, -18% YoY, -22% QoQ", "news_time": "2027-01-01 11:55 IST", "reason_skipped": "No consensus to measure against; market not reacting"},
+{"symbol": "ADANIGREEN", "direction": "NONE", "news_type": "deal", "surprise": "low", "priced_in": "yes", "agreement": "no reaction (relvol 0.4)", "headline": "Binding term sheets with TotalEnergies: Rs1,550 cr into 50:50 JV, ~7 GWac pipeline co-funding to 2031; +56 MW wind, 3,055 MWh BESS operational", "news_time": "2027-01-01 11:05 IST", "reason_skipped": "Signed 31 Dec late night, existing partner, no reaction"},
+{"symbol": "TITAN", "direction": "NONE", "news_type": "management", "surprise": "none", "priced_in": "yes", "agreement": "n/a", "headline": "Chief Sustainability Officer N E Sridhar retires", "news_time": "2027-01-01 11:18 IST", "reason_skipped": "Immaterial"},
+{"symbol": "BEL", "direction": "NONE", "news_type": "management", "surprise": "none", "priced_in": "yes", "agreement": "n/a", "headline": "Director (Finance) retired; Kamesh Kasana additional charge", "news_time": "2027-01-01 11:48 IST", "reason_skipped": "Routine PSU change"},
+{"symbol": "LICHSGFIN", "direction": "NONE", "news_type": "other", "surprise": "none", "priced_in": "yes", "agreement": "faded: now -0.4%, below VWAP", "headline": "Unusual up-move at 11:30 with no cause found", "news_time": "", "reason_skipped": "No cause; move already reversed"},
+{"symbol": "AXISBANK", "direction": "UP", "news_type": "other", "surprise": "none", "priced_in": "yes", "agreement": "holding near high, relvol 0.7", "headline": "+1.3% with no fresh cause found", "news_time": "", "reason_skipped": "No cause; assessed at 11:30"}
+]}
