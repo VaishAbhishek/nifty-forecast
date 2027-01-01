@@ -1,0 +1,783 @@
+{
+ "context": {
+  "flows": {
+   "dii_net_cr": null,
+   "fii_net_cr": null,
+   "source": null
+  },
+  "global": {
+   "brent": {
+    "key": "GLOBAL_INDICATOR|BZUSD",
+    "last": 90.07,
+    "pct": 5.87,
+    "prev": 85.08
+   },
+   "gift": {
+    "key": "GLOBAL_INDEX|SGX NIFTY",
+    "last": 25205.5,
+    "pct": -0.13,
+    "prev": 25237.5
+   },
+   "nasdaq": {
+    "key": "GLOBAL_INDEX|IXIX",
+    "last": 24450.385,
+    "pct": -0.87,
+    "prev": 24664.477
+   },
+   "spx": {
+    "key": "GLOBAL_INDEX|^GSPC",
+    "last": 7270.66,
+    "pct": -0.89,
+    "prev": 7336.18
+   },
+   "usdinr": {
+    "key": "GLOBAL_INDICATOR|USDINR",
+    "last": 93.58,
+    "pct": -0.1,
+    "prev": 93.675
+   }
+  },
+  "open_source": "quote",
+  "options": {
+   "atm_strike": 25200.0,
+   "call_wall": 25500.0,
+   "expiry": "2027-01-05",
+   "implied_day_move": 188.0,
+   "max_pain": 25250.0,
+   "pcr": 0.77,
+   "put_wall": 24000.0,
+   "sessions_left": 3,
+   "straddle": 260.2
+  },
+  "sectors": {
+   "heavy": [
+    {
+     "last": 841.5,
+     "name": "HDFC Bank",
+     "pct": -0.75
+    },
+    {
+     "last": 1222.5,
+     "name": "Reliance",
+     "pct": -0.69
+    },
+    {
+     "last": 1625.7,
+     "name": "ICICI Bank",
+     "pct": 0.12
+    },
+    {
+     "last": 1089.2,
+     "name": "Infosys",
+     "pct": 0.26
+    },
+    {
+     "last": 1957.0,
+     "name": "Bharti Airtel",
+     "pct": -0.25
+    },
+    {
+     "last": 2510.0,
+     "name": "TCS",
+     "pct": -0.35
+    },
+    {
+     "last": 4172.1,
+     "name": "L&T",
+     "pct": -0.66
+    },
+    {
+     "last": 295.95,
+     "name": "ITC",
+     "pct": -0.12
+    },
+    {
+     "last": 1072.8,
+     "name": "SBI",
+     "pct": -0.94
+    }
+   ],
+   "missing": [],
+   "sectors": [
+    {
+     "d5": -0.05,
+     "last": 62474.05,
+     "name": "Bank",
+     "pct": -0.77,
+     "yday": 0.49
+    },
+    {
+     "d5": -0.57,
+     "last": 28008.25,
+     "name": "Financials",
+     "pct": -0.74,
+     "yday": 1.29
+    },
+    {
+     "d5": -0.79,
+     "last": 32067.45,
+     "name": "IT",
+     "pct": -0.09,
+     "yday": 1.09
+    },
+    {
+     "d5": -0.89,
+     "last": 28012.4,
+     "name": "Auto",
+     "pct": -0.42,
+     "yday": 1.46
+    },
+    {
+     "d5": -1.14,
+     "last": 31204.7,
+     "name": "Pharma",
+     "pct": -0.27,
+     "yday": -1.05
+    },
+    {
+     "d5": -1.18,
+     "last": 11187.25,
+     "name": "Metal",
+     "pct": -0.98,
+     "yday": 2.15
+    },
+    {
+     "d5": -2.85,
+     "last": 47084.85,
+     "name": "FMCG",
+     "pct": -0.26,
+     "yday": 1.12
+    },
+    {
+     "d5": -0.4,
+     "last": 35744.35,
+     "name": "Energy",
+     "pct": -0.89,
+     "yday": 1.17
+    },
+    {
+     "d5": 0.07,
+     "last": 923.3,
+     "name": "Realty",
+     "pct": -1.2,
+     "yday": 1.98
+    }
+   ]
+  },
+  "vix_live": 13.7
+ },
+ "ensemble": {
+  "net_votes": 0,
+  "p_up": 0.5,
+  "reasons": [
+   "Signals are weak or split (net vote +0 of 4)"
+  ],
+  "verdict": "NO_TRADE",
+  "votes": {
+   "S3_gap": {
+    "vote": 0,
+    "why": "mid-size gap -0.41%: no rule"
+   },
+   "S4_trend": {
+    "vote": 0,
+    "why": "no clean trend"
+   },
+   "S5_meanrev": {
+    "vote": 0,
+    "why": "not stretched (RSI2 63, streak +1)"
+   },
+   "S8_news": {
+    "vote": 0,
+    "why": "driver news mixed (-0.39)"
+   }
+  }
+ },
+ "features": {
+  "atr14": 284.0,
+  "ema20": 25463.7,
+  "ema200": 24431.7,
+  "ema50": 25062.9,
+  "gap_pct": -0.409,
+  "gap_pts": -103.6,
+  "nr7": false,
+  "open_0915": 25206.3,
+  "prev_close": 25309.9,
+  "prev_date": "2026-12-31",
+  "prev_range": 264.8,
+  "range_model": {
+   "clim60_oc": 0.15,
+   "clim60_range": 0.4,
+   "compressed": false,
+   "expected_range": 311.8,
+   "n": 500,
+   "n_cond": 387,
+   "p_oc": 0.06,
+   "p_range": 0.226,
+   "p_range_cond": 0.227
+  },
+  "rsi14": 47.8,
+  "rsi2": 63.0,
+  "streak": 1,
+  "vix_prev": 13.37
+ },
+ "feed_health": [
+  {
+   "error": null,
+   "items": 50,
+   "name": "ET Markets",
+   "newest_h": 0.5,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 50,
+   "name": "ET Stocks",
+   "newest_h": 0.5,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 100,
+   "name": "Moneycontrol (via Google News)",
+   "newest_h": 0.7,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 35,
+   "name": "Mint Markets",
+   "newest_h": 0.3,
+   "ok": true
+  },
+  {
+   "error": "HTTP 403 for https://www.business-standard.com/rss/markets-106.rss: <HTML><HEAD>\n<TITLE>Access Denied</TITLE>\n</HEAD><BODY>\n<H1>Access Denied</H1>\n \nYou don't h",
+   "items": 0,
+   "name": "Business Standard Markets",
+   "newest_h": null,
+   "ok": false
+  },
+  {
+   "error": null,
+   "items": 100,
+   "name": "Google News: Nifty",
+   "newest_h": 0.6,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 30,
+   "name": "Google News: FII DII",
+   "newest_h": 0.3,
+   "ok": true
+  },
+  {
+   "error": null,
+   "items": 100,
+   "name": "Google News: global cues",
+   "newest_h": 0.2,
+   "ok": true
+  }
+ ],
+ "headlines": [
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "rbi",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence",
+   "ts": "2027-01-01T09:02:38+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "Google News: FII DII",
+   "title": "Daily Market Update Report 01st January 2027 by Ventura Securities Ltd",
+   "ts": "2027-01-01T09:00:57+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Opening Bell : Markets likely to make gap-down opening amid rising crude oil prices",
+   "ts": "2027-01-01T08:54:55+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "China\u2019s new trade rules from January 1, 2027: Which sectors and stocks could gain or lose? | Full list",
+   "ts": "2027-01-01T08:48:06+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 3,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "US markets today: Why did Nasdaq, Dow Jones and S&P 500 end 2026 in red? 3 key factors behind Wall Street's sell-off",
+   "ts": "2027-01-01T08:46:59+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Patanjali Foods among 3 stocks that closed above VWAP",
+   "ts": "2027-01-01T08:46:57+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: global cues",
+   "title": "Oil prices jump as Trump weighs fresh strikes against Iran; Brent soars 7% to $90 per barrel",
+   "ts": "2027-01-01T08:40:00+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Market set to turn cautious after a day of recovery; 2027 outlook in focus | Opening Bell",
+   "ts": "2027-01-01T08:31:52+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "GIFT Nifty down 150 pts, Sensex, Nifty may open on a weak note; Brent crude surges 7%, Wall Street slides",
+   "ts": "2027-01-01T08:25:49+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Positive Breakout: These 4 stocks closed above their 200-DMAs",
+   "ts": "2027-01-01T08:23:35+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Stock market 2027 predictions, outlook: Nifty, Sensex forecast by Jefferies, Nomura, JPMorgan, Macquarie, ICICI Direct",
+   "ts": "2027-01-01T08:23:28+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Indian shares to open lower as Mideast worries push oil above $90",
+   "ts": "2027-01-01T08:16:36+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "GIFT Nifty today, 1 January: Nifty, Sensex set for gap-down open",
+   "ts": "2027-01-01T08:13:03+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Pre-market 1 January 2027: Indian Equities Set to Enter New Year on Renewed Optimism Though Concerns Remain",
+   "ts": "2027-01-01T08:07:33+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "US markets today: Nvidia, Broadcom to Anthropic \u2013 Which AI stocks ended 2026 with biggest gains and losses?",
+   "ts": "2027-01-01T08:07:11+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: Nifty",
+   "title": "Pre-Market Update: GIFT Nifty Signals Weak Start; Brent Crude Surges 7.1% Above $90",
+   "ts": "2027-01-01T08:04:16+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Trading Plan: Can Nifty 50 defend 25,300 and Bank Nifty hold above 62,460 on first trading day of 2027?",
+   "ts": "2027-01-01T08:04:05+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Stocks to Watch Today Jan 1: Cupid After 32% Crash, YES Bank\u2019s \u20b969,928-Crore Deal Proposal; NCC, RVNL in Focus",
+   "ts": "2027-01-01T08:00:17+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Central banks sensitive to gold prices, but 2027 buying may beat 10-year average: WGC\u2019s Kavita Chacko",
+   "ts": "2027-01-01T08:00:00+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "budget",
+    "direction": 0,
+    "kind": "driver",
+    "magnitude": 1,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Budget 2027: India\u2019s investor sentiment is strong; the task is to convert it into capital flows",
+   "ts": "2027-01-01T07:30:13+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "oil_geo",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Cautious cues for Indian stocks on New Year 2027? GIFT NIFTY futures signal weak open on Jan 1 after oil price spike",
+   "ts": "2027-01-01T07:29:42+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Sensex Today | Nifty 50 | Stock Market Live Updates: Dalal Street likely to open lower as GIFT Nifty signals weak start",
+   "ts": "2027-01-01T07:27:46+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "earnings",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "SpiceJet delays overdue June-quarter results amid funding crisis",
+   "ts": "2027-01-01T07:22:32+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Top stocks to watch today: Cupid, Axis Bank, RVNL, Adani Energy shares in focus on Friday, Jan 1 | Full list here",
+   "ts": "2027-01-01T07:20:26+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "market_report",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Moneycontrol (via Google News)",
+   "title": "Stock market holidays 2027: Are BSE, NSE open or closed today on January 1, New Year\u2019s Day?",
+   "ts": "2027-01-01T07:00:02+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Google News: FII DII",
+   "title": "Stock Market Today, Jan 1: GIFT Nifty, FII Data, Dow Futures & Nifty Prediction",
+   "ts": "2027-01-01T06:57:24+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "global_riskoff",
+    "direction": 0,
+    "kind": "view",
+    "magnitude": 0,
+    "relevant": true
+   },
+   "source": "Mint Markets",
+   "title": "Stock market outlook today, Jan 1: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty cues",
+   "ts": "2027-01-01T06:50:17+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Up to 760% returns! Meet the top wealth-creator stocks of the US markets in 2026",
+   "ts": "2026-12-31T22:13:31+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Markets",
+   "title": "Dollar may wrong-foot bears again in 2027, say investors",
+   "ts": "2026-12-31T20:37:10+05:30"
+  },
+  {
+   "also": 1,
+   "label": {
+    "catalyst": "other",
+    "direction": 1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "ET Stocks",
+   "title": "Adani Power and Adani Enterprises among 5 Adani group stocks that surge upto 27% in 2026. Do you hold any of these shares?",
+   "ts": "2026-12-31T18:52:16+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": -1,
+    "kind": "driver",
+    "magnitude": 2,
+    "relevant": true
+   },
+   "source": "ET Markets",
+   "title": "Indian bonds suffer worst year since 2022 on oil shock, rate hikes",
+   "ts": "2026-12-31T18:38:02+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "Aegis Logistics among 8 stocks hitting 52-week highs; stock rallies up to 29% in a month",
+   "ts": "2026-12-31T18:09:28+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "SEBI notifies eight-year tenure cap for depository MDs, tighter gold and silver ETF storage norms",
+   "ts": "2026-12-31T17:32:18+05:30"
+  },
+  {
+   "also": 0,
+   "label": {
+    "catalyst": "other",
+    "direction": 0,
+    "kind": "irrelevant",
+    "magnitude": 0,
+    "relevant": false
+   },
+   "source": "ET Stocks",
+   "title": "Sebi notifies sweeping IPO reforms: Rs 1 lakh entry for SME investors, new listing rules",
+   "ts": "2026-12-31T17:31:07+05:30"
+  }
+ ],
+ "levels": {
+  "band_hi": 25362.2,
+  "band_lo": 25050.4,
+  "dist20_pct": -0.6,
+  "hi20": 26142.05,
+  "hi5": 25496.3,
+  "lo20": 25027.25,
+  "lo5": 25027.25,
+  "pdc": 25309.9,
+  "pdh": 25309.9,
+  "pdl": 25045.1,
+  "pivot": 25221.63,
+  "r1": 25398.17,
+  "r2": 25486.43,
+  "s1": 25133.37,
+  "s2": 24956.83
+ },
+ "outages": [],
+ "sentiment": {
+  "binary_event_today": null,
+  "catalysts": {
+   "budget": [
+    "Budget 2027: India\u2019s investor sentiment is strong; the task is to convert it into capital flows"
+   ],
+   "earnings": [
+    "SpiceJet delays overdue June-quarter results amid funding crisis"
+   ],
+   "global_riskoff": [
+    "US markets today: Why did Nasdaq, Dow Jones and S&P 500 end 2026 in red? 3 key factors behind Wall Street's sell-off"
+   ],
+   "oil_geo": [
+    "Opening Bell : Markets likely to make gap-down opening amid rising crude oil prices",
+    "Oil prices jump as Trump weighs fresh strikes against Iran; Brent soars 7% to $90 per barrel",
+    "GIFT Nifty down 150 pts, Sensex, Nifty may open on a weak note; Brent crude surges 7%, Wall Street slides",
+    "Pre-Market Update: GIFT Nifty Signals Weak Start; Brent Crude Surges 7.1% Above $90",
+    "Cautious cues for Indian stocks on New Year 2027? GIFT NIFTY futures signal weak open on Jan 1 after oil price spike"
+   ],
+   "rbi": [
+    "Rupee poised for muted kickoff to 2027, 94 support tipped to draw RBI defence"
+   ]
+  },
+  "dii_net_cr": null,
+  "events_today": [],
+  "fii_net_cr": null,
+  "key_risk": null,
+  "lexicon_score": -0.385,
+  "llm_error": "HTTP 404 for https://api.openai.com/v1/chat/completions: {\n    \"error\": {\n        \"message\": \"The model `gpt-5-mini` has been deprecated, learn more here: https://platform.openai.com/docs/deprecations",
+  "method": "lexicon",
+  "model": null,
+  "n_high_impact": 1,
+  "n_neg": 7,
+  "n_pos": 4,
+  "n_relevant": 14,
+  "n_reports": 7,
+  "n_views": 6,
+  "score": -0.385,
+  "summary": null
+ }
+}
