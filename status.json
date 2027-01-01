@@ -89,7 +89,7 @@
     "ok": true
    },
    {
-    "detail": "0 logged, day +0.0R",
+    "detail": "1 logged, day -1.0R",
     "name": "engine_trades",
     "ok": true
    },
@@ -99,12 +99,12 @@
     "ok": true
    },
    {
-    "detail": "18 filings measured",
+    "detail": "50 filings measured",
     "name": "filings_speed",
     "ok": true
    },
    {
-    "detail": "33 scored (0 picks), 0 failed",
+    "detail": "49 scored (1 picks), 0 failed",
     "name": "news_picks",
     "ok": true
    },
@@ -116,18 +116,18 @@
   ],
   "code": "7df67240e5",
   "ok": true,
-  "ts": "2026-12-31T16:05:51+05:30"
+  "ts": "2027-01-01T16:06:10+05:30"
  },
  "momentum_filings": {
   "alerted": 0,
   "checks": [
    {
-    "detail": "no element found: line 1, column 294723",
+    "detail": "769 items",
     "name": "nse_rss",
-    "ok": false
+    "ok": true
    },
    {
-    "detail": "167 items",
+    "detail": "181 items",
     "name": "nse_api",
     "ok": true
    },
@@ -138,10 +138,10 @@
    }
   ],
   "code": "7df67240e5",
-  "matched": 41,
-  "new": 0,
+  "matched": 59,
+  "new": 3,
   "ok": true,
-  "ts": "2027-01-01T15:50:07+05:30"
+  "ts": "2027-01-01T16:10:05+05:30"
  },
  "momentum_newscheck": {
   "checks": [

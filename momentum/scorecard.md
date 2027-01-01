@@ -83,11 +83,11 @@ Rules v2 (from 23 Nov 2026): the top 10 stocks at three times their usual volume
 break of the first five minutes' range in the direction of the first move, stop at the other side of the range, exit at
 the close. Rules v1 signals (stop 10% of ATR inside the range) are kept but were mostly cancelled before entry.
 
-287 signals, 195 trades, average -0.10 R, total -20.1 R.
+290 signals, 197 trades, average -0.11 R, total -22.1 R.
 
 ## 09:20 engine trades (rules v3)
 
-28 trades, 18 with a result, 10 won, total +8.5 R, average +0.47 R. Do not read much into fewer than about 30 trades.
+29 trades, 19 with a result, 10 won, total +7.5 R, average +0.39 R. Do not read much into fewer than about 30 trades.
 
 ### Shadow filters (tracked, not acted on)
 
@@ -95,17 +95,16 @@ gap = already gapped 0.7%+ the trade's way without fresh news; market = Nifty no
 
 ```
 SHADOW         n  won total R
-all           18   10    +8.5
+all           19   10    +7.5
 pass all       3    3    +5.5
-fail any      15    7    +3.0
-fail gap       9    3    -0.9
-fail market    9    3    +0.2
-fail timing    8    3    -0.9
+fail any      16    7    +2.0
+fail gap      10    3    -1.9
+fail market   10    3    -0.8
+fail timing    9    3    -1.9
 ```
 
 | Date | Stock | Dir | Entry | Stop | Result | R | Shadow fails |
 |---|---|---|---|---|---|---|---|
-| 2026-12-08 | FORTIS | UP | 917.6 | 894.8 | cancelled | - | gap, market |
 | 2026-12-08 | HINDPETRO | UP | 391.5 | 384.5 | expired | - | gap, market |
 | 2026-12-09 | BHARATFORG | UP | 1985.0 | 1962.6 | cancelled | - | market |
 | 2026-12-09 | TATAELXSI | UP | 4007.6 | 3936.0 | 15:00 exit | +2.16 | market |
@@ -120,6 +119,7 @@ fail timing    8    3    -0.9
 | 2026-12-18 | INDIGO | DOWN | 5472.5 | 5555.0 | stop | -1.00 | gap |
 | 2026-12-29 | YESBANK | DOWN | 20.85 | 21.25 | expired | - | - |
 | 2026-12-30 | TRENT | UP | 3334.9 | 3275.0 | 15:00 exit | -0.33 | timing |
+| 2027-01-01 | PATANJALI | DOWN | 244.05 | 253.5 | stop | -1.00 | gap, market, timing |
 
 ## What the record says about each kind of evidence
 
